@@ -571,6 +571,31 @@
         "Only three apartments per floor",
         "The building has a generator"
       ]
+    },
+    "ahvlediani-14": {
+      "title": "125 m² apartment in a Stalin-era building, 3 bedrooms, designer renovation",
+      "address": "Batumi, 14 Akhvlediani Street - 1st floor",
+      "facts": [
+        "125 m²",
+        "3 bedrooms + living room",
+        "3.5 m ceilings",
+        "Long-term rent"
+      ],
+      "apartment": [
+        "Stalin-era building, 3.5 m ceilings",
+        "Stylish designer renovation",
+        "Spacious living room and a spacious kitchen with a dining area",
+        "All the necessary appliances: washing machine and dryer, dishwasher, large fridge, oven, microwave",
+        "Three TVs",
+        "Two bathrooms",
+        "Gas heating"
+      ],
+      "building": [
+        "1st floor",
+        "Akhvlediani Street, near May 6 Park",
+        "Long-term only, no pets",
+        "Utilities are paid separately"
+      ]
     }
   },
   "sale": {

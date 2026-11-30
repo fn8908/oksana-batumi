@@ -571,6 +571,31 @@
         "Her katta sadece üç daire",
         "Binada jeneratör var"
       ]
+    },
+    "ahvlediani-14": {
+      "title": "Stalin dönemi binada 125 m² daire, 3 yatak odası, tasarım tadilat",
+      "address": "Batum, Akhvlediani Caddesi, 14 - 1. kat",
+      "facts": [
+        "125 m²",
+        "3 yatak odası + salon",
+        "3,5 m tavan",
+        "Uzun dönem kiralık"
+      ],
+      "apartment": [
+        "Stalin dönemi bina, 3,5 metre tavan",
+        "Şık tasarım tadilat",
+        "Geniş salon ve yemek alanlı geniş mutfak",
+        "Tüm gerekli cihazlar: çamaşır ve kurutma makinesi, bulaşık makinesi, büyük buzdolabı, fırın, mikrodalga",
+        "Üç televizyon",
+        "İki banyo",
+        "Doğalgaz ile ısıtma"
+      ],
+      "building": [
+        "1. kat",
+        "Akhvlediani Caddesi, 6 Mayıs Parkı bölgesi",
+        "Yalnızca uzun dönem, evcil hayvansız",
+        "Aidat ve faturalar ayrıca ödenir"
+      ]
     }
   },
   "sale": {
