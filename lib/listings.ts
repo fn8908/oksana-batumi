@@ -38,7 +38,7 @@ export const listings: Listing[] = [
   { slug: "chavchavadze-93", deal: "sale", price: "$310\u00a0000", priceNum: 310000, area: 180, videoId: "7f0SEomiIVo", videoIdEn: "LTSk_DI3q0o", photos: 10 },
   { slug: "gorgasali-163", deal: "rent", price: "$1\u00a0600", priceNum: 1600, area: 160, videoId: "j9yXwK26SUU", videoIdEn: "1L72nxQIYU0", photos: 8 },
   { slug: "bi-residence-studio", deal: "rent", price: "$400", priceNum: 400, area: 38, videoId: "hbq9hWvEw0Y", photos: 10 },
-  { slug: "ahvlediani-14", deal: "rent", price: "$1\u00a0470", priceNum: 1470, area: 125, photos: 11 },
+  { slug: "ahvlediani-14", deal: "rent", price: "$1\u00a0470", priceNum: 1470, area: 125, videoId: "eheTHXlbld0", videoIdEn: "YwMRtgm0Jv8", photos: 11 },
 ];
 
 // EN, TR, HE смотрят английский ролик, остальные - русский (как кнопка ютуба)
