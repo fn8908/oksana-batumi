@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { ymGoal } from "@/lib/ym";
 import { getSource } from "@/lib/source";
-import { KATALOGI, KAT_TEXT, LENTA, MAG_BG, type KatId } from "@/lib/katalogi";
+import { KATALOGI, KAT_TEXT, LENTA, MAG_BG, fileFor, katLang, type KatId } from "@/lib/katalogi";
 
 // "Авторские каталоги объектов" - по образцу whitewill.ru: лента фото медленно едет влево без конца,
 // справа поверх неё лежит обложка-журнал. Кнопка, фото и журнал открывают окно:
@@ -12,8 +12,6 @@ import { KATALOGI, KAT_TEXT, LENTA, MAG_BG, type KatId } from "@/lib/katalogi";
 const CSS = `
 @keyframes kat-run { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 .kat-track { animation: kat-run 150s linear infinite; }
-.kat-lenta:hover .kat-track { animation-play-state: paused; }
-@media (prefers-reduced-motion: reduce) { .kat-track { animation: none; } }
 .kat-mag { container-type: inline-size; transition: transform .4s ease; }
 .kat-tilt { transform: rotate(-14deg); } .kat-tilt:hover { transform: rotate(-11deg) translateY(-6px); }
 .kat-in { width: 100%; padding: 14px 16px; background: rgba(255,255,255,0.04); border: 1px solid rgba(245,240,232,0.22);
@@ -85,7 +83,7 @@ export default function Katalogi() {
           name,
           contact,
           deal_type: "buy",
-          comment: [`Скачал каталог: ${KAT_TEXT.ru.items[cat.id].name}`, email.trim() && `E-mail: ${email.trim()}`].filter(Boolean).join("\n"),
+          comment: [`Скачал каталог: ${KAT_TEXT.ru.items[cat.id].name} (${katLang(lang).toUpperCase()})`, email.trim() && `E-mail: ${email.trim()}`].filter(Boolean).join("\n"),
           lang,
           traffic: getSource(),
         }),
@@ -94,7 +92,7 @@ export default function Katalogi() {
     } finally {
       setState("done");
       const a = document.createElement("a");
-      a.href = cat.file;
+      a.href = fileFor(cat.id, lang);
       a.download = "";
       a.click();
     }
@@ -225,7 +223,7 @@ export default function Katalogi() {
                         {k.ready}
                       </p>
                       <a
-                        href={cat.file}
+                        href={fileFor(cat.id, lang)}
                         target="_blank"
                         rel="noopener"
                         className="block text-center w-full py-4 text-sm uppercase tracking-widest"

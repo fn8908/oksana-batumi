@@ -1,12 +1,22 @@
 // Раздел "Авторские каталоги объектов" (03.12.2026): тексты на 6 языков и файлы в public/katalogi/.
-// Сами каталоги только на русском, поэтому в остальных языках у файла стоит пометка о языке.
+// Каталоги есть на русском, английском и грузинском: ka - грузинский, ru - русский, остальные языки - английский.
 import type { Lang } from "@/lib/i18n";
 
 export const KATALOGI = [
-  { id: "novostroyki", file: "/katalogi/novostroyki-batumi.pdf", bg: "/katalogi/mag-novostroyki.jpg" },
-  { id: "tempo", file: "/katalogi/tempo-batumi.pdf", bg: "/katalogi/mag-tempo.jpg" },
+  { id: "novostroyki", base: "novostroyki-batumi", bg: "/katalogi/mag-novostroyki.jpg" },
+  { id: "tempo", base: "tempo-batumi", bg: "/katalogi/mag-tempo.jpg" },
 ] as const;
 export type KatId = (typeof KATALOGI)[number]["id"];
+
+// какой файл скачивает посетитель: язык каталога по языку сайта
+export function katLang(lang: Lang): "ru" | "ka" | "en" {
+  return lang === "ru" || lang === "ka" ? lang : "en";
+}
+export function fileFor(id: KatId, lang: Lang): string {
+  const base = KATALOGI.find((c) => c.id === id)!.base;
+  const l = katLang(lang);
+  return l === "ru" ? `/katalogi/${base}.pdf` : `/katalogi/${base}-${l}.pdf`;
+}
 
 // бегущая лента - фото комплексов Батуми из каталогов
 export const LENTA = Array.from({ length: 12 }, (_, i) => `/katalogi/foto-${String(i + 1).padStart(2, "0")}.jpg`);
@@ -32,7 +42,7 @@ type Text = {
   sending: string;
   ready: string;
   open: string;
-  langNote: string; // пусто - каталог на языке страницы
+  langNote: string; // пусто - каталог на языке страницы, иначе - пометка "на английском"
   items: Record<KatId, { name: string; desc: string; meta: string }>;
 };
 
@@ -83,10 +93,10 @@ export const KAT_TEXT: Record<Lang, Text> = {
     sending: "Sending...",
     ready: "Thank you! The catalogue is downloading. If it did not start, press the button.",
     open: "Open catalogue",
-    langNote: "in Russian",
+    langNote: "",
     items: {
-      novostroyki: { name: "New developments in Batumi", desc: "41 residential complexes: districts on the map, prices, completion dates.", meta: "40 pages · 17.5 MB" },
-      tempo: { name: "Tempo in Batumi", desc: "Queen's Residence, Serenade and Sensa: layouts, prices, completion dates.", meta: "28 pages · 10 MB" },
+      novostroyki: { name: "New developments in Batumi", desc: "41 residential complexes: districts on the map, prices, completion dates.", meta: "40 pages · 17.4 MB" },
+      tempo: { name: "Tempo in Batumi", desc: "Queen's Residence, Serenade and Sensa: layouts, prices, completion dates.", meta: "28 pages · 9.9 MB" },
     },
   },
   uk: {
@@ -109,10 +119,10 @@ export const KAT_TEXT: Record<Lang, Text> = {
     sending: "Надсилаємо...",
     ready: "Дякуємо! Каталог завантажується. Якщо завантаження не почалося, натисніть кнопку.",
     open: "Відкрити каталог",
-    langNote: "російською",
+    langNote: "англійською",
     items: {
-      novostroyki: { name: "Новобудови Батумі", desc: "41 житловий комплекс: райони на мапі, ціни, терміни здачі.", meta: "40 сторінок · 17,5 МБ" },
-      tempo: { name: "Tempo у Батумі", desc: "Queen's Residence, Serenade і Sensa: планування, ціни, терміни здачі.", meta: "28 сторінок · 10 МБ" },
+      novostroyki: { name: "Новобудови Батумі", desc: "41 житловий комплекс: райони на мапі, ціни, терміни здачі.", meta: "40 сторінок · 17,4 МБ" },
+      tempo: { name: "Tempo у Батумі", desc: "Queen's Residence, Serenade і Sensa: планування, ціни, терміни здачі.", meta: "28 сторінок · 9,9 МБ" },
     },
   },
   tr: {
@@ -135,10 +145,10 @@ export const KAT_TEXT: Record<Lang, Text> = {
     sending: "Gönderiliyor...",
     ready: "Teşekkürler! Katalog indiriliyor. İndirme başlamadıysa düğmeye basın.",
     open: "Kataloğu aç",
-    langNote: "Rusça",
+    langNote: "İngilizce",
     items: {
-      novostroyki: { name: "Batum'da yeni projeler", desc: "41 konut projesi: haritada semtler, fiyatlar, teslim tarihleri.", meta: "40 sayfa · 17,5 MB" },
-      tempo: { name: "Batum'da Tempo", desc: "Queen's Residence, Serenade ve Sensa: daire planları, fiyatlar, teslim tarihleri.", meta: "28 sayfa · 10 MB" },
+      novostroyki: { name: "Batum'da yeni projeler", desc: "41 konut projesi: haritada semtler, fiyatlar, teslim tarihleri.", meta: "40 sayfa · 17,4 MB" },
+      tempo: { name: "Batum'da Tempo", desc: "Queen's Residence, Serenade ve Sensa: daire planları, fiyatlar, teslim tarihleri.", meta: "28 sayfa · 9,9 MB" },
     },
   },
   ka: {
@@ -161,10 +171,10 @@ export const KAT_TEXT: Record<Lang, Text> = {
     sending: "იგზავნება...",
     ready: "გმადლობთ! კატალოგი იტვირთება. თუ ჩამოტვირთვა არ დაიწყო, დააჭირეთ ღილაკს.",
     open: "კატალოგის გახსნა",
-    langNote: "რუსულ ენაზე",
+    langNote: "",
     items: {
-      novostroyki: { name: "ბათუმის ახალი კორპუსები", desc: "41 საცხოვრებელი კომპლექსი: უბნები რუკაზე, ფასები, ჩაბარების ვადები.", meta: "40 გვერდი · 17,5 MB" },
-      tempo: { name: "Tempo ბათუმში", desc: "Queen's Residence, Serenade და Sensa: გეგმარებები, ფასები, ჩაბარების ვადები.", meta: "28 გვერდი · 10 MB" },
+      novostroyki: { name: "ბათუმის ახალი კორპუსები", desc: "41 საცხოვრებელი კომპლექსი: უბნები რუკაზე, ფასები, ჩაბარების ვადები.", meta: "40 გვერდი · 17,7 MB" },
+      tempo: { name: "Tempo ბათუმში", desc: "Queen's Residence, Serenade და Sensa: გეგმარებები, ფასები, ჩაბარების ვადები.", meta: "28 გვერდი · 10,3 MB" },
     },
   },
   he: {
@@ -187,10 +197,10 @@ export const KAT_TEXT: Record<Lang, Text> = {
     sending: "שולחים...",
     ready: "תודה! הקטלוג יורד. אם ההורדה לא התחילה, לחצו על הכפתור.",
     open: "פתיחת הקטלוג",
-    langNote: "ברוסית",
+    langNote: "באנגלית",
     items: {
-      novostroyki: { name: "פרויקטים חדשים בבטומי", desc: "41 מתחמי מגורים: שכונות על המפה, מחירים, מועדי מסירה.", meta: "40 עמודים · 17.5 MB" },
-      tempo: { name: "Tempo בבטומי", desc: "Queen's Residence, Serenade ו-Sensa: תוכניות דירה, מחירים, מועדי מסירה.", meta: "28 עמודים · 10 MB" },
+      novostroyki: { name: "פרויקטים חדשים בבטומי", desc: "41 מתחמי מגורים: שכונות על המפה, מחירים, מועדי מסירה.", meta: "40 עמודים · 17.4 MB" },
+      tempo: { name: "Tempo בבטומי", desc: "Queen's Residence, Serenade ו-Sensa: תוכניות דירה, מחירים, מועדי מסירה.", meta: "28 עמודים · 9.9 MB" },
     },
   },
 };
