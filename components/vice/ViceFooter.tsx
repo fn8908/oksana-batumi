@@ -64,6 +64,11 @@ export default function ViceFooter() {
             </div>
 
             <div className="flex flex-col gap-1">
+              {(lang === "ru" || lang === "en") && (
+                <Link href={`/${lang}/stati`} className="text-xs underline" style={{ color: "rgba(243,228,255,0.7)" }}>
+                  {lang === "ru" ? "Статьи о недвижимости в Батуми" : "Batumi real estate guides"}
+                </Link>
+              )}
               <Link href={`/${lang}/privacy`} className="text-xs underline" style={{ color: "rgba(243,228,255,0.45)" }}>
                 {t("footer.privacy")}
               </Link>

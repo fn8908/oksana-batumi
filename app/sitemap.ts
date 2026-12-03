@@ -2,6 +2,7 @@ import { MetadataRoute } from "next";
 import { listings } from "@/lib/listings";
 import { LANGS } from "@/lib/i18n";
 import { complexes } from "@/lib/complexes";
+import { ARTICLE_LANGS, getArticles } from "@/lib/articles";
 
 const SITE = "https://batumi-realty.org";
 
@@ -27,7 +28,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }));
-  return [...zhk, ...pages.flatMap(({ path, changeFrequency, priority }) =>
+  // Статьи - только русский и английский
+  const stati = ARTICLE_LANGS.flatMap((lang) => [
+    { url: `${SITE}/${lang}/stati`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.6 },
+    ...getArticles(lang).map((a) => ({
+      url: `${SITE}/${lang}/stati/${a.slug}`,
+      lastModified: new Date(a.date),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+  ]);
+  return [...zhk, ...stati, ...pages.flatMap(({ path, changeFrequency, priority }) =>
     LANGS.map((lang) => ({
       url: `${SITE}/${lang}${path}`,
       lastModified: new Date(),
