@@ -3,6 +3,7 @@ import { listings } from "@/lib/listings";
 import { LANGS } from "@/lib/i18n";
 import { complexes } from "@/lib/complexes";
 import { ARTICLE_LANGS, getArticles } from "@/lib/articles";
+import { PODBORKI_LANGS, podborki } from "@/lib/podborki";
 
 const SITE = "https://batumi-realty.org";
 
@@ -21,13 +22,27 @@ const pages: { path: string; changeFrequency: "weekly" | "monthly"; priority: nu
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  // Страницы жилых комплексов есть только на английском
-  const zhk = complexes.map((c) => ({
-    url: `${SITE}/en/zhk/${c.slug}`,
-    lastModified: new Date(),
-    changeFrequency: "monthly" as const,
-    priority: 0.7,
-  }));
+  // Страницы жилых комплексов - английский и русский
+  const zhk = complexes.flatMap((c) =>
+    (["en", "ru"] as const).map((lang) => ({
+      url: `${SITE}/${lang}/zhk/${c.slug}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+      alternates: { languages: { en: `${SITE}/en/zhk/${c.slug}`, ru: `${SITE}/ru/zhk/${c.slug}` } },
+    }))
+  );
+  // Подборки - только русский и английский
+  const podb = PODBORKI_LANGS.flatMap((lang) => [
+    { url: `${SITE}/${lang}/podborki`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.7 },
+    ...podborki.map((p) => ({
+      url: `${SITE}/${lang}/podborki/${p.slug}`,
+      lastModified: new Date(),
+      changeFrequency: "weekly" as const,
+      priority: 0.8,
+      alternates: { languages: { ru: `${SITE}/ru/podborki/${p.slug}`, en: `${SITE}/en/podborki/${p.slug}` } },
+    })),
+  ]);
   // Статьи - только русский и английский
   const stati = ARTICLE_LANGS.flatMap((lang) => [
     { url: `${SITE}/${lang}/stati`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.6 },
@@ -38,7 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     })),
   ]);
-  return [...zhk, ...stati, ...pages.flatMap(({ path, changeFrequency, priority }) =>
+  return [...zhk, ...podb, ...stati, ...pages.flatMap(({ path, changeFrequency, priority }) =>
     LANGS.map((lang) => ({
       url: `${SITE}/${lang}${path}`,
       lastModified: new Date(),

@@ -29,7 +29,7 @@ const nunito = Nunito({
 });
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://batumi-realty.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://batumi-realty.org";
 
 export const dynamicParams = false;
 
