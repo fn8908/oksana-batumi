@@ -28,7 +28,7 @@ const ICON_BG = {
   whatsapp: { background: "#25D366", glow: "rgba(37,211,102,0.6)" },
 } as const;
 
-function SocialIcon({ kind, size }: { kind: keyof typeof ICON_BG; size: number }) {
+export function SocialIcon({ kind, size }: { kind: keyof typeof ICON_BG; size: number }) {
   const d = { telegram: TG_PATH, instagram: IG_PATH, youtube: YT_PATH, whatsapp: WA_PATH }[kind];
   const fill = { telegram: "#26A5E4", instagram: "#ffffff", youtube: "#FF0000", whatsapp: "#ffffff" }[kind];
   const inner = kind === "telegram" ? size : Math.round(size * ({ instagram: 0.5, youtube: 0.62, whatsapp: 0.56 } as const)[kind]);
@@ -39,7 +39,7 @@ function SocialIcon({ kind, size }: { kind: keyof typeof ICON_BG; size: number }
   );
 }
 
-function socialStyle(kind: keyof typeof ICON_BG, size: number): React.CSSProperties {
+export function socialStyle(kind: keyof typeof ICON_BG, size: number): React.CSSProperties {
   return {
     width: size,
     height: size,
