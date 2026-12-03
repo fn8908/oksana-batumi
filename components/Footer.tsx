@@ -81,6 +81,17 @@ export default function Footer() {
                   </button>
                 </li>
               ))}
+              {(lang === "ru" || lang === "en") && (
+                <li>
+                  <a
+                    href={`/${lang}/stati`}
+                    className="text-sm transition-colors hover:text-gold"
+                    style={{ color: "rgba(245,240,232,0.75)" }}
+                  >
+                    {lang === "ru" ? "Блог" : "Blog"}
+                  </a>
+                </li>
+              )}
             </ul>
           </div>
 

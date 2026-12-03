@@ -93,6 +93,15 @@ export default function Header() {
                 {t(item.key)}
               </button>
             ))}
+            {(lang === "ru" || lang === "en") && (
+              <a
+                href={`/${lang}/stati`}
+                className="text-sm font-nunito transition-colors duration-200 hover:opacity-100"
+                style={{ color: "rgba(245,240,232,0.75)" }}
+              >
+                {lang === "ru" ? "Блог" : "Blog"}
+              </a>
+            )}
           </nav>
 
           {/* Right side */}
@@ -217,6 +226,15 @@ export default function Header() {
                 {t(item.key)}
               </button>
             ))}
+            {(lang === "ru" || lang === "en") && (
+              <a
+                href={`/${lang}/stati`}
+                className="block w-full text-left py-3 px-2 text-sm font-nunito"
+                style={{ color: "rgba(245,240,232,0.8)" }}
+              >
+                {lang === "ru" ? "Блог" : "Blog"}
+              </a>
+            )}
             <button
               onClick={() => scrollTo("contact-form")}
               className="mt-3 w-full text-sm font-semibold px-4 py-2.5 rounded-full"
