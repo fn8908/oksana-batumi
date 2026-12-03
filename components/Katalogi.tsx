@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { ymGoal } from "@/lib/ym";
 import { getSource } from "@/lib/source";
-import { KATALOGI, KAT_TEXT, LENTA, MAG_BG, fileFor, katLang, type KatId } from "@/lib/katalogi";
+import { KATALOGI, KAT_TEXT, LENTA, MAG_BG, fileFor, katLang, metaFor, type KatId } from "@/lib/katalogi";
 
 // "Авторские каталоги объектов" - по образцу whitewill.ru: лента фото медленно едет влево без конца,
 // справа поверх неё лежит обложка-журнал. Кнопка, фото и журнал открывают окно:
@@ -265,7 +265,7 @@ export default function Katalogi() {
                   <ul className="mt-6 space-y-2 text-xs" style={{ color: "rgba(245,240,232,0.7)" }}>
                     <li>🔒 {k.noShare}</li>
                     <li>
-                      📄 PDF · {k.items[cat.id].meta}
+                      📄 PDF · {metaFor(cat.id, lang)}
                       {k.langNote && ` · ${k.langNote}`}
                     </li>
                   </ul>
