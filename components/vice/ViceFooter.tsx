@@ -69,6 +69,11 @@ export default function ViceFooter() {
                   {lang === "ru" ? "Статьи о недвижимости в Батуми" : "Batumi real estate guides"}
                 </Link>
               )}
+              {(lang === "ru" || lang === "en") && (
+                <Link href={`/${lang}/podborki`} className="text-xs underline" style={{ color: "rgba(243,228,255,0.7)" }}>
+                  {lang === "ru" ? "Подборки квартир в Батуми" : "Batumi property collections"}
+                </Link>
+              )}
               <Link href={`/${lang}/privacy`} className="text-xs underline" style={{ color: "rgba(243,228,255,0.45)" }}>
                 {t("footer.privacy")}
               </Link>
