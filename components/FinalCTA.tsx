@@ -75,9 +75,8 @@ export default function FinalCTA() {
           onClick={() => ymGoal('telegram_click')}
           className="inline-flex items-center gap-3 px-10 py-5 rounded-full font-semibold text-base transition-all duration-200 hover:opacity-90 hover:scale-105 active:scale-95"
           style={{
-            background: "#C9A96E",
-            color: "#0F1C2E",
-            boxShadow: "0 16px 48px rgba(201,169,110,0.35)",
+            background: "#26A5E4",
+            color: "#fff",
             textDecoration: "none",
           }}
         >
