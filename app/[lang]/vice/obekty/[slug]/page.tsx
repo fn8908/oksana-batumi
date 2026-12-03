@@ -95,7 +95,7 @@ export default async function ViceListingPage({ params }: { params: Params }) {
           style={{ background: "linear-gradient(to bottom, transparent 45%, #130524 100%)" }}
         />
         <div className="relative max-w-5xl mx-auto">
-          <Link href={`/${lang}`} className="vice-tag" style={{ color: "#00e5ff" }}>
+          <Link href={`/${lang}/vice`} className="vice-tag" style={{ color: "#00e5ff" }}>
             ← Batumi Realty
           </Link>
           <p className="vice-tag mt-6 mb-2" style={{ color: "#ff8ad1" }}>

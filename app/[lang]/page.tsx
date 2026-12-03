@@ -3,6 +3,7 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import SaleCatalog from "@/components/SaleCatalog";
+import Katalogi from "@/components/Katalogi";
 import SelectionForm from "@/components/SelectionForm";
 import HowItWorks from "@/components/HowItWorks";
 import BuyerGuide from "@/components/BuyerGuide";
@@ -21,6 +22,7 @@ export default function Home() {
       <Header />
       <Hero />
       <SaleCatalog />
+      <Katalogi />
       <SelectionForm />
       <HowItWorks />
       <BuyerGuide />
