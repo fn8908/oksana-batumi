@@ -620,6 +620,55 @@
         "The price does not go up in the high season",
         "No pets, first and last month paid upfront"
       ]
+    },
+    "black-sea-line-30": {
+      "title": "Studio 30 m², 6th floor, sea and mountain view, Black Sea Line",
+      "address": "Gonio, 7/9 Tsminda Andria Pirveltsodebuli Highway",
+      "facts": [
+        "30 m²",
+        "Zoned studio",
+        "6th floor of 10",
+        "Brand new, never lived in"
+      ],
+      "apartment": [
+        "30 m² studio with a separate sleeping area behind a wooden partition",
+        "Kitchen area with appliances and a breakfast bar",
+        "Balcony with sea and mountain views",
+        "Bathroom with a shower",
+        "Gas heating",
+        "Brand new, nobody has lived here"
+      ],
+      "building": [
+        "Black Sea Line Residence in Gonio, 5 minutes' walk to the sea",
+        "Private parking and an outdoor pool",
+        "Gated grounds, CCTV, reception",
+        "Modern elevators",
+        "Clean, green area"
+      ]
+    },
+    "black-sea-line-40": {
+      "title": "1-bedroom apartment, 40 m², 7th floor, sea view, Black Sea Line",
+      "address": "Gonio, 7/9 Tsminda Andria Pirveltsodebuli Highway",
+      "facts": [
+        "40 m²",
+        "Bedroom + living room with kitchen",
+        "7th floor of 10",
+        "Brand new, never lived in"
+      ],
+      "apartment": [
+        "Separate bedroom and living room with kitchen, 40 m² in total",
+        "Kitchen with oven, hob and dining table",
+        "Balcony with sea view",
+        "Gas heating",
+        "Brand new, nobody has lived here"
+      ],
+      "building": [
+        "Black Sea Line Residence in Gonio, 5 minutes' walk to the sea",
+        "Private parking and an outdoor pool",
+        "Gated grounds, CCTV, reception",
+        "Modern elevators",
+        "Clean, green area"
+      ]
     }
   },
   "sale": {

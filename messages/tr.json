@@ -620,6 +620,55 @@
         "Fiyat sezonda artmaz",
         "Evcil hayvan yok, ilk ve son ay peşin ödenir"
       ]
+    },
+    "black-sea-line-30": {
+      "title": "Stüdyo 30 m², 6. kat, deniz ve dağ manzaralı, Black Sea Line",
+      "address": "Gonio, Tsminda Andria Pirveltsodebuli Karayolu 7/9",
+      "facts": [
+        "30 m²",
+        "Bölümlü stüdyo",
+        "10 katlı binada 6. kat",
+        "Yeni, hiç oturulmamış"
+      ],
+      "apartment": [
+        "Ahşap bölmeyle ayrılmış yatak alanına sahip 30 m² stüdyo",
+        "Beyaz eşyalı mutfak bölümü ve bar tezgahı",
+        "Deniz ve dağ manzaralı balkon",
+        "Duşlu banyo",
+        "Doğalgazlı ısıtma",
+        "Daire yeni, içinde hiç kimse oturmadı"
+      ],
+      "building": [
+        "Gonio'da Black Sea Line Residence, denize 5 dakika yürüme",
+        "Özel otopark ve açık havuz",
+        "Kapalı site, kamera sistemi, resepsiyon",
+        "Modern asansörler",
+        "Temiz havalı, yeşil bölge"
+      ]
+    },
+    "black-sea-line-40": {
+      "title": "1+1 daire, 40 m², 7. kat, deniz manzaralı, Black Sea Line",
+      "address": "Gonio, Tsminda Andria Pirveltsodebuli Karayolu 7/9",
+      "facts": [
+        "40 m²",
+        "Yatak odası + mutfaklı salon",
+        "10 katlı binada 7. kat",
+        "Yeni, hiç oturulmamış"
+      ],
+      "apartment": [
+        "Ayrı yatak odası ve mutfaklı salon, toplam 40 m²",
+        "Fırın, ocak ve yemek masası olan mutfak",
+        "Deniz manzaralı balkon",
+        "Doğalgazlı ısıtma",
+        "Daire yeni, içinde hiç kimse oturmadı"
+      ],
+      "building": [
+        "Gonio'da Black Sea Line Residence, denize 5 dakika yürüme",
+        "Özel otopark ve açık havuz",
+        "Kapalı site, kamera sistemi, resepsiyon",
+        "Modern asansörler",
+        "Temiz havalı, yeşil bölge"
+      ]
     }
   },
   "sale": {
