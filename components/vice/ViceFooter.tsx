@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
 import Palm from "./Palm";
 import Wordmark from "./Wordmark";
-import { IG_URL, PHONE, PHONE_HREF, TG_CHANNEL_URL, TG_URL, WA_URL } from "@/lib/contacts";
+import { PHONE, PHONE_HREF, TG_CHANNEL_URL, TG_URL, WA_URL } from "@/lib/contacts";
 
 const anchorIds = ["sale", "neighborhoods", "how-it-works", "contact-form"];
 
@@ -21,7 +21,6 @@ export default function ViceFooter() {
     { label: "Telegram", href: TG_URL, color: "rgba(0,229,255,0.65)" },
     { label: ["ru", "uk"].includes(lang) ? "Telegram-канал" : "Telegram channel", href: TG_CHANNEL_URL, color: "rgba(0,229,255,0.65)" },
     { label: "WhatsApp", href: WA_URL, color: "rgba(37,211,102,0.7)" },
-    { label: "Instagram", href: IG_URL, color: "rgba(255,46,136,0.7)" },
     { label: "YouTube", href: ["en", "tr", "he"].includes(lang) ? YT_EN : YT_RU, color: "rgba(255,216,77,0.6)" },
   ];
 

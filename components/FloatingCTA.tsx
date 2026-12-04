@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { ymGoal } from "@/lib/ym";
 import { useLanguage } from "@/context/LanguageContext";
-import { IG_URL, TG_URL, WA_URL } from "@/lib/contacts";
+import { TG_URL, WA_URL } from "@/lib/contacts";
 import { SocialIcon, socialStyle } from "@/components/vice/ViceFloating";
 
 // EN, TR, HE -> английский канал; KA, RU, UK -> русский
@@ -39,7 +39,6 @@ export default function FloatingCTA() {
   const links: { kind: Kind; href: string; label: string; goal?: string }[] = [
     { kind: "telegram", href: TG_URL, label: t("floatingCta.telegram"), goal: "telegram_floating_click" },
     { kind: "whatsapp", href: WA_URL, label: "WhatsApp", goal: "whatsapp_floating_click" },
-    { kind: "instagram", href: IG_URL, label: "Instagram", goal: "instagram_floating_click" },
     { kind: "youtube", href: YT_URL, label: t("floatingCta.youtube") },
   ];
 

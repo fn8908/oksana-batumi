@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
-import { IG_URL, TG_URL, WA_URL } from "@/lib/contacts";
+import { TG_URL, WA_URL } from "@/lib/contacts";
 import { ymGoal } from "@/lib/ym";
 
 const YT_RU = "https://www.youtube.com/channel/UCTXjFpssnnLvfBZavhTz1jw/";
@@ -111,17 +111,6 @@ export default function ViceFloating() {
           <SocialIcon kind="whatsapp" size={44} />
         </a>
         <a
-          href={IG_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Instagram"
-          onClick={() => ymGoal("instagram_floating_click")}
-          className="inline-flex shrink-0 transition-transform active:scale-95"
-          style={socialStyle("instagram", 44)}
-        >
-          <SocialIcon kind="instagram" size={44} />
-        </a>
-        <a
           href={YT_URL}
           target="_blank"
           rel="noopener noreferrer"
@@ -160,23 +149,12 @@ export default function ViceFloating() {
         <SocialIcon kind="whatsapp" size={52} />
       </a>
       <a
-        href={IG_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Instagram"
-        onClick={() => ymGoal("instagram_floating_click")}
-        className="hidden sm:inline-flex transition-transform hover:scale-110"
-        style={{ ...fade, ...socialStyle("instagram", 52), position: "fixed", right: "20px", bottom: "152px", zIndex: 50 }}
-      >
-        <SocialIcon kind="instagram" size={52} />
-      </a>
-      <a
         href={YT_URL}
         target="_blank"
         rel="noopener noreferrer"
         aria-label={t("floatingCta.youtube")}
         className="hidden sm:inline-flex transition-transform hover:scale-110"
-        style={{ ...fade, ...socialStyle("youtube", 52), position: "fixed", right: "20px", bottom: "216px", zIndex: 50 }}
+        style={{ ...fade, ...socialStyle("youtube", 52), position: "fixed", right: "20px", bottom: "152px", zIndex: 50 }}
       >
         <SocialIcon kind="youtube" size={52} />
       </a>
