@@ -69,6 +69,19 @@ export default function Katalogi() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
+  // Кнопка "Скачать каталог" в меню шапки ведёт на /<lang>#katalog - открываем окно выбора
+  useEffect(() => {
+    const fromHash = () => {
+      if (window.location.hash !== "#katalog") return;
+      history.replaceState(null, "", window.location.pathname + window.location.search);
+      document.getElementById("katalogi")?.scrollIntoView({ behavior: "smooth" });
+      setOpen(true);
+    };
+    fromHash();
+    window.addEventListener("hashchange", fromHash);
+    return () => window.removeEventListener("hashchange", fromHash);
+  }, []);
+
   const cat = KATALOGI.find((c) => c.id === pick);
 
   const submit = async (e: React.FormEvent) => {

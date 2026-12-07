@@ -1,5 +1,6 @@
 import { MetadataRoute } from "next";
 import { listings } from "@/lib/listings";
+import { KINDS } from "@/lib/kinds";
 import { LANGS } from "@/lib/i18n";
 import { complexes } from "@/lib/complexes";
 import { ARTICLE_LANGS, getArticles } from "@/lib/articles";
@@ -12,6 +13,8 @@ const pages: { path: string; changeFrequency: "weekly" | "monthly"; priority: nu
   { path: "", changeFrequency: "weekly", priority: 1 },
   { path: "/prodazha", changeFrequency: "weekly", priority: 0.9 },
   { path: "/arenda", changeFrequency: "weekly", priority: 0.9 },
+  ...KINDS.sale.map((k) => ({ path: `/prodazha/${k}`, changeFrequency: "weekly" as const, priority: 0.8 })),
+  ...KINDS.rent.map((k) => ({ path: `/arenda/${k}`, changeFrequency: "weekly" as const, priority: 0.8 })),
   ...listings.map((l) => ({
     path: `/obekty/${l.slug}`,
     changeFrequency: "weekly" as const,

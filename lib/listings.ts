@@ -34,22 +34,23 @@ export interface Listing {
   videoId?: string; // ролик на русском канале; нет - на странице вместо видео главное фото
   videoIdEn?: string; // ролик на английском канале
   photos: number;
+  kind?: "studio" | "villa"; // нет - квартира; для меню и страниц /prodazha/<вид>
 }
 
 export const listings: Listing[] = [
   { slug: "inasaridze-7-80", deal: "sale", price: "$180\u00a0000", oldPrice: "$195\u00a0000", priceNum: 180000, area: 80, videoId: "74ibjtRqoYA", videoIdEn: "H5XSmVGARaE", photos: 9 },
   { slug: "inasaridze-7-82", deal: "sale", price: "$205\u00a0000", priceNum: 205000, area: 82, videoId: "Zu1AMrPwhD4", videoIdEn: "UgdtDe3WAhA", photos: 9 },
-  { slug: "villa-gonio", deal: "sale", price: "$299\u00a0000", priceNum: 299000, area: 190, videoId: "e-GLP2Iyjag", videoIdEn: "iwni3Cs8PzU", photos: 8 },
-  { slug: "villa-gonio-2", deal: "sale", price: "$310\u00a0000", priceNum: 310000, area: 190, videoId: "OtqLPF56joA", videoIdEn: "f0fqnNhNuAo", photos: 18 },
+  { slug: "villa-gonio", deal: "sale", price: "$299\u00a0000", priceNum: 299000, area: 190, videoId: "e-GLP2Iyjag", videoIdEn: "iwni3Cs8PzU", photos: 8, kind: "villa" },
+  { slug: "villa-gonio-2", deal: "sale", price: "$310\u00a0000", priceNum: 310000, area: 190, videoId: "OtqLPF56joA", videoIdEn: "f0fqnNhNuAo", photos: 18, kind: "villa" },
   { slug: "shartava-32", deal: "sale", price: "$82\u00a0000", priceNum: 82000, area: 37, videoId: "wxkpyJpioUg", videoIdEn: "ItuNXPxKTVY", photos: 7 },
   { slug: "zgvispiri-1", deal: "sale", price: "$108\u00a0000", priceNum: 108000, area: 50, photos: 11 },
   { slug: "lortkipanidze-6a", deal: "sale", price: "$60\u00a0000", priceNum: 60000, area: 33.5, photos: 9 },
   { slug: "gorgasali-158", deal: "sale", price: "$110\u00a0000", priceNum: 110000, area: 42, videoId: "sRua_HfhRhs", photos: 6 },
-  { slug: "lortkipanidze-24", deal: "sale", price: "$49\u00a0000", priceNum: 49000, area: 29, videoId: "RLc0fYAsbzA", videoIdEn: "sWc3S5wV-vU", photos: 9 },
+  { slug: "lortkipanidze-24", deal: "sale", price: "$49\u00a0000", priceNum: 49000, area: 29, videoId: "RLc0fYAsbzA", videoIdEn: "sWc3S5wV-vU", photos: 9, kind: "studio" },
   { slug: "chavchavadze-93", deal: "sale", price: "$310\u00a0000", priceNum: 310000, area: 180, videoId: "7f0SEomiIVo", videoIdEn: "LTSk_DI3q0o", photos: 10 },
-  { slug: "black-sea-line-30", deal: "sale", price: "$64\u00a0100", priceNum: 64100, area: 30, videoId: "5xJk0PKYr_0", videoIdEn: "ieAOBTOe-S4", photos: 12 },
+  { slug: "black-sea-line-30", deal: "sale", price: "$64\u00a0100", priceNum: 64100, area: 30, videoId: "5xJk0PKYr_0", videoIdEn: "ieAOBTOe-S4", photos: 12, kind: "studio" },
   { slug: "black-sea-line-40", deal: "sale", price: "$84\u00a0000", priceNum: 84000, area: 40, videoId: "7WkNCWl6vsw", videoIdEn: "lVwmIG4fu5A", photos: 10 },
-  { slug: "orbi-city-33", deal: "sale", price: "$53\u00a0550", priceNum: 53550, area: 33, photos: 10 },
+  { slug: "orbi-city-33", deal: "sale", price: "$53\u00a0550", priceNum: 53550, area: 33, photos: 10, kind: "studio" },
   { slug: "abashidze-60", deal: "sale", price: "$131\u00a0250", priceNum: 131250, area: 71, photos: 12 },
   { slug: "eliava-41a", deal: "sale", price: "$91\u00a0350", priceNum: 91350, area: 60, photos: 11 },
   { slug: "eliava-49", deal: "sale", price: "$108\u00a0150", priceNum: 108150, area: 86, photos: 10 },
@@ -57,9 +58,9 @@ export const listings: Listing[] = [
   { slug: "tadzari-18", deal: "sale", price: "$132\u00a0300", priceNum: 132300, area: 84, photos: 8 },
   { slug: "zgvispiri-4", deal: "sale", price: "$100\u00a0800", priceNum: 100800, area: 42, photos: 12 },
   { slug: "gorgasali-163", deal: "rent", price: "$1\u00a0600", priceNum: 1600, area: 160, videoId: "j9yXwK26SUU", videoIdEn: "1L72nxQIYU0", photos: 8 },
-  { slug: "bi-residence-studio", deal: "rent", price: "$400", priceNum: 400, area: 38, videoId: "hbq9hWvEw0Y", photos: 10 },
+  { slug: "bi-residence-studio", deal: "rent", price: "$400", priceNum: 400, area: 38, videoId: "hbq9hWvEw0Y", photos: 10, kind: "studio" },
   { slug: "ahvlediani-14", deal: "rent", price: "$1\u00a0470", priceNum: 1470, area: 125, videoId: "eheTHXlbld0", videoIdEn: "YwMRtgm0Jv8", photos: 11 },
-  { slug: "gorgiladze-98", deal: "rent", price: "$420", priceNum: 420, area: 30, photos: 13 },
+  { slug: "gorgiladze-98", deal: "rent", price: "$420", priceNum: 420, area: 30, photos: 13, kind: "studio" },
   { slug: "gorgasali-158-arenda", deal: "rent", price: "$525", priceNum: 525, area: 42, photos: 6 },
 ];
 
