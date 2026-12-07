@@ -1,23 +1,44 @@
 "use client";
 
+import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
 import { listings } from "@/lib/listings";
 import ListingCard from "./ListingCard";
 import SectionTitle from "./SectionTitle";
 
+// На главной - только лучшие предложения, как на whitewill; все объекты - на /prodazha и /arenda
+const BEST = ["villa-gonio-2", "inasaridze-7-80", "black-sea-line-40"];
+
 export default function SaleCatalog() {
   const { t, lang } = useLanguage();
-  const sale = listings.filter((l) => l.deal === "sale");
+  const sale = BEST.map((s) => listings.find((l) => l.slug === s)!).filter(Boolean);
 
   return (
     <section id="sale" className="py-24 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
-        <SectionTitle title={t("sale.title")} subtitle={t("sale.subtitle")} />
+        <SectionTitle title={t("sale.bestTitle")} subtitle={t("sale.subtitle")} />
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {sale.map((l) => (
             <ListingCard key={l.slug} l={l} lang={lang} />
           ))}
+        </div>
+
+        <div className="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+          <Link
+            href={`/${lang}/prodazha`}
+            className="px-7 py-3.5 rounded-full font-semibold text-sm text-center transition-all hover:opacity-90"
+            style={{ background: "#C9A96E", color: "#0F1C2E", textDecoration: "none" }}
+          >
+            {t("sale.all")} →
+          </Link>
+          <Link
+            href={`/${lang}/arenda`}
+            className="px-7 py-3.5 rounded-full font-semibold text-sm text-center transition-all hover:bg-white/10"
+            style={{ border: "1px solid rgba(201,169,110,0.5)", color: "#C9A96E", textDecoration: "none" }}
+          >
+            {t("rentBlock.title")} →
+          </Link>
         </div>
 
         <div

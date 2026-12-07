@@ -2,14 +2,11 @@
 
 import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
-import { listings } from "@/lib/listings";
-import ListingCard from "./ListingCard";
 import SectionTitle from "./SectionTitle";
 
 // Аренда и блок для владельцев: второстепенные направления, поэтому одним разделом
 export default function RentBlock() {
   const { t, lang } = useLanguage();
-  const rent = listings.filter((l) => l.deal === "rent");
 
   const pickRent = () => {
     window.dispatchEvent(new CustomEvent("pick-deal", { detail: "rent" }));
@@ -27,11 +24,6 @@ export default function RentBlock() {
         <SectionTitle title={t("rentBlock.title")} subtitle={t("rentBlock.subtitle")} />
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          {rent.map((l) => (
-            <ListingCard key={l.slug} l={l} lang={lang} />
-          ))}
-
-          <div className="flex flex-col gap-6">
             <div className="rounded-2xl p-6 sm:p-8 flex-1 flex flex-col justify-center" style={panel}>
               <h3 className="font-cormorant font-semibold text-2xl mb-2" style={{ color: "#F5F0E8" }}>
                 {t("rentBlock.pickTitle")}
@@ -63,7 +55,6 @@ export default function RentBlock() {
                 {t("ownersBlock.btn")}
               </Link>
             </div>
-          </div>
         </div>
       </div>
     </section>

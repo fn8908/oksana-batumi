@@ -846,6 +846,8 @@
   },
   "sale": {
     "title": "Properties for Sale",
+    "bestTitle": "Best offers",
+    "all": "All properties for sale",
     "subtitle": "Apartments and villas in Batumi and Gonio. Every listing has a price and photos; video tours are on our YouTube channel.",
     "perM2": "per m²",
     "details": "View Property",

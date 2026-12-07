@@ -41,6 +41,15 @@ export default function Header() {
     if (el) el.scrollIntoView({ behavior: "smooth" });
   };
 
+  // "Купить" и "Аренда" ведут на отдельные страницы с объектами, остальное - якоря главной
+  const navItems: { key: string; id: string; href?: string }[] = [
+    { key: "nav.buy", id: "sale", href: `/${lang}/prodazha` },
+    { key: "nav.process", id: "how-it-works" },
+    { key: "nav.districts", id: "neighborhoods" },
+    { key: "nav.rent", id: "rent", href: `/${lang}/arenda` },
+    { key: "nav.faq", id: "faq" },
+  ];
+
   const current = LANG_OPTIONS.find((l) => l.code === lang) ?? LANG_OPTIONS[0];
 
   return (
@@ -77,13 +86,16 @@ export default function Header() {
 
           {/* Desktop nav */}
           <nav className="hidden lg:flex items-center gap-8">
-            {[
-              { key: "nav.buy", id: "sale" },
-              { key: "nav.process", id: "how-it-works" },
-              { key: "nav.districts", id: "neighborhoods" },
-              { key: "nav.rent", id: "rent" },
-              { key: "nav.faq", id: "faq" },
-            ].map((item) => (
+            {navItems.map((item) => item.href ? (
+              <a
+                key={item.key}
+                href={item.href}
+                className="text-sm font-nunito transition-colors duration-200 hover:opacity-100"
+                style={{ color: "rgba(245,240,232,0.75)" }}
+              >
+                {t(item.key)}
+              </a>
+            ) : (
               <button
                 key={item.key}
                 onClick={() => scrollTo(item.id)}
@@ -210,13 +222,16 @@ export default function Header() {
             className="lg:hidden py-4 border-t"
             style={{ borderColor: "rgba(201,169,110,0.2)" }}
           >
-            {[
-              { key: "nav.buy", id: "sale" },
-              { key: "nav.process", id: "how-it-works" },
-              { key: "nav.districts", id: "neighborhoods" },
-              { key: "nav.rent", id: "rent" },
-              { key: "nav.faq", id: "faq" },
-            ].map((item) => (
+            {navItems.map((item) => item.href ? (
+              <a
+                key={item.key}
+                href={item.href}
+                className="block w-full text-left py-3 px-2 text-sm font-nunito"
+                style={{ color: "rgba(245,240,232,0.8)" }}
+              >
+                {t(item.key)}
+              </a>
+            ) : (
               <button
                 key={item.key}
                 onClick={() => scrollTo(item.id)}

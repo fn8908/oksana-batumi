@@ -846,6 +846,8 @@
   },
   "sale": {
     "title": "Satılık İlanlar",
+    "bestTitle": "En iyi teklifler",
+    "all": "Satılık tüm ilanlar",
     "subtitle": "Batum ve Gonyo'da daireler ve villalar. Her ilanda fiyat ve fotoğraf var, video turlar YouTube kanalımızda.",
     "perM2": "/ m²",
     "details": "İlanı İncele",
