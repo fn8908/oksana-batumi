@@ -19,7 +19,13 @@ export interface Listing {
     | "black-sea-line-30"
     | "black-sea-line-40"
     | "orbi-city-33"
-    | "gorgasali-158-arenda";
+    | "gorgasali-158-arenda"
+    | "abashidze-60"
+    | "eliava-41a"
+    | "eliava-49"
+    | "zgvispiri-1-karkas"
+    | "tadzari-18"
+    | "zgvispiri-4";
   deal: "sale" | "rent";
   price: string; // пусто - цена по запросу
   oldPrice?: string;
@@ -44,6 +50,12 @@ export const listings: Listing[] = [
   { slug: "black-sea-line-30", deal: "sale", price: "$64\u00a0100", priceNum: 64100, area: 30, videoId: "5xJk0PKYr_0", videoIdEn: "ieAOBTOe-S4", photos: 12 },
   { slug: "black-sea-line-40", deal: "sale", price: "$84\u00a0000", priceNum: 84000, area: 40, videoId: "7WkNCWl6vsw", videoIdEn: "lVwmIG4fu5A", photos: 10 },
   { slug: "orbi-city-33", deal: "sale", price: "$53\u00a0550", priceNum: 53550, area: 33, photos: 10 },
+  { slug: "abashidze-60", deal: "sale", price: "$131\u00a0250", priceNum: 131250, area: 71, photos: 12 },
+  { slug: "eliava-41a", deal: "sale", price: "$91\u00a0350", priceNum: 91350, area: 60, photos: 11 },
+  { slug: "eliava-49", deal: "sale", price: "$108\u00a0150", priceNum: 108150, area: 86, photos: 10 },
+  { slug: "zgvispiri-1-karkas", deal: "sale", price: "$74\u00a0550", priceNum: 74550, area: 50, photos: 9 },
+  { slug: "tadzari-18", deal: "sale", price: "$132\u00a0300", priceNum: 132300, area: 84, photos: 8 },
+  { slug: "zgvispiri-4", deal: "sale", price: "$100\u00a0800", priceNum: 100800, area: 42, photos: 12 },
   { slug: "gorgasali-163", deal: "rent", price: "$1\u00a0600", priceNum: 1600, area: 160, videoId: "j9yXwK26SUU", videoIdEn: "1L72nxQIYU0", photos: 8 },
   { slug: "bi-residence-studio", deal: "rent", price: "$400", priceNum: 400, area: 38, videoId: "hbq9hWvEw0Y", photos: 10 },
   { slug: "ahvlediani-14", deal: "rent", price: "$1\u00a0470", priceNum: 1470, area: 125, videoId: "eheTHXlbld0", videoIdEn: "YwMRtgm0Jv8", photos: 11 },

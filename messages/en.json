@@ -713,6 +713,135 @@
         "Gas heating",
         "Shops, schools (including Euro-2000), Batumi Mall and DS Mall nearby"
       ]
+    },
+    "abashidze-60": {
+      "title": "3-bedroom apartment, 71 m², renovated and furnished, Homeside Batumi",
+      "address": "Batumi, Homeside Batumi, 60 Haidar Abashidze St",
+      "facts": [
+        "71 m²",
+        "3 bedrooms + living room",
+        "Renovated and furnished",
+        "Good location"
+      ],
+      "apartment": [
+        "Three bedrooms, one of them a kids' room",
+        "Living room with kitchen and dining area",
+        "Kitchen with built-in appliances",
+        "Shower room with washing machine",
+        "Balcony with city views"
+      ],
+      "building": [
+        "Homeside Batumi, completed in 2021",
+        "17 floors, elevator",
+        "Shops, schools and cafes nearby"
+      ]
+    },
+    "eliava-41a": {
+      "title": "2-bedroom apartment, 60 m², renovated, New Boulevard",
+      "address": "Batumi, Casa Di Batumi, 41a Grigol Eliava St",
+      "facts": [
+        "60 m²",
+        "2 bedrooms + living room",
+        "Renovated, unfurnished",
+        "New Boulevard"
+      ],
+      "apartment": [
+        "Two separate bedrooms, one with a balcony",
+        "Separate living room with a balcony",
+        "Separate kitchen",
+        "No furniture or appliances - furnish it your way",
+        "Central heating pipes for radiators already installed"
+      ],
+      "building": [
+        "Casa Di Batumi, 18 floors",
+        "All utility bills paid",
+        "A few minutes to the sea"
+      ]
+    },
+    "eliava-49": {
+      "title": "Corner apartment 86 m² with sea view, black frame",
+      "address": "Batumi, Citron Residence, 49 Grigol Eliava St",
+      "facts": [
+        "86 m²",
+        "Corner unit",
+        "Wraparound balcony",
+        "Sea view"
+      ],
+      "apartment": [
+        "Black frame - layout and renovation your way",
+        "Panoramic windows on two sides",
+        "Wraparound balcony",
+        "View of the sea and the boulevard"
+      ],
+      "building": [
+        "Citron Residence on New Boulevard, 16 floors",
+        "5 minutes' walk to the sea",
+        "All amenities nearby"
+      ]
+    },
+    "zgvispiri-1-karkas": {
+      "title": "1-bedroom apartment, 50 m², white frame, New Boulevard Residence",
+      "address": "Batumi, New Boulevard Residence, 1 Zghvisipiri St",
+      "facts": [
+        "50 m²",
+        "Separate bedroom",
+        "White frame",
+        "New Boulevard"
+      ],
+      "apartment": [
+        "Separate bright bedroom with a balcony",
+        "Separate bright living room with a balcony",
+        "White frame - finish to your taste",
+        "Central heating"
+      ],
+      "building": [
+        "New Boulevard Residence, 13 floors",
+        "Gas in the building",
+        "All utility bills paid"
+      ]
+    },
+    "tadzari-18": {
+      "title": "84 m² apartment, 2 bright bedrooms, near Shartava Avenue",
+      "address": "Batumi, 18 Tadzari St",
+      "facts": [
+        "84 m²",
+        "2 bedrooms + living room",
+        "Separate kitchen",
+        "Near the stadium"
+      ],
+      "apartment": [
+        "Two bright bedrooms",
+        "Living room with a balcony",
+        "Separate kitchen and a large bathroom",
+        "Interior doors and a stretch ceiling are included in the price",
+        "Only furniture and appliances are needed"
+      ],
+      "building": [
+        "Gas in the building",
+        "All utility bills paid",
+        "Next to Shartava Avenue, the stadium and shops"
+      ]
+    },
+    "zgvispiri-4": {
+      "title": "1-bedroom apartment, 42 m², 100 meters to the sea, Al Mare",
+      "address": "Batumi, Al Mare, 4 Zghvisipiri St",
+      "facts": [
+        "42 m²",
+        "Separate bedroom",
+        "Renovated with appliances",
+        "100 m to the sea"
+      ],
+      "apartment": [
+        "Separate bright bedroom with a balcony",
+        "Living room with kitchen and a balcony",
+        "Renovated, furnished and equipped - ready to move in",
+        "Central heating"
+      ],
+      "building": [
+        "Al Mare on New Boulevard, completed in 2022",
+        "Modern lobby with elevators",
+        "Batumi View, the beach, cafes and shops nearby"
+      ]
     }
   },
   "sale": {

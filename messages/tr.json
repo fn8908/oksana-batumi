@@ -713,6 +713,135 @@
         "Doğalgaz ısıtma",
         "Yakında marketler, okullar (Euro-2000 dahil), Batumi Mall ve DS Mall"
       ]
+    },
+    "abashidze-60": {
+      "title": "3+1 daire, 71 m², tadilatlı ve eşyalı, Homeside Batumi",
+      "address": "Batum, Homeside Batumi, Haidar Abashidze Caddesi 60",
+      "facts": [
+        "71 m²",
+        "3 yatak odası + salon",
+        "Tadilatlı ve eşyalı",
+        "İyi konum"
+      ],
+      "apartment": [
+        "Üç yatak odası, biri çocuk odası",
+        "Mutfak ve yemek alanlı salon",
+        "Ankastre cihazlı mutfak",
+        "Duşlu banyo ve çamaşır makinesi",
+        "Şehir manzaralı balkon"
+      ],
+      "building": [
+        "Homeside Batumi, 2021'de teslim",
+        "17 kat, asansör",
+        "Yakında marketler, okullar ve kafeler"
+      ]
+    },
+    "eliava-41a": {
+      "title": "2+1 daire, 60 m², tadilatlı, Yeni Bulvar",
+      "address": "Batum, Casa Di Batumi, Grigol Eliava Caddesi 41a",
+      "facts": [
+        "60 m²",
+        "2 yatak odası + salon",
+        "Tadilatlı, eşyasız",
+        "Yeni Bulvar"
+      ],
+      "apartment": [
+        "İki ayrı yatak odası, biri balkonlu",
+        "Balkonlu ayrı salon",
+        "Ayrı mutfak",
+        "Eşya ve beyaz eşya yok - kendi zevkinize göre",
+        "Merkezi ısıtma radyatör boruları hazır"
+      ],
+      "building": [
+        "Casa Di Batumi, 18 kat",
+        "Tüm faturalar ödenmiş",
+        "Denize birkaç dakika"
+      ]
+    },
+    "eliava-49": {
+      "title": "Deniz manzaralı köşe daire 86 m², kaba inşaat",
+      "address": "Batum, Citron Residence, Grigol Eliava Caddesi 49",
+      "facts": [
+        "86 m²",
+        "Köşe daire",
+        "Çepeçevre balkon",
+        "Deniz manzarası"
+      ],
+      "apartment": [
+        "Kaba inşaat - plan ve tadilat size kalmış",
+        "İki cephede panoramik pencereler",
+        "Çepeçevre balkon",
+        "Deniz ve bulvar manzarası"
+      ],
+      "building": [
+        "Yeni Bulvar'da Citron Residence, 16 kat",
+        "Denize 5 dakika yürüme",
+        "Tüm altyapı yakında"
+      ]
+    },
+    "zgvispiri-1-karkas": {
+      "title": "1+1 daire, 50 m², beyaz karkas, New Boulevard Residence",
+      "address": "Batum, New Boulevard Residence, Zghvisipiri Caddesi 1",
+      "facts": [
+        "50 m²",
+        "1+1, ayrı yatak odası",
+        "Beyaz karkas",
+        "Yeni Bulvar"
+      ],
+      "apartment": [
+        "Balkonlu aydınlık ayrı yatak odası",
+        "Balkonlu aydınlık ayrı salon",
+        "Beyaz karkas - tadilat zevkinize göre",
+        "Merkezi ısıtma"
+      ],
+      "building": [
+        "New Boulevard Residence, 13 kat",
+        "Binada doğalgaz var",
+        "Tüm faturalar ödenmiş"
+      ]
+    },
+    "tadzari-18": {
+      "title": "84 m² daire, 2 aydınlık yatak odası, Shartava Caddesi yakını",
+      "address": "Batum, Tadzari Caddesi 18",
+      "facts": [
+        "84 m²",
+        "2 yatak odası + salon",
+        "Ayrı mutfak",
+        "Stadyuma yakın"
+      ],
+      "apartment": [
+        "İki aydınlık yatak odası",
+        "Balkonlu salon",
+        "Ayrı mutfak ve geniş banyo",
+        "İç kapılar ve gergi tavan fiyata dahil",
+        "Sadece mobilya ve beyaz eşya gerekli"
+      ],
+      "building": [
+        "Binada doğalgaz var",
+        "Tüm faturalar ödenmiş",
+        "Shartava Caddesi, stadyum ve marketler yakında"
+      ]
+    },
+    "zgvispiri-4": {
+      "title": "1+1 daire, 42 m², denize 100 metre, Al Mare",
+      "address": "Batum, Al Mare, Zghvisipiri Caddesi 4",
+      "facts": [
+        "42 m²",
+        "1+1, ayrı yatak odası",
+        "Tadilatlı, beyaz eşyalı",
+        "Denize 100 m"
+      ],
+      "apartment": [
+        "Balkonlu aydınlık ayrı yatak odası",
+        "Mutfaklı ve balkonlu salon",
+        "Tadilatlı, eşyalı - hemen taşınabilirsiniz",
+        "Merkezi ısıtma"
+      ],
+      "building": [
+        "Yeni Bulvar'da Al Mare, 2022'de teslim",
+        "Asansörlü modern lobi",
+        "Batumi View, plaj, kafeler ve marketler yakında"
+      ]
     }
   },
   "sale": {
