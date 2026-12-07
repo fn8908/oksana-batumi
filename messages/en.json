@@ -669,6 +669,50 @@
         "Modern elevators",
         "Clean, green area"
       ]
+    },
+    "orbi-city-33": {
+      "title": "Studio 33 m², 13th floor, sea and mountain view, Orbi City",
+      "address": "Batumi, Orbi City, 7 Khimshiashvili St (Block C) - 13th floor",
+      "facts": [
+        "33 m²",
+        "Furnished studio",
+        "13th floor",
+        "Sea and mountain view"
+      ],
+      "apartment": [
+        "Glass balcony overlooking the mountains, the sea and the promenade",
+        "Sunny side, front of the building",
+        "Furniture and appliances: fridge, washing machine, TV, air conditioner",
+        "Electric stove, microwave, ceramic heater",
+        "Shower room with marble-style finish"
+      ],
+      "building": [
+        "Orbi City complex by the sea and the boulevard",
+        "Khimshiashvili district",
+        "Great for renting out and a stable income"
+      ]
+    },
+    "gorgasali-158-arenda": {
+      "title": "For rent: 1-bedroom apartment, 42 m², Old Batumi",
+      "address": "Batumi, 158 Gorgasali Street - 5th floor",
+      "facts": [
+        "42 m²",
+        "Separate bedroom",
+        "5th floor",
+        "Long-term rent"
+      ],
+      "apartment": [
+        "Full bedroom with a window and balcony access",
+        "The living room also opens onto the balcony",
+        "Balcony faces a quiet inner courtyard",
+        "Furnished kitchen-dining area with appliances",
+        "Shower room and washing machine",
+        "Fully furnished - ready to move in"
+      ],
+      "building": [
+        "Gas heating",
+        "Shops, schools (including Euro-2000), Batumi Mall and DS Mall nearby"
+      ]
     }
   },
   "sale": {

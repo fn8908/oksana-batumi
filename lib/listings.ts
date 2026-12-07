@@ -17,7 +17,9 @@ export interface Listing {
     | "ahvlediani-14"
     | "gorgiladze-98"
     | "black-sea-line-30"
-    | "black-sea-line-40";
+    | "black-sea-line-40"
+    | "orbi-city-33"
+    | "gorgasali-158-arenda";
   deal: "sale" | "rent";
   price: string; // пусто - цена по запросу
   oldPrice?: string;
@@ -41,10 +43,12 @@ export const listings: Listing[] = [
   { slug: "chavchavadze-93", deal: "sale", price: "$310\u00a0000", priceNum: 310000, area: 180, videoId: "7f0SEomiIVo", videoIdEn: "LTSk_DI3q0o", photos: 10 },
   { slug: "black-sea-line-30", deal: "sale", price: "$64\u00a0100", priceNum: 64100, area: 30, videoId: "5xJk0PKYr_0", videoIdEn: "ieAOBTOe-S4", photos: 12 },
   { slug: "black-sea-line-40", deal: "sale", price: "$84\u00a0000", priceNum: 84000, area: 40, videoId: "7WkNCWl6vsw", videoIdEn: "lVwmIG4fu5A", photos: 10 },
+  { slug: "orbi-city-33", deal: "sale", price: "$53\u00a0550", priceNum: 53550, area: 33, photos: 10 },
   { slug: "gorgasali-163", deal: "rent", price: "$1\u00a0600", priceNum: 1600, area: 160, videoId: "j9yXwK26SUU", videoIdEn: "1L72nxQIYU0", photos: 8 },
   { slug: "bi-residence-studio", deal: "rent", price: "$400", priceNum: 400, area: 38, videoId: "hbq9hWvEw0Y", photos: 10 },
   { slug: "ahvlediani-14", deal: "rent", price: "$1\u00a0470", priceNum: 1470, area: 125, videoId: "eheTHXlbld0", videoIdEn: "YwMRtgm0Jv8", photos: 11 },
   { slug: "gorgiladze-98", deal: "rent", price: "$420", priceNum: 420, area: 30, photos: 13 },
+  { slug: "gorgasali-158-arenda", deal: "rent", price: "$525", priceNum: 525, area: 42, photos: 6 },
 ];
 
 // EN, TR, HE смотрят английский ролик, остальные - русский (как кнопка ютуба)

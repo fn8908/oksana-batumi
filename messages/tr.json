@@ -669,6 +669,50 @@
         "Modern asansörler",
         "Temiz havalı, yeşil bölge"
       ]
+    },
+    "orbi-city-33": {
+      "title": "Stüdyo 33 m², 13. kat, deniz ve dağ manzarası, Orbi City",
+      "address": "Batum, Orbi City, Khimshiashvili Caddesi 7 (C Blok) - 13. kat",
+      "facts": [
+        "33 m²",
+        "Eşyalı stüdyo",
+        "13. kat",
+        "Deniz ve dağ manzarası"
+      ],
+      "apartment": [
+        "Dağlara, denize ve sahil yoluna bakan cam balkon",
+        "Güneşli cephe, binanın ön kısmı",
+        "Eşya ve beyaz eşya: buzdolabı, çamaşır makinesi, TV, klima",
+        "Elektrikli ocak, mikrodalga, seramik ısıtıcı",
+        "Mermer görünümlü duş"
+      ],
+      "building": [
+        "Denize ve bulvara yakın Orbi City kompleksi",
+        "Khimshiashvili bölgesi",
+        "Kiraya vermek ve düzenli gelir için ideal"
+      ]
+    },
+    "gorgasali-158-arenda": {
+      "title": "Kiralık: 1+1 daire, 42 m², ayrı yatak odası, Eski Batum",
+      "address": "Batum, Gorgasali Caddesi 158 - 5. kat",
+      "facts": [
+        "42 m²",
+        "1+1, ayrı yatak odası",
+        "5. kat",
+        "Uzun dönem kiralık"
+      ],
+      "apartment": [
+        "Pencereli ve balkona çıkışlı tam yatak odası",
+        "Salon da balkona açılıyor",
+        "Balkon sakin iç avluya bakıyor",
+        "Mobilyalı ve beyaz eşyalı mutfak-yemek alanı",
+        "Duş ve çamaşır makinesi",
+        "Tamamen eşyalı - hemen taşınabilirsiniz"
+      ],
+      "building": [
+        "Doğalgaz ısıtma",
+        "Yakında marketler, okullar (Euro-2000 dahil), Batumi Mall ve DS Mall"
+      ]
     }
   },
   "sale": {
