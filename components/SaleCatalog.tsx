@@ -7,7 +7,7 @@ import ListingCard from "./ListingCard";
 import SectionTitle from "./SectionTitle";
 
 // На главной - только лучшие предложения, как на whitewill; все объекты - на /prodazha и /arenda
-const BEST = ["villa-gonio-2", "abashidze-60", "black-sea-line-40"]; // inasaridze-7-80 скрыт 07.12.2026
+const BEST = ["villa-gonio-2", "inasaridze-7-80", "black-sea-line-40"];
 
 export default function SaleCatalog() {
   const { t, lang } = useLanguage();

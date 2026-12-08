@@ -38,8 +38,8 @@ export interface Listing {
 }
 
 export const listings: Listing[] = [
-  // СКРЫТО 07.12.2026 по просьбе владельца, вернуть - убрать "// ": { slug: "inasaridze-7-80", deal: "sale", price: "$180\u00a0000", oldPrice: "$195\u00a0000", priceNum: 180000, area: 80, videoId: "74ibjtRqoYA", videoIdEn: "H5XSmVGARaE", photos: 9 },
-  // СКРЫТО 07.12.2026 по просьбе владельца, вернуть - убрать "// ": { slug: "inasaridze-7-82", deal: "sale", price: "$205\u00a0000", priceNum: 205000, area: 82, videoId: "Zu1AMrPwhD4", videoIdEn: "UgdtDe3WAhA", photos: 9 },
+  { slug: "inasaridze-7-80", deal: "sale", price: "$180\u00a0000", oldPrice: "$195\u00a0000", priceNum: 180000, area: 80, videoId: "74ibjtRqoYA", videoIdEn: "H5XSmVGARaE", photos: 9 },
+  { slug: "inasaridze-7-82", deal: "sale", price: "$205\u00a0000", priceNum: 205000, area: 82, videoId: "Zu1AMrPwhD4", videoIdEn: "UgdtDe3WAhA", photos: 9 },
   { slug: "villa-gonio", deal: "sale", price: "$299\u00a0000", priceNum: 299000, area: 190, videoId: "e-GLP2Iyjag", videoIdEn: "iwni3Cs8PzU", photos: 8, kind: "villa" },
   { slug: "villa-gonio-2", deal: "sale", price: "$310\u00a0000", priceNum: 310000, area: 190, videoId: "OtqLPF56joA", videoIdEn: "f0fqnNhNuAo", photos: 18, kind: "villa" },
   { slug: "shartava-32", deal: "sale", price: "$82\u00a0000", priceNum: 82000, area: 37, videoId: "wxkpyJpioUg", videoIdEn: "ItuNXPxKTVY", photos: 7 },
