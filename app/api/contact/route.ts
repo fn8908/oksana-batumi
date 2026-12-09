@@ -108,6 +108,11 @@ export async function POST(req: NextRequest) {
 
   if (comment) message += `\n💬 <b>Комментарий:</b> ${comment}\n`;
   if (lang) message += `\n🌐 <b>Язык:</b> ${lang.toUpperCase()}\n`;
+  const country = req.headers.get("x-vercel-ip-country");
+  if (country) {
+    const cname = new Intl.DisplayNames(["ru"], { type: "region" }).of(country) ?? country;
+    message += `🌍 <b>Страна:</b> ${cname}\n`;
+  }
   if (traffic) message += `📡 <b>Откуда:</b> ${String(traffic).replace(/[<>&]/g, "")}\n`;
 
   message += `\n━━━━━━━━━━━━━━━\n`;

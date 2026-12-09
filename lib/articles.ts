@@ -32,7 +32,7 @@ export function getArticle(lang: string, slug: string): Article | undefined {
   return getArticles(lang).find((a) => a.slug === slug);
 }
 
-function parse(slug: string, lang: ArticleLang, raw: string): Article {
+export function parse(slug: string, lang: ArticleLang, raw: string): Article {
   const [head, ...rest] = raw.split("\n---\n");
   const meta = Object.fromEntries(
     head.split("\n").map((l) => [l.slice(0, l.indexOf(":")).trim(), l.slice(l.indexOf(":") + 1).trim()])

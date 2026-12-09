@@ -4,6 +4,13 @@ import { useLanguage } from "@/context/LanguageContext";
 
 const anchorIds = ["sale", "neighborhoods", "how-it-works", "contact-form"];
 
+// Страницы для покупателей из других стран (lib/kupitIz.ts) - только языки, где есть текст
+const KUPIT_IZ_LINKS: Record<string, [string, string][]> = {
+  ru: [["izrailya", "Покупателям из Израиля"], ["baltii", "Покупателям из Балтии"]],
+  en: [["izrailya", "Buyers from Israel"], ["baltii", "Buyers from the Baltics"]],
+  he: [["izrailya", "לקונים מישראל"]],
+};
+
 export default function Footer() {
   const { t, tArr, lang } = useLanguage();
 
@@ -92,6 +99,17 @@ export default function Footer() {
                   </a>
                 </li>
               )}
+              {(KUPIT_IZ_LINKS[lang] ?? []).map(([slug, text]) => (
+                <li key={slug}>
+                  <a
+                    href={`/${lang}/kupit-iz/${slug}`}
+                    className="text-sm transition-colors hover:text-gold"
+                    style={{ color: "rgba(245,240,232,0.75)" }}
+                  >
+                    {text}
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
 

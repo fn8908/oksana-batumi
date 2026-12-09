@@ -5,6 +5,7 @@ import { LANGS } from "@/lib/i18n";
 import { complexes } from "@/lib/complexes";
 import { ARTICLE_LANGS, getArticles } from "@/lib/articles";
 import { PODBORKI_LANGS, podborki } from "@/lib/podborki";
+import { KUPIT_IZ, getKupitIz } from "@/lib/kupitIz";
 
 const SITE = "https://batumi-realty.org";
 
@@ -56,7 +57,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     })),
   ]);
-  return [...zhk, ...podb, ...stati, ...pages.flatMap(({ path, changeFrequency, priority }) =>
+  // Страницы для покупателей из Израиля и Балтии
+  const kupitIz = KUPIT_IZ.flatMap((p) =>
+    p.langs.filter((lang) => getKupitIz(lang, p.slug)).map((lang) => ({
+      url: `${SITE}/${lang}/kupit-iz/${p.slug}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+      alternates: { languages: Object.fromEntries(p.langs.filter((l) => getKupitIz(l, p.slug)).map((l) => [l, `${SITE}/${l}/kupit-iz/${p.slug}`])) },
+    }))
+  );
+  return [...zhk, ...podb, ...stati, ...kupitIz, ...pages.flatMap(({ path, changeFrequency, priority }) =>
     LANGS.map((lang) => ({
       url: `${SITE}/${lang}${path}`,
       lastModified: new Date(),
