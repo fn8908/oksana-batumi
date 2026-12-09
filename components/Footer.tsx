@@ -6,9 +6,10 @@ const anchorIds = ["sale", "neighborhoods", "how-it-works", "contact-form"];
 
 // Страницы для покупателей из других стран (lib/kupitIz.ts) - только языки, где есть текст
 const KUPIT_IZ_LINKS: Record<string, [string, string][]> = {
-  ru: [["izrailya", "Покупателям из Израиля"], ["baltii", "Покупателям из Балтии"]],
+  ru: [["izrailya", "Покупателям из Израиля"], ["baltii", "Покупателям из Балтии"], ["ukrainy", "Покупателям из Украины"]],
   en: [["izrailya", "Buyers from Israel"], ["baltii", "Buyers from the Baltics"]],
   he: [["izrailya", "לקונים מישראל"]],
+  uk: [["ukrainy", "Покупцям з України"]],
 };
 
 export default function Footer() {
