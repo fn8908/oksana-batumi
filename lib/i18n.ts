@@ -4,8 +4,12 @@ import ka from "@/messages/ka.json";
 import tr from "@/messages/tr.json";
 import uk from "@/messages/uk.json";
 import he from "@/messages/he.json";
+import lv from "@/messages/lv.json";
+import et from "@/messages/et.json";
+import lt from "@/messages/lt.json";
+import pl from "@/messages/pl.json";
 
-export const LANGS = ["ru", "en", "ka", "tr", "uk", "he"] as const;
+export const LANGS = ["ru", "en", "ka", "tr", "uk", "he", "lv", "et", "lt", "pl"] as const;
 export type Lang = (typeof LANGS)[number];
 export type Messages = typeof ru;
 
@@ -20,6 +24,10 @@ export const OG_LOCALES: Record<Lang, string> = {
   tr: "tr_TR",
   uk: "uk_UA",
   he: "he_IL",
+  lv: "lv_LV",
+  et: "et_EE",
+  lt: "lt_LT",
+  pl: "pl_PL",
 };
 
 export const messages: Record<Lang, Messages> = {
@@ -29,6 +37,10 @@ export const messages: Record<Lang, Messages> = {
   tr: tr as unknown as Messages,
   uk: uk as unknown as Messages,
   he: he as unknown as Messages,
+  lv: lv as unknown as Messages,
+  et: et as unknown as Messages,
+  lt: lt as unknown as Messages,
+  pl: pl as unknown as Messages,
 };
 
 export function isLang(value: string | undefined): value is Lang {

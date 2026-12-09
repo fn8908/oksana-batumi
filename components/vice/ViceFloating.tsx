@@ -54,7 +54,7 @@ export function socialStyle(kind: keyof typeof ICON_BG, size: number): React.CSS
 
 export default function ViceFloating() {
   const { t, lang } = useLanguage();
-  const YT_URL = ["en", "tr", "he"].includes(lang) ? YT_EN : YT_RU;
+  const YT_URL = ["en", "tr", "he", "lv", "et", "lt", "pl"].includes(lang) ? YT_EN : YT_RU;
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {

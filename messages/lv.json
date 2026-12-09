@@ -1,0 +1,934 @@
+{
+  "nav": {
+    "buy": "Pirkt",
+    "rent": "Īre",
+    "districts": "Rajoni",
+    "process": "Kā notiek pirkšana",
+    "faq": "Jautājumi",
+    "cta": "Saņemt piedāvājumus"
+  },
+  "hero": {
+    "title": "Pirkt dzīvokli, māju vai villu Batumi",
+    "subtitle": "Pārdodam nekustamo īpašumu Batumi un Gonio. Katram objektam - cena un video apskats. Parādīsim klātienē vai videozvanā un pavadīsim darījumu. Arī ilgtermiņa īre - pie mums.",
+    "cta1": "Saņemt piedāvājumus",
+    "cta2": "Skatīt objektus",
+    "fact1": "Video apskats katram objektam",
+    "fact2": "Apskate klātienē vai videozvanā",
+    "fact3": "Cena norādīta uzreiz",
+    "location": "Batumi · Gruzija · 2026",
+    "imageAlt": "Batumi panorāma: pilsēta, jaunbūves, bulvāris, pludmale, kalni, jūra"
+  },
+  "howItWorks": {
+    "title": "Kā notiek pirkšana",
+    "steps": [
+      {
+        "title": "Atlase",
+        "desc": "Jūs nosaucat budžetu un mērķi, mēs atsūtām variantus ar cenām un video"
+      },
+      {
+        "title": "Apskate",
+        "desc": "Klātienē Batumi vai videozvanā, ja esat citā valstī"
+      },
+      {
+        "title": "Dokumenti un līgums",
+        "desc": "Pārbaudām objekta dokumentus, saskaņojam cenu un nosacījumus ar pārdevēju"
+      },
+      {
+        "title": "Reģistrācija un atslēgas",
+        "desc": "Īpašuma tiesības reģistrē Tieslietu namā, jūs saņemat izrakstu un atslēgas"
+      }
+    ]
+  },
+  "neighborhoods": {
+    "title": "Batumi rajoni",
+    "items": [
+      {
+        "name": "Jaunais bulvāris",
+        "desc": "Pirmā līnija un jaunas mājas. Šeit brauc atpūsties, tāpēc dzīvokļus pērk gan sev, gan izīrēšanai.",
+        "price": "Pie jūras",
+        "image": "/8.jpg"
+      },
+      {
+        "name": "Vecpilsēta",
+        "desc": "Atmosfēra un vēsture, zemas mājas, viss ir kājām sasniedzams.",
+        "price": "Vēsturiskais centrs",
+        "image": "/9.jpg"
+      },
+      {
+        "name": "Varoņu aleja",
+        "desc": "Mūsdienīgs centrs. Jaunas mājas ar skatu uz kalniem un jūru.",
+        "price": "Dzīvošanai",
+        "image": "/10.avif"
+      },
+      {
+        "name": "6. maija parks",
+        "desc": "Prestižs rajons pie parka. Kluss, zaļš, līdz jūrai nav tālu.",
+        "price": "Klusais centrs",
+        "image": "/11.jpeg"
+      },
+      {
+        "name": "Gonio / Kobuleti",
+        "desc": "Ārpus pilsētas: mājas un villas, daba un klusums.",
+        "price": "Mājas un villas",
+        "image": "/12.jpg"
+      }
+    ]
+  },
+  "map": {
+    "title": "Adžārijas nekustamā īpašuma karte",
+    "subtitle": "Objekti kartē - noklikšķiniet, lai redzētu sīkāk",
+    "viewDetails": "Skatīt objektu",
+    "loading": "Ielādē karti…",
+    "perMonth": "/mēn.",
+    "legend": {
+      "apartment": "Dzīvoklis",
+      "villa": "Villa",
+      "house": "Māja"
+    },
+    "districts": {
+      "alleyHeroes": "Varoņu aleja",
+      "newBoulevard": "Jaunais bulvāris",
+      "oldTown": "Vecpilsēta",
+      "rustaveli": "Rustaveli",
+      "greenCape": "Zaļais rags",
+      "gonio": "Gonio",
+      "sarpi": "Sarpi",
+      "kobuleti": "Kobuleti"
+    }
+  },
+  "testimonials": {
+    "title": "Ko saka mūsu klienti",
+    "items": [
+      {
+        "text": "Uzrakstīju vienpadsmitos vakarā, no rīta jau bija atbilde ar variantiem. Apskatījām trīs dzīvokļus un izvēlējāmies jau pirmo no parādītajiem pie Varoņu alejas. Dzīvojam jau 8 mēnešus - ne reizi neesam nožēlojuši. Paldies, ka nespiedāt un ļāvāt mierīgi izvēlēties.",
+        "author": "Aleksandrs",
+        "city": "Rīga"
+      },
+      {
+        "text": "Lidoju viena ar diviem bērniem un nedaudz uztraucos - līgums gruzīnu valodā, nepazīstams tirgus. Visu izskaidroja sīki un bez steigas. Tagad īrējam 2+1, bērni iet skolā divu kvartālu attālumā. Esmu ļoti apmierināta, iesaku.",
+        "author": "Jeļena",
+        "city": "Daugavpils"
+      },
+      {
+        "text": "Pārcēlāmies uz Batumi ar skaidru mērķi - dzīvot. Palīdzēja atrast vispirms studiju, pēc tam lielāku divistabu dzīvokli bez jebkādas birokrātijas. Pusotru gadu - ne reizi neesam nožēlojuši izvēli. Normāli puiši, runā par lietu.",
+        "author": "Dmitrijs",
+        "city": "Liepāja"
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Meklējat nekustamo īpašumu Batumi?",
+    "subtitle": "Rakstiet Telegram vai WhatsApp - atsūtīsim variantus ar cenām un video, atbildēsim 2 stundu laikā",
+    "btn": "Atstāt pieteikumu",
+    "formLink": "vai saņemt piedāvājumus caur formu →"
+  },
+  "footer": {
+    "tagline": "BATUMI REALTY - Batumi nekustamo īpašumu aģentu kopiena",
+    "copyright": "© 2024 Batumi Realty. Visas tiesības aizsargātas.",
+    "nav": "Navigācija",
+    "contacts": "Kontakti",
+    "links": [
+      "Pirkt",
+      "Rajoni",
+      "Kā notiek pirkšana",
+      "Saņemt piedāvājumus"
+    ],
+    "schedule": "Pieteikumus pieņemam katru dienu 9:00-22:00 (GMT+4)",
+    "privacy": "Privātuma politika"
+  },
+  "whyBatumi": {
+    "title": "Kāpēc Batumi - dzīvei un biznesam",
+    "subtitle": "Mūsdienīga un ērta vide uzņēmējiem, attālinātajiem speciālistiem un ģimenēm, kas novērtē stabilitāti, brīvību un starptautiskas iespējas.",
+    "tagline": "Batumi - optimāls brīvības, stabilitātes un izaugsmes iespēju apvienojums",
+    "items": [
+      {
+        "icon": "💰",
+        "title": "Nodokļu priekšrocības",
+        "text": "Viens no draudzīgākajiem nodokļu režīmiem reģionā. Individuālajiem komersantiem likme ir tikai 1 %, kas ļauj efektīvi attīstīt biznesu ar minimālu slogu."
+      },
+      {
+        "icon": "🌐",
+        "title": "Interneta brīvība",
+        "text": "Stabils internets bez bloķēšanas. Telegram, YouTube, Instagram, Facebook - viss strādā bez ierobežojumiem un VPN."
+      },
+      {
+        "icon": "🎓",
+        "title": "Mūsdienīga izglītība",
+        "text": "Eiropas standarti, mācības angļu un vācu valodā, Boloņas sistēma. Nekādas ideoloģiskas slodzes."
+      },
+      {
+        "icon": "🏛️",
+        "title": "Vienkārša uzturēšanās atļauja un vīzas",
+        "text": "Uzturēšanās atļaujas noformēšana ir maksimāli vienkāršota. Saglabājas iespēja saņemt Šengenas vīzas braucieniem pa Eiropu."
+      },
+      {
+        "icon": "🏦",
+        "title": "Banku infrastruktūra",
+        "text": "Ārzemnieki var atvērt kontu un noformēt Visa un Mastercard kartes. Ērti darbam ar ārvalstu partneriem un klientiem."
+      },
+      {
+        "icon": "✈️",
+        "title": "Transporta pieejamība",
+        "text": "Lidosta strādā stabili, ir tiešie reisi uz Eiropu un NVS valstīm. Uzticama loģistika bez pārtraukumiem."
+      },
+      {
+        "icon": "🔓",
+        "title": "Bez sankciju ierobežojumiem",
+        "text": "Starptautiskas piegādes, bankas pārskaitījumi no ārzemēm un starptautiska biznesa vešana - bez ierobežojumiem."
+      },
+      {
+        "icon": "₿",
+        "title": "Elastīga pieeja kriptovalūtai",
+        "text": "Nav stingru aizliegumu izmantot kriptovalūtu. Ar digitālajiem aktīviem var strādāt spēkā esošo likumu ietvaros."
+      }
+    ]
+  },
+  "thankYou": {
+    "heading": "Paldies par pieteikumu!",
+    "subtext": "Sazināsimies ar jums 2 stundu laikā Telegram vai WhatsApp.",
+    "back": "Uz sākumlapu"
+  },
+  "floatingCta": {
+    "telegram": "Rakstīt Telegram",
+    "youtube": "Atvērt YouTube"
+  },
+  "meta": {
+    "title": "Pirkt dzīvokli Batumi: nekustamā īpašuma pārdošana un īre - Batumi Realty",
+    "description": "Dzīvokļi, mājas un villas Batumi un Gonio pārdošanā: cena, foto un video apskats katram objektam. Apskate klātienē vai videozvanā, darījuma pavadīšana. Ilgtermiņa īre.",
+    "ogDescription": "Nekustamais īpašums Batumi un Gonio pārdošanā un īrei. Cena un video apskats katram objektam.",
+    "ogAlt": "Batumi Realty - nekustamais īpašums Batumi",
+    "keywords": [
+      "pirkt dzīvokli Batumi",
+      "nekustamais īpašums Batumi",
+      "dzīvokļu pārdošana Batumi",
+      "pirkt māju Batumi",
+      "villa Batumi",
+      "dzīvoklis Batumi pie jūras",
+      "dzīvokļu īre Batumi",
+      "nekustamā īpašuma aģents Batumi"
+    ],
+    "orgDescription": "Batumi nekustamo īpašumu aģentu kopiena. Dzīvokļu, māju un villu pārdošana un īre Batumi un Gonio.",
+    "city": "Batumi",
+    "country": "Gruzija"
+  },
+  "leadForm": {
+    "name": "Jūsu vārds",
+    "contact": "Tālrunis, WhatsApp vai Telegram",
+    "comment": "Jautājums vai ērts laiks apskatei",
+    "submit": "Nosūtīt pieteikumu",
+    "sending": "Nosūtām...",
+    "consent": "Nospiežot pogu, jūs piekrītat",
+    "consentLink": "privātuma politikai"
+  },
+  "listing": {
+    "sale": "Pārdošana",
+    "rent": "Īre",
+    "telegram": "Rakstīt Telegram - cena, dokumenti, apskate",
+    "about": "Par objektu",
+    "building": "Māja un atrašanās vieta",
+    "request": "Atstāt pieteikumu",
+    "subject": "Objekts",
+    "viewing": "Pieteikties apskatei",
+    "viewingText": "Parādīsim objektu klātienē vai videozvanā, ja neesat Batumi. Atbildēsim 2 stundu laikā.",
+    "inPerson": "Atnākšu klātienē",
+    "videoCall": "Videozvanā",
+    "other": "Citi objekti",
+    "tgText": "Labdien! Mani interesē objekts:"
+  },
+  "owners": {
+    "metaTitle": "Pārdot vai izīrēt dzīvokli Batumi",
+    "metaDescription": "Palīdzēsim pārdot vai izīrēt dzīvokli Batumi: cenas novērtējums, video apskats, apskates pircējiem un īrniekiem.",
+    "heading": "Pārdot vai izīrēt dzīvokli Batumi",
+    "intro": "Jums pieder dzīvoklis vai māja Batumi? Atradīsim pircēju vai ilgtermiņa īrnieku.",
+    "steps": [
+      "Novērtējam dzīvokli un nosaucam reālo tirgus cenu",
+      "Uzfilmējam video apskatu un publicējam to mūsu YouTube kanālā un mājaslapā",
+      "Piedāvājam objektu pircējiem un īrniekiem Gruzijā un ārzemēs",
+      "Rīkojam apskates un pavadām darījumu"
+    ],
+    "telegram": "Rakstīt Telegram",
+    "formHeading": "Vai atstājiet pieteikumu",
+    "commentPlaceholder": "Adrese, platība, pārdot vai izīrēt, vēlamā cena",
+    "subject": "Īpašnieks: vēlas pārdot vai izīrēt"
+  },
+  "privacy": {
+    "title": "Privātuma politika",
+    "sections": [
+      {
+        "h": "Kas apstrādā datus",
+        "p": [
+          "Vietne batumi-realty.org pieder nekustamo īpašumu aģentu kopienai Batumi Realty (Batumi, Gruzija). Visos jautājumos par jūsu datiem rakstiet Telegram: @ALazarev095 vai WhatsApp: +995 511 53 65 04."
+        ]
+      },
+      {
+        "h": "Kādus datus mēs vācam",
+        "p": [
+          "Datus, kurus jūs paši norādāt pieteikuma formā vai Google reklāmas formā: vārdu, tālruni, WhatsApp vai Telegram, e-pasta adresi, komentāru, vēlmes attiecībā uz nekustamo īpašumu.",
+          "Tehniskos datus par vietnes apmeklējumu: IP adresi, ierīces un pārlūkprogrammas veidu, lapas, no kurām jūs atnācāt, un darbības vietnē. Tos vāc analītikas pakalpojumi, izmantojot sīkdatnes."
+        ]
+      },
+      {
+        "h": "Kādam nolūkam",
+        "p": [
+          "Lai sazinātos ar jums par pieteikumu, atlasītu objektu, vienotos par apskati un pavadītu pirkuma-pārdevuma vai īres darījumu.",
+          "Lai saprastu, kāda reklāma un kuras lapas darbojas, un uzlabotu vietni."
+        ]
+      },
+      {
+        "h": "Kam dati tiek nodoti",
+        "p": [
+          "Tikai Batumi Realty kopienas nekustamo īpašumu aģentiem, kuri strādā ar jūsu pieteikumu. Mēs nepārdodam un nenododam jūsu datus trešajām personām reklāmas nolūkos.",
+          "Analītikas un reklāmas pakalpojumi: Google (Google Ads, Google Analytics) un Yandex (Yandex Metrica) saņem tehniskos datus par apmeklējumu saskaņā ar savām privātuma politikām."
+        ]
+      },
+      {
+        "h": "Cik ilgi glabājam",
+        "p": [
+          "Pieteikuma datus glabājam, kamēr strādājam ar to, un ne ilgāk kā 3 gadus pēc pēdējā kontakta ar jums. Pēc jūsu lūguma dzēsīsim tos agrāk."
+        ]
+      },
+      {
+        "h": "Jūsu tiesības",
+        "p": [
+          "Jūs varat uzzināt, kādi jūsu dati mums ir, labot tos vai lūgt tos dzēst. Rakstiet Telegram @ALazarev095 vai WhatsApp +995 511 53 65 04 - atbildēsim 10 dienu laikā.",
+          "Sīkdatnes var atslēgt pārlūkprogrammas iestatījumos. Vietne turpinās darboties."
+        ]
+      },
+      {
+        "h": "Izmaiņas",
+        "p": [
+          "Politika ir spēkā no 2026. gada 12. novembra. Izmaiņu gadījumā mēs atjaunināsim šo lapu."
+        ]
+      }
+    ]
+  },
+  "listings": {
+    "inasaridze-7-80": {
+      "title": "Dzīvoklis 3+1, 80 m², 25. stāvs, skats uz jūru",
+      "address": "Batumi, Inasaridze iela 7",
+      "facts": [
+        "80 m²",
+        "3 guļamistabas + viesistaba ar virtuvi",
+        "25. stāvs",
+        "Jauns, neviens nav dzīvojis"
+      ],
+      "apartment": [
+        "Remonts taisīts sev: grīdas apsilde visā dzīvoklī, keramiskais granīts",
+        "Apkure ar ekonomisku gāzes katlu",
+        "Virtuve ar kvarca darba virsmu, visa tehnika uz vietas: trauku mazgājamā mašīna, cepeškrāsns, mikroviļņu krāsns, gāzes plīts, divkameru ledusskapis",
+        "Veļas mašīna ar žāvētāju, liels izvelkams dīvāns",
+        "Daudz vietas mantu glabāšanai",
+        "Vannasistaba ar logu, Grohe santehnika, Schneider elektroinstalācija",
+        "Divi balkoni ar skatu uz jūru un kalniem"
+      ],
+      "building": [
+        "Pazemes autostāvvieta",
+        "Veikals \"Magnit\" mājā",
+        "Divi lifti, tikai četri dzīvokļi stāvā",
+        "Māja nodota ekspluatācijā atbilstoši dokumentiem"
+      ]
+    },
+    "inasaridze-7-82": {
+      "title": "Dzīvoklis 3+1, 82 m², 25. stāvs, skats uz jūru un kalniem",
+      "address": "Batumi, Inasaridze iela 7 - Grand Mall rajons, 5 minūtes līdz pludmalei",
+      "facts": [
+        "82 m²",
+        "3 guļamistabas + viesistaba ar virtuvi",
+        "25. stāvs",
+        "Jauns, neviens nav dzīvojis"
+      ],
+      "apartment": [
+        "Remonts taisīts sev: grīdas apsilde visā dzīvoklī, keramiskais granīts",
+        "Apkure ar ekonomisku gāzes katlu",
+        "Virtuve ar kvarca darba virsmu, visa tehnika uz vietas: trauku mazgājamā mašīna, cepeškrāsns, mikroviļņu krāsns, gāzes plīts, divkameru ledusskapis",
+        "Veļas mašīna ar žāvētāju, liels izvelkams dīvāns",
+        "Divas guļamistabas ar logiem, trešā bez loga, daudz vietas mantu glabāšanai",
+        "Vannasistaba ar logu, Grohe santehnika, Schneider elektroinstalācija",
+        "Divi balkoni ar skatu uz jūru un kalniem"
+      ],
+      "building": [
+        "Pazemes autostāvvieta",
+        "Veikals \"Magnit\" mājā",
+        "Divi lifti, tikai četri dzīvokļi stāvā",
+        "Māja nodota ekspluatācijā atbilstoši dokumentiem"
+      ]
+    },
+    "gorgasali-163": {
+      "title": "Dzīvoklis 160 m² ar milzīgu terasi, 2 guļamistabas",
+      "address": "Batumi, Gorgasali iela 163 - 4. stāvs",
+      "facts": [
+        "160 m²",
+        "2 guļamistabas + viesistaba ar virtuvi",
+        "Sava terase",
+        "Ilgtermiņa īre"
+      ],
+      "apartment": [
+        "Sava milzīga terase zem jumta: šūpoles, galds un sildītājs",
+        "Divas lielas guļamistabas, bīdāmo durvju skapji ar spoguļiem",
+        "Virtuve-viesistaba, visa tehnika uz vietas: trauku mazgājamā mašīna, plīts, cepeškrāsns, ledusskapis",
+        "Pusdienu galds visai ģimenei",
+        "Dušas telpa un veļas mašīna",
+        "Dzīvoklis ar mēbelēm un tehniku - ievācieties un dzīvojiet"
+      ],
+      "building": [
+        "4. stāvs",
+        "Gorgasali iela, Batumi centrs"
+      ]
+    },
+    "shartava-32": {
+      "title": "Dzīvoklis 1+1, 37 m², augsts stāvs, ar remontu un mēbelēm",
+      "address": "Batumi, Shartava iela 32",
+      "facts": [
+        "37 m²",
+        "Guļamistaba + viesistaba",
+        "Augsts stāvs",
+        "Ar mēbelēm un tehniku"
+      ],
+      "apartment": [
+        "Atsevišķa guļamistaba un viesistaba",
+        "Virtuve ar iebūvētu tehniku: trauku mazgājamā mašīna, cepeškrāsns, mikroviļņu krāsns, plīts",
+        "Divguļamā gulta, liels skapis, dīvāns, pusdienu galds, televizors",
+        "Balts marmors uz grīdas, kondicionieri, plašs priekšnams",
+        "Balkons ar skatu uz visu pilsētu",
+        "Pilns remonts, visas mēbeles un tehnika paliek - var ievākties uzreiz"
+      ],
+      "building": [
+        "Jauna māja ar plašu vestibilu un liftiem",
+        "Piemērots gan dzīvošanai, gan izīrēšanai"
+      ]
+    },
+    "villa-gonio": {
+      "title": "Villa 190 m², 3 stāvi, jumta terase ar skatu uz jūru",
+      "address": "Gonio, slēgts ciemats - 15 minūtes līdz Batumi centram",
+      "facts": [
+        "190 m²",
+        "3 guļamistabas, 3 vannasistabas",
+        "Jumta terase",
+        "Ar remontu un mēbelēm"
+      ],
+      "apartment": [
+        "Trīs guļamistabas, katrai sava vannasistaba un garderobe",
+        "Viesistaba ar panorāmas logiem",
+        "Atsevišķa virtuve ar iebūvētu tehniku",
+        "Veļas telpa",
+        "Jumta terase ar skatu uz jūru",
+        "Savs pagalms un autostāvvieta",
+        "2026. gadā celta māja ar remontu un mēbelēm - var ievākties uzreiz"
+      ],
+      "building": [
+        "Slēgts ciemats ar 10 villām, iebraukšana tikai iedzīvotājiem",
+        "Līdz Batumi centram 15 minūtes, līdz jūrai 12 minūtes ar auto",
+        "Piemērota uzturēšanās atļaujas saņemšanai",
+        "Iespējams nomaksas plāns vai hipotēka"
+      ]
+    },
+    "zgvispiri-1": {
+      "title": "Dzīvoklis 1+1, 50 m², ar remontu, divi balkoni",
+      "address": "Batumi, Zgvispiri iela 1",
+      "facts": [
+        "50 m²",
+        "Guļamistaba + viesistaba ar virtuvi",
+        "Divi balkoni",
+        "Ar remontu"
+      ],
+      "apartment": [
+        "Atsevišķa gaiša guļamistaba ar balkonu",
+        "Atsevišķa viesistaba ar virtuvi, arī ar balkonu",
+        "Dzīvoklis pilnībā izremontēts"
+      ],
+      "building": []
+    },
+    "lortkipanidze-6a": {
+      "title": "Dzīvoklis 1+1, 33,5 m², jauns remonts, jauna māja",
+      "address": "Batumi, Grigol Lortkipanidze iela 6a",
+      "facts": [
+        "33,5 m²",
+        "Atsevišķa guļamistaba",
+        "Jauns remonts",
+        "Jauna māja"
+      ],
+      "apartment": [
+        "Atsevišķa guļamistaba",
+        "Jauns remonts",
+        "No mēbelēm paliek gulta un virtuve",
+        "Sadzīves tehnikas nav"
+      ],
+      "building": [
+        "Jauna māja"
+      ]
+    },
+    "villa-gonio-2": {
+      "title": "Villa 190 m², 3 stāvi, skats uz kalniem, Batumi un jūru",
+      "address": "Gonio (Akhalsopeli), slēgts kotedžu ciemats",
+      "facts": [
+        "190 m²",
+        "3 stāvi",
+        "3 guļamistabas ar sanitārajiem mezgliem",
+        "Segta terase"
+      ],
+      "apartment": [
+        "Pirmais stāvs: plaša viesistaba ar panorāmas logu, atsevišķa virtuve un viesu tualete",
+        "Otrais stāvs: divas guļamistabas, katrai savs sanitārais mezgls, vienai arī garderobe",
+        "Trešais stāvs: guļamistaba ar sanitāro mezglu un segta terase ar skatu uz kalniem, Batumi un jūru",
+        "Uz terases mīkstās mēbeles atpūtai, vasaras virtuve jau pasūtīta",
+        "Gāzes apkure: grīdas apsilde un radiatori",
+        "Villas teritoriju drīz iežogos",
+        "Iespējama hipotēka. Reālam pircējam cena ir apspriežama, pilnas apmaksas gadījumā - laba atlaide"
+      ],
+      "building": [
+        "Privāts slēgts kotedžu ciemats Gonio (Akhalsopeli)",
+        "Ciematā būs baseins, zemnieku produktu veikals, kafejnīca un autostāvvieta",
+        "Apkārt hurmu un mandarīnu dārzi"
+      ]
+    },
+    "gorgasali-158": {
+      "title": "Dzīvoklis 1+1, 42 m², atsevišķa guļamistaba, Vecais Batumi",
+      "address": "Batumi, Gorgasali iela 158 - 5. stāvs",
+      "facts": [
+        "42 m²",
+        "1+1, atsevišķa guļamistaba",
+        "5. stāvs",
+        "7 minūtes līdz jūrai"
+      ],
+      "apartment": [
+        "Pilnvērtīga guļamistaba ar logu un izeju uz balkonu",
+        "Arī viesistabai ir izeja uz balkonu",
+        "Balkons vērsts uz iekšpagalmu - klusi",
+        "Virtuve-ēdamistaba ar mēbelēm un tehniku",
+        "Dušas telpa un veļas mašīna"
+      ],
+      "building": [
+        "Dzīvojamā māja nodota ekspluatācijā atbilstoši dokumentiem",
+        "Gāzes apkure",
+        "Tuvumā veikali, skolas (tostarp Euro-2000), Batumi Mall un DS Mall"
+      ]
+    },
+    "bi-residence-studio": {
+      "title": "Studija 38 m² ar skatu uz jūru, 200 m līdz pludmalei",
+      "address": "Batumi, dzīvojamais komplekss Bi Residence, Nijaradze iela 18 - 11. stāvs",
+      "facts": [
+        "38 m²",
+        "Skats uz jūru",
+        "11. stāvs",
+        "Ilgtermiņa īre no 1 gada"
+      ],
+      "apartment": [
+        "Logi visas sienas platumā un balkons ar skatu uz jūru",
+        "Iebūvēta virtuve ar apgaismojumu un visu tehniku",
+        "Liela gulta, televizors, veļas mašīna",
+        "Grīdas apsilde, skujiņas rakstā ieklāta grīda, duša ar marmora imitāciju"
+      ],
+      "building": [
+        "Jauns dzīvojamais komplekss Bi Residence pie Jaunā bulvāra",
+        "Mājā ir sporta zāle, baseins, pirts un kafejnīca",
+        "200 metri līdz jūrai"
+      ]
+    },
+    "lortkipanidze-24": {
+      "title": "Studija 29 m² ar jaunu remontu un balkonu, dzīvojamais komplekss Your Space",
+      "address": "Batumi, Grigol Lortkipanidze iela 24 - 12. stāvs",
+      "facts": [
+        "29 m²",
+        "Studija",
+        "12. stāvs no 26",
+        "Jauns remonts"
+      ],
+      "apartment": [
+        "Gaiša istaba ar logu līdz grīdai un izeju uz balkonu",
+        "Balkons ar skatu uz kalniem",
+        "Jauns remonts: lamināts, punktveida apgaismojums, gludas sienas",
+        "Sanitārais mezgls ar dušu",
+        "Bez mēbelēm un virtuves - iekārtosiet pēc savas gaumes"
+      ],
+      "building": [
+        "Dzīvojamais komplekss Your Space, 26 stāvi, nodots 2024. gadā",
+        "Gāze pieslēgta",
+        "Apsargāta teritorija, autostāvvieta",
+        "5 minūtes kājām līdz parkam un jūrai, tuvumā Jaunais bulvāris"
+      ]
+    },
+    "chavchavadze-93": {
+      "title": "Dzīvoklis 3+1, 180 m², 9. stāvs, skats uz pilsētu",
+      "address": "Batumi, Ilia Chavchavadze iela 93",
+      "facts": [
+        "180 m²",
+        "3 guļamistabas + viesistaba",
+        "9. stāvs no 17",
+        "Jauns, neviens nav dzīvojis"
+      ],
+      "apartment": [
+        "Trīs guļamistabas un atsevišķa viesistaba, kopā 180 m²",
+        "Atsevišķa gaiša virtuve ar tehniku un izeju uz balkonu",
+        "No divām guļamistabām arī ir izeja uz balkonu",
+        "Divi sanitārie mezgli",
+        "Atsevišķs priekšnams ar garderobi",
+        "Gāzes apkure, savs katls",
+        "Skats uz pilsētu"
+      ],
+      "building": [
+        "Batumi centrs, Bagrationi rajons, netālu no 6. maija parka",
+        "2019. gadā celta māja, 17 stāvi",
+        "Tikai trīs dzīvokļi stāvā",
+        "Mājā ir ģenerators"
+      ]
+    },
+    "ahvlediani-14": {
+      "title": "Dzīvoklis 125 m² staļinkā, 3 guļamistabas, dizaina remonts",
+      "address": "Batumi, Akhvlediani iela 14 - 1. stāvs",
+      "facts": [
+        "125 m²",
+        "3 guļamistabas + viesistaba",
+        "Griesti 3,5 m",
+        "Ilgtermiņa īre"
+      ],
+      "apartment": [
+        "Staļinka, griesti 3,5 metri",
+        "Stilīgs dizaina remonts",
+        "Plaša viesistaba un plaša virtuve ar ēdamzonu",
+        "Visa nepieciešamā tehnika: veļas mašīna un žāvētājs, trauku mazgājamā mašīna, liels ledusskapis, cepeškrāsns, mikroviļņu krāsns",
+        "Trīs televizori",
+        "Divi sanitārie mezgli",
+        "Gāzes apkure"
+      ],
+      "building": [
+        "1. stāvs",
+        "Akhvlediani iela, 6. maija parka rajons",
+        "Tikai uz ilgu laiku, bez mājdzīvniekiem",
+        "Komunālie pakalpojumi tiek apmaksāti atsevišķi"
+      ]
+    },
+    "gorgiladze-98": {
+      "title": "Studija 30 m² 24. stāvā ar tiešu skatu uz jūru",
+      "address": "Batumi, Gorgiladze iela 98 - 24. stāvs",
+      "facts": [
+        "30 m²",
+        "24. stāvs no 26",
+        "Skats uz jūru un bulvāri",
+        "Ilgtermiņa īre"
+      ],
+      "apartment": [
+        "Tiešs skats uz jūru, pludmali un bulvāri no logiem un balkona",
+        "Jauna tehnika, kuru vēl neviens nav lietojis: liels divkameru ledusskapis, trauku mazgājamā mašīna, indukcijas plīts, mikroviļņu krāsns",
+        "Apkure - grīdas apsilde",
+        "Kondicionieris",
+        "Veļas mašīna un dušas kabīne",
+        "Gulta, dīvāns un ēdamzona"
+      ],
+      "building": [
+        "24. stāvs no 26",
+        "Gorgiladze iela, tuvumā bulvāris un pludmale",
+        "Cena sezonā neceļas",
+        "Bez mājdzīvniekiem, samaksa par pirmo un pēdējo mēnesi"
+      ]
+    },
+    "black-sea-line-30": {
+      "title": "Studija 30 m², 6. stāvs, skats uz jūru un kalniem, dzīvojamais komplekss Black Sea Line",
+      "address": "Gonio, Tsminda Andria Pirveltsodebuli šoseja 7/9",
+      "facts": [
+        "30 m²",
+        "Zonēta studija",
+        "6. stāvs no 10",
+        "Jauns, neviens nav dzīvojis"
+      ],
+      "apartment": [
+        "Studija 30 m² ar atsevišķu guļamzonu aiz koka starpsienas",
+        "Virtuves zona ar tehniku un bāra leti",
+        "Balkons ar skatu uz jūru un kalniem",
+        "Sanitārais mezgls ar dušu",
+        "Gāzes apkure",
+        "Dzīvoklis ir jauns, tajā neviens nav dzīvojis"
+      ],
+      "building": [
+        "Dzīvojamais komplekss Black Sea Line Residence Gonio, līdz jūrai 5 minūtes kājām",
+        "Sava autostāvvieta un āra baseins",
+        "Slēgta teritorija, videonovērošana, reģistratūra",
+        "Mūsdienīgi lifti",
+        "Ekoloģiski tīrs rajons"
+      ]
+    },
+    "black-sea-line-40": {
+      "title": "Dzīvoklis 1+1, 40 m², 7. stāvs, skats uz jūru, dzīvojamais komplekss Black Sea Line",
+      "address": "Gonio, Tsminda Andria Pirveltsodebuli šoseja 7/9",
+      "facts": [
+        "40 m²",
+        "Guļamistaba + viesistaba ar virtuvi",
+        "7. stāvs no 10",
+        "Jauns, neviens nav dzīvojis"
+      ],
+      "apartment": [
+        "Atsevišķa guļamistaba un viesistaba ar virtuvi, kopā 40 m²",
+        "Virtuve ar cepeškrāsni, plīts virsmu un pusdienu galdu",
+        "Balkons ar skatu uz jūru",
+        "Gāzes apkure",
+        "Dzīvoklis ir jauns, tajā neviens nav dzīvojis"
+      ],
+      "building": [
+        "Dzīvojamais komplekss Black Sea Line Residence Gonio, līdz jūrai 5 minūtes kājām",
+        "Sava autostāvvieta un āra baseins",
+        "Slēgta teritorija, videonovērošana, reģistratūra",
+        "Mūsdienīgi lifti",
+        "Ekoloģiski tīrs rajons"
+      ]
+    },
+    "orbi-city-33": {
+      "title": "Studija 33 m², 13. stāvs, skats uz jūru un kalniem, dzīvojamais komplekss Orbi City",
+      "address": "Batumi, dzīvojamais komplekss Orbi City, Khimshiashvili iela 7 (C bloks) - 13. stāvs",
+      "facts": [
+        "33 m²",
+        "Studija ar mēbelēm",
+        "13. stāvs",
+        "Skats uz jūru un kalniem"
+      ],
+      "apartment": [
+        "Stikla balkons ar skatu uz kalniem, jūru un krastmalu",
+        "Saulainā puse, ēkas sākums",
+        "Mēbeles un tehnika: ledusskapis, veļas mašīna, televizors, kondicionieris",
+        "Elektriskā plīts, mikroviļņu krāsns, keramiskais sildītājs",
+        "Dušas telpa ar marmora imitācijas apdari"
+      ],
+      "building": [
+        "Dzīvojamais komplekss Orbi City pie jūras un bulvāra",
+        "Khimshiashvili rajons",
+        "Ērti izīrēšanai un stabiliem ienākumiem"
+      ]
+    },
+    "gorgasali-158-arenda": {
+      "title": "Īrei: dzīvoklis 1+1, 42 m², atsevišķa guļamistaba, Vecais Batumi",
+      "address": "Batumi, Gorgasali iela 158 - 5. stāvs",
+      "facts": [
+        "42 m²",
+        "1+1, atsevišķa guļamistaba",
+        "5. stāvs",
+        "Ilgtermiņa īre"
+      ],
+      "apartment": [
+        "Pilnvērtīga guļamistaba ar logu un izeju uz balkonu",
+        "Arī viesistabai ir izeja uz balkonu",
+        "Balkons vērsts uz iekšpagalmu - klusi",
+        "Virtuve-ēdamistaba ar mēbelēm un tehniku",
+        "Dušas telpa un veļas mašīna",
+        "Visas mēbeles un tehnika - var ievākties"
+      ],
+      "building": [
+        "Gāzes apkure",
+        "Tuvumā veikali, skolas (tostarp Euro-2000), Batumi Mall un DS Mall"
+      ]
+    },
+    "abashidze-60": {
+      "title": "Dzīvoklis 3+1, 71 m², ar remontu un mēbelēm, dzīvojamais komplekss Homeside Batumi",
+      "address": "Batumi, dzīvojamais komplekss Homeside Batumi, Haidar Abashidze iela 60",
+      "facts": [
+        "71 m²",
+        "3 guļamistabas + viesistaba",
+        "Remonts un mēbeles",
+        "Laba atrašanās vieta"
+      ],
+      "apartment": [
+        "Trīs guļamistabas, viena no tām bērnistaba",
+        "Viesistaba ar virtuvi un ēdamzonu",
+        "Virtuve ar iebūvētu tehniku",
+        "Sanitārais mezgls ar dušu un veļas mašīnu",
+        "Balkons ar skatu uz pilsētu"
+      ],
+      "building": [
+        "Dzīvojamais komplekss Homeside Batumi, nodots 2021. gadā",
+        "17 stāvi, lifts",
+        "Tuvumā veikali, skolas un kafejnīcas"
+      ]
+    },
+    "eliava-41a": {
+      "title": "Dzīvoklis 2+1, 60 m², ar remontu, Jaunais bulvāris",
+      "address": "Batumi, dzīvojamais komplekss Casa Di Batumi, Grigol Eliava iela 41a",
+      "facts": [
+        "60 m²",
+        "2 guļamistabas + viesistaba",
+        "Remonts, bez mēbelēm",
+        "Jaunais bulvāris"
+      ],
+      "apartment": [
+        "Divas atsevišķas guļamistabas, viena ar balkonu",
+        "Atsevišķa viesistaba ar balkonu",
+        "Atsevišķa virtuve",
+        "Bez mēbelēm un tehnikas - iekārtosiet pēc savas gaumes",
+        "Caurules centrālās apkures radiatoriem jau ir ierīkotas"
+      ],
+      "building": [
+        "Dzīvojamais komplekss Casa Di Batumi, 18 stāvi",
+        "Visi komunālie maksājumi ir samaksāti",
+        "Līdz jūrai dažas minūtes"
+      ]
+    },
+    "eliava-49": {
+      "title": "Stūra dzīvoklis 86 m² ar skatu uz jūru, melnā karkasa stāvoklī",
+      "address": "Batumi, dzīvojamais komplekss Citron Residence, Grigol Eliava iela 49",
+      "facts": [
+        "86 m²",
+        "Stūra dzīvoklis",
+        "Apļveida balkons",
+        "Skats uz jūru"
+      ],
+      "apartment": [
+        "Melnais karkass - plānojums un remonts pēc jūsu vēlmēm",
+        "Panorāmas logi uz divām pusēm",
+        "Apļveida balkons",
+        "Skats uz jūru un bulvāri"
+      ],
+      "building": [
+        "Dzīvojamais komplekss Citron Residence pie Jaunā bulvāra, 16 stāvi",
+        "Līdz jūrai 5 minūtes kājām",
+        "Visa infrastruktūra tuvumā"
+      ]
+    },
+    "zgvispiri-1-karkas": {
+      "title": "Dzīvoklis 1+1, 50 m², baltā karkasa stāvoklī, dzīvojamais komplekss New Boulevard Residence",
+      "address": "Batumi, dzīvojamais komplekss New Boulevard Residence, Zgvispiri iela 1",
+      "facts": [
+        "50 m²",
+        "1+1, atsevišķa guļamistaba",
+        "Baltais karkass",
+        "Jaunais bulvāris"
+      ],
+      "apartment": [
+        "Atsevišķa gaiša guļamistaba ar balkonu",
+        "Atsevišķa gaiša viesistaba ar balkonu",
+        "Baltais karkass - remonts pēc jūsu gaumes",
+        "Centrālā apkure"
+      ],
+      "building": [
+        "Dzīvojamais komplekss New Boulevard Residence, 13 stāvi",
+        "Mājai pievadīta gāze",
+        "Visi komunālie maksājumi ir samaksāti"
+      ]
+    },
+    "tadzari-18": {
+      "title": "Dzīvoklis 84 m², 2 gaišas guļamistabas, netālu no Shartava prospekta",
+      "address": "Batumi, Tadzari iela 18",
+      "facts": [
+        "84 m²",
+        "2 guļamistabas + viesistaba",
+        "Atsevišķa virtuve",
+        "Netālu stadions"
+      ],
+      "apartment": [
+        "Divas gaišas guļamistabas",
+        "Viesistaba ar balkonu",
+        "Atsevišķa virtuve un liels sanitārais mezgls",
+        "Cenā ietilpst iekšdurvis un iestiepjamie griesti",
+        "Vajag tikai mēbeles un tehniku"
+      ],
+      "building": [
+        "Mājai pievadīta gāze",
+        "Visi komunālie maksājumi ir samaksāti",
+        "Tuvumā Shartava prospekts, stadions un veikali"
+      ]
+    },
+    "zgvispiri-4": {
+      "title": "Dzīvoklis 1+1, 42 m², 100 metri līdz jūrai, dzīvojamais komplekss Al Mare",
+      "address": "Batumi, dzīvojamais komplekss Al Mare, Zgvispiri iela 4",
+      "facts": [
+        "42 m²",
+        "1+1, atsevišķa guļamistaba",
+        "Remonts un tehnika",
+        "100 m līdz jūrai"
+      ],
+      "apartment": [
+        "Atsevišķa gaiša guļamistaba ar balkonu",
+        "Viesistaba ar virtuvi un balkonu",
+        "Remonts, mēbeles un tehnika - var ievākties",
+        "Centrālā apkure"
+      ],
+      "building": [
+        "Dzīvojamais komplekss Al Mare pie Jaunā bulvāra, nodots 2022. gadā",
+        "Mūsdienīgs vestibils ar liftiem",
+        "Tuvumā Batumi View, pludmale, kafejnīcas un veikali"
+      ]
+    }
+  },
+  "sale": {
+    "title": "Objekti pārdošanā",
+    "bestTitle": "Labākie piedāvājumi",
+    "all": "Visi objekti pārdošanā",
+    "subtitle": "Dzīvokļi un villas Batumi un Gonio. Pircējam bez komisijas - to maksā pārdevējs. Katram objektam - cena un foto, video apskati - mūsu YouTube kanālā.",
+    "perM2": "par m²",
+    "details": "Skatīt objektu",
+    "video": "Video",
+    "reduced": "Cena samazināta",
+    "moreTitle": "Neatradāt piemērotu objektu?",
+    "moreText": "Nosauciet budžetu un mērķi - atsūtīsim variantus ar cenām un video.",
+    "pageTitle": "Pirkt nekustamo īpašumu Batumi",
+    "onRequest": "Cena pēc pieprasījuma"
+  },
+  "pick": {
+    "title": "Atlasīsim nekustamo īpašumu jūsu mērķim",
+    "subtitle": "Trīs jautājumi - un mēs atsūtīsim variantus ar cenām un video. Atbildam 2 stundu laikā.",
+    "deal": "Kas jums vajadzīgs",
+    "buy": "Pirkt",
+    "rent": "Īrēt ilgtermiņā",
+    "goal": "Pirkuma mērķis",
+    "goals": [
+      "Dzīvošanai",
+      "Izīrēšanai",
+      "Uzturēšanās atļaujai",
+      "Pagaidām tikai skatos"
+    ],
+    "budget": "Budžets",
+    "budgetsBuy": [
+      "līdz $70 000",
+      "$70 000 - $120 000",
+      "$120 000 - $200 000",
+      "no $200 000"
+    ],
+    "budgetsRent": [
+      "līdz $500 mēnesī",
+      "$500 - $1000",
+      "$1000 - $2000",
+      "no $2000"
+    ],
+    "submit": "Saņemt piedāvājumus",
+    "note": "Tas ir bez maksas un ne pie kā neuzliek saistības."
+  },
+  "rentBlock": {
+    "title": "Ilgtermiņa īre",
+    "subtitle": "Izīrējam dzīvokļus un mājas Batumi no 6 mēnešiem. Īrniekam bez komisijas - to maksā īpašnieks.",
+    "pickTitle": "Vajag citu variantu?",
+    "pickText": "Uzrakstiet budžetu un rajonu - atlasīsim dzīvokli vai māju ilgtermiņa īrei.",
+    "btn": "Atlasīt īres variantus",
+    "pageTitle": "Dzīvokļu ilgtermiņa īre Batumi"
+  },
+  "ownersBlock": {
+    "title": "Pārdodat vai izīrējat nekustamo īpašumu Batumi?",
+    "text": "Novērtēsim objektu, uzfilmēsim video apskatu un parādīsim to pircējiem Gruzijā un ārzemēs.",
+    "btn": "Uzzināt nosacījumus"
+  },
+  "faq": {
+    "title": "Pircēju jautājumi",
+    "subtitle": "Īsumā par to, kas ārzemniekam jāzina pirms pirkuma Gruzijā",
+    "note": "Informācija par nodokļiem un uzturēšanās atļauju ir aktuāla 2026. gada novembrī un neaizstāj jurista konsultāciju.",
+    "items": [
+      {
+        "q": "Vai ārzemnieks var pirkt nekustamo īpašumu Gruzijā?",
+        "a": "Jā. Ārzemnieki pērk dzīvokļus, mājas un komercīpašumus ar tādiem pašiem nosacījumiem kā Gruzijas pilsoņi. Pirkumu noformē ar ārzemju pasi, uzturēšanās atļauja nav vajadzīga. Ierobežojums ir tikai viens - lauksaimniecības zeme, tāpēc mājām ar zemes gabalu zemes kategoriju pirms darījuma pārbauda pēc izraksta."
+      },
+      {
+        "q": "Kādi ir izdevumi pirkuma brīdī, izņemot cenu?",
+        "a": "Pirkuma nodokļa un valsts nodevas pircējam Gruzijā nav. Īpašuma tiesību reģistrācija Publiskajā reģistrā maksā 150 lari 4 darba dienu laikā, 270 lari 1 dienas laikā vai 350 lari iesniegšanas dienā. Papildus var būt nepieciešami tulka un notāra pakalpojumi."
+      },
+      {
+        "q": "Vai var pirkt, nebraucot uz Batumi?",
+        "a": "Jā. Objektu parādīsim videozvanā, bet darījumu var noformēt jūsu pārstāvis ar notariāli apliecinātu pilnvaru. Citā valstī izsniegtai pilnvarai parasti nepieciešams apostils un tulkojums gruzīnu valodā. Precīzas prasības jūsu valstij pateiksim iepriekš."
+      },
+      {
+        "q": "Vai pirkums dod uzturēšanās atļauju?",
+        "a": "Nekustamā īpašuma īpašnieks, kura tirgus vērtība pārsniedz 150 000 ASV dolāru, var saņemt īstermiņa uzturēšanās atļauju. Šis slieksnis ir spēkā no 2026. gada 1. marta. Vērtību apstiprina sertificēts vērtētājs, līgumā norādītā cena šim nolūkam netiek izmantota. Tādu pašu uzturēšanās atļauju var saņemt arī īpašnieka laulātais un bērni."
+      },
+      {
+        "q": "Kādi nodokļi jāmaksā, izīrējot un pārdodot īpašumu?",
+        "a": "Ilgtermiņā izīrējot mājokli, privātpersona maksā 5 % no īres maksas. Pārdodot dzīvokli vai māju - 5 % no starpības starp pārdošanas un pirkuma cenu, bet, ja mājoklis īpašumā bijis ilgāk par 2 gadiem, nodokļa nav. Viesnīcu numuriem un komercīpašumiem noteikumi ir citi."
+      },
+      {
+        "q": "Kā apskatīt objektu?",
+        "a": "Katram objektam vietnē ir video apskats. Tālāk - apskate klātienē Batumi vai videozvanā jums ērtā laikā. Rakstiet mums Telegram vai WhatsApp vai atstājiet pieteikumu objekta lapā."
+      }
+    ]
+  }
+}

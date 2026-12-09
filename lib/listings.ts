@@ -66,7 +66,7 @@ export const listings: Listing[] = [
 
 // EN, TR, HE смотрят английский ролик, остальные - русский (как кнопка ютуба)
 export function videoFor(l: Listing, lang: string): string | undefined {
-  return ["en", "tr", "he"].includes(lang) ? l.videoIdEn : l.videoId;
+  return ["en", "tr", "he", "lv", "et", "lt", "pl"].includes(lang) ? l.videoIdEn : l.videoId;
 }
 
 // Цена за метр: "$2\u00a0250"

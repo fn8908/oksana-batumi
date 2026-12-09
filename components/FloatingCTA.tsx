@@ -15,7 +15,7 @@ type Kind = "telegram" | "whatsapp" | "instagram" | "youtube";
 // Плавающие кнопки: только фирменные круглые логотипы (03.12.2026), как в неоновой версии
 export default function FloatingCTA() {
   const { t, lang } = useLanguage();
-  const YT_URL = ["en", "tr", "he"].includes(lang) ? YT_EN : YT_RU;
+  const YT_URL = ["en", "tr", "he", "lv", "et", "lt", "pl"].includes(lang) ? YT_EN : YT_RU;
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {

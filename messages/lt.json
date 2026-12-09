@@ -1,0 +1,934 @@
+{
+  "nav": {
+    "buy": "Pirkti",
+    "rent": "Nuoma",
+    "districts": "Rajonai",
+    "process": "Kaip vyksta pirkimas",
+    "faq": "Klausimai",
+    "cta": "Gauti pasiūlymus"
+  },
+  "hero": {
+    "title": "Pirkite butą, namą ar vilą Batumyje",
+    "subtitle": "Parduodame nekilnojamąjį turtą Batumyje ir Gonio. Prie kiekvieno objekto - kaina ir vaizdo apžvalga. Parodysime gyvai arba vaizdo skambučiu ir palydėsime sandorį. Ilgalaikė nuoma - taip pat pas mus.",
+    "cta1": "Gauti pasiūlymus",
+    "cta2": "Žiūrėti objektus",
+    "fact1": "Kiekvieno objekto vaizdo apžvalga",
+    "fact2": "Apžiūra gyvai arba vaizdo skambučiu",
+    "fact3": "Kaina nurodyta iš karto",
+    "location": "Batumis · Sakartvelas · 2026",
+    "imageAlt": "Batumio panorama: miestas, naujos statybos, bulvaras, paplūdimys, kalnai, jūra"
+  },
+  "howItWorks": {
+    "title": "Kaip vyksta pirkimas",
+    "steps": [
+      {
+        "title": "Paieška",
+        "desc": "Jūs nurodote biudžetą ir tikslą, mes atsiunčiame variantus su kainomis ir vaizdo įrašais"
+      },
+      {
+        "title": "Apžiūra",
+        "desc": "Gyvai Batumyje arba vaizdo skambučiu, jei esate kitoje šalyje"
+      },
+      {
+        "title": "Dokumentai ir sutartis",
+        "desc": "Patikriname objekto dokumentus, su pardavėju suderiname kainą ir sąlygas"
+      },
+      {
+        "title": "Registracija ir raktai",
+        "desc": "Nuosavybės teisė registruojama Teisingumo namuose, jūs gaunate išrašą ir raktus"
+      }
+    ]
+  },
+  "neighborhoods": {
+    "title": "Batumio rajonai",
+    "items": [
+      {
+        "name": "Naujasis bulvaras",
+        "desc": "Pirmoji linija ir nauji namai. Čia atvyksta atostogauti, todėl butus perka ir sau, ir nuomai.",
+        "price": "Prie jūros",
+        "image": "/8.jpg"
+      },
+      {
+        "name": "Senamiestis",
+        "desc": "Atmosfera ir istorija, nedidelio aukštingumo namai, viskas pasiekiama pėsčiomis.",
+        "price": "Istorinis centras",
+        "image": "/9.jpg"
+      },
+      {
+        "name": "Didvyrių alėja",
+        "desc": "Modernus centras. Nauji namai su vaizdu į kalnus ir jūrą.",
+        "price": "Gyvenimui",
+        "image": "/10.avif"
+      },
+      {
+        "name": "Gegužės 6-osios parkas",
+        "desc": "Prestižinis rajonas prie parko. Ramu, žalia, iki jūros netoli.",
+        "price": "Ramus centras",
+        "image": "/11.jpeg"
+      },
+      {
+        "name": "Gonio / Kobuleti",
+        "desc": "Už miesto: namai ir vilos, gamta ir ramybė.",
+        "price": "Namai ir vilos",
+        "image": "/12.jpg"
+      }
+    ]
+  },
+  "map": {
+    "title": "Adžarijos nekilnojamojo turto žemėlapis",
+    "subtitle": "Objektai žemėlapyje - spustelėkite, kad pamatytumėte daugiau",
+    "viewDetails": "Žiūrėti objektą",
+    "loading": "Kraunamas žemėlapis…",
+    "perMonth": "/mėn.",
+    "legend": {
+      "apartment": "Butas",
+      "villa": "Vila",
+      "house": "Namas"
+    },
+    "districts": {
+      "alleyHeroes": "Didvyrių alėja",
+      "newBoulevard": "Naujasis bulvaras",
+      "oldTown": "Senamiestis",
+      "rustaveli": "Rustaveli",
+      "greenCape": "Žaliasis kyšulys",
+      "gonio": "Gonio",
+      "sarpi": "Sarpi",
+      "kobuleti": "Kobuleti"
+    }
+  },
+  "testimonials": {
+    "title": "Ką sako mūsų klientai",
+    "items": [
+      {
+        "text": "Parašiau 11 val. vakaro, o ryte jau turėjau atsakymą su variantais. Apžiūrėjome tris butus ir pasirinkome pirmąjį iš parodytų prie Didvyrių alėjos. Gyvename jau 8 mėnesius - nė karto nesigailėjome. Ačiū, kad nespaudėte ir leidote ramiai išsirinkti.",
+        "author": "Aleksandras",
+        "city": "Londonas"
+      },
+      {
+        "text": "Skridau viena su dviem vaikais, šiek tiek jaudinausi - sutartis gruzinų kalba, nepažįstama rinka. Viską paaiškino išsamiai, neskubėdami. Dabar nuomojamės 2+1, vaikai eina į mokyklą už dviejų kvartalų. Esu labai patenkinta, rekomenduoju.",
+        "author": "Jelena",
+        "city": "Dublinas"
+      },
+      {
+        "text": "Į Batumį persikėlėme turėdami aiškų tikslą - čia gyventi. Padėjo rasti pirmiausia studiją, vėliau ir didesnį dviejų kambarių butą, be jokio vargo. Praėjo pusantrų metų - nė karto nesigailėjome savo pasirinkimo. Normalūs žmonės, kalba konkrečiai.",
+        "author": "Dmitrijus",
+        "city": "Varšuva"
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Ieškote nekilnojamojo turto Batumyje?",
+    "subtitle": "Parašykite Telegram arba WhatsApp - atsiųsime variantus su kainomis ir vaizdo įrašais, atsakysime per 2 valandas",
+    "btn": "Palikti užklausą",
+    "formLink": "arba gaukite pasiūlymus per formą →"
+  },
+  "footer": {
+    "tagline": "BATUMI REALTY - Batumio nekilnojamojo turto agentų bendruomenė",
+    "copyright": "© 2024 Batumi Realty. Visos teisės saugomos.",
+    "nav": "Navigacija",
+    "contacts": "Kontaktai",
+    "links": [
+      "Pirkti",
+      "Rajonai",
+      "Kaip vyksta pirkimas",
+      "Gauti pasiūlymus"
+    ],
+    "schedule": "Užklausas priimame kasdien 9:00-22:00 (GMT+4)",
+    "privacy": "Privatumo politika"
+  },
+  "whyBatumi": {
+    "title": "Kodėl Batumis - gyvenimui ir verslui",
+    "subtitle": "Moderni ir patogi aplinka verslininkams, nuotoliniu būdu dirbantiems specialistams ir šeimoms, kurios vertina stabilumą, laisvę ir tarptautines galimybes.",
+    "tagline": "Batumis - optimalus laisvės, stabilumo ir augimo galimybių derinys",
+    "items": [
+      {
+        "icon": "💰",
+        "title": "Mokesčių privalumai",
+        "text": "Vienas palankiausių mokesčių režimų regione. Individualiems verslininkams - vos 1% tarifas, todėl verslą galima veiksmingai plėtoti su minimalia mokesčių našta."
+      },
+      {
+        "icon": "🌐",
+        "title": "Interneto laisvė",
+        "text": "Stabilus internetas be blokavimų. Telegram, YouTube, Instagram, Facebook - viskas veikia be apribojimų ir VPN."
+      },
+      {
+        "icon": "🎓",
+        "title": "Modernus švietimas",
+        "text": "Europos standartai, mokymas anglų ir vokiečių kalbomis, Bolonijos sistema. Jokios ideologinės naštos."
+      },
+      {
+        "icon": "🏛️",
+        "title": "Paprastas leidimas gyventi ir vizos",
+        "text": "Leidimo gyventi įforminimas maksimaliai supaprastintas. Išlieka galimybė gauti Šengeno vizas kelionėms po Europą."
+      },
+      {
+        "icon": "🏦",
+        "title": "Bankų infrastruktūra",
+        "text": "Užsieniečiai gali atidaryti sąskaitą ir gauti Visa bei Mastercard korteles. Patogu dirbant su užsienio partneriais ir klientais."
+      },
+      {
+        "icon": "✈️",
+        "title": "Susisiekimas",
+        "text": "Oro uostas veikia stabiliai, yra tiesioginių skrydžių į Europą ir NVS šalis. Patikima logistika be sutrikimų."
+      },
+      {
+        "icon": "🔓",
+        "title": "Be sankcijų apribojimų",
+        "text": "Tarptautiniai tiekimai, banko pervedimai iš užsienio ir tarptautinis verslas - be apribojimų."
+      },
+      {
+        "icon": "₿",
+        "title": "Lankstumas kriptovaliutoms",
+        "text": "Griežtų kriptovaliutų naudojimo draudimų nėra. Su skaitmeniniu turtu galima dirbti pagal galiojančius teisės aktus."
+      }
+    ]
+  },
+  "thankYou": {
+    "heading": "Ačiū už užklausą!",
+    "subtext": "Susisieksime su jumis per 2 valandas Telegram arba WhatsApp.",
+    "back": "Į pradžią"
+  },
+  "floatingCta": {
+    "telegram": "Rašyti į Telegram",
+    "youtube": "Eiti į YouTube"
+  },
+  "meta": {
+    "title": "Pirkti butą Batumyje: nekilnojamojo turto pardavimas ir nuoma - Batumi Realty",
+    "description": "Butai, namai ir vilos Batumyje ir Gonio: kaina, nuotraukos ir kiekvieno objekto vaizdo apžvalga. Apžiūra gyvai arba vaizdo skambučiu, sandorio palydėjimas. Ilgalaikė nuoma.",
+    "ogDescription": "Nekilnojamasis turtas Batumyje ir Gonio - pardavimas ir nuoma. Prie kiekvieno objekto - kaina ir vaizdo apžvalga.",
+    "ogAlt": "Batumi Realty - nekilnojamasis turtas Batumyje",
+    "keywords": [
+      "pirkti butą Batumyje",
+      "nekilnojamasis turtas Batumyje",
+      "butų pardavimas Batumyje",
+      "pirkti namą Batumyje",
+      "vila Batumyje",
+      "butas Batumyje prie jūros",
+      "butų nuoma Batumyje",
+      "nekilnojamojo turto agentas Batumyje"
+    ],
+    "orgDescription": "Batumio nekilnojamojo turto agentų bendruomenė. Butų, namų ir vilų pardavimas ir nuoma Batumyje ir Gonio.",
+    "city": "Batumis",
+    "country": "Sakartvelas"
+  },
+  "leadForm": {
+    "name": "Jūsų vardas",
+    "contact": "Telefonas, WhatsApp arba Telegram",
+    "comment": "Klausimas arba jums patogus apžiūros laikas",
+    "submit": "Siųsti užklausą",
+    "sending": "Siunčiama...",
+    "consent": "Spausdami mygtuką sutinkate su",
+    "consentLink": "privatumo politika"
+  },
+  "listing": {
+    "sale": "Pardavimas",
+    "rent": "Nuoma",
+    "telegram": "Rašyti į Telegram - kaina, dokumentai, apžiūra",
+    "about": "Apie objektą",
+    "building": "Namas ir vieta",
+    "request": "Palikti užklausą",
+    "subject": "Objektas",
+    "viewing": "Užsiregistruoti apžiūrai",
+    "viewingText": "Objektą parodysime gyvai arba vaizdo skambučiu, jei nesate Batumyje. Atsakysime per 2 valandas.",
+    "inPerson": "Atvyksiu gyvai",
+    "videoCall": "Vaizdo skambučiu",
+    "other": "Kiti objektai",
+    "tgText": "Sveiki! Domina objektas:"
+  },
+  "owners": {
+    "metaTitle": "Parduoti arba išnuomoti butą Batumyje",
+    "metaDescription": "Padėsime parduoti arba išnuomoti butą Batumyje: kainos įvertinimas, vaizdo apžvalga, apžiūros pirkėjams ir nuomininkams.",
+    "heading": "Parduoti arba išnuomoti butą Batumyje",
+    "intro": "Esate buto ar namo Batumyje savininkas? Rasime pirkėją arba ilgalaikį nuomininką.",
+    "steps": [
+      "Įvertiname butą ir nurodome realią rinkos kainą",
+      "Nufilmuojame vaizdo apžvalgą ir paskelbiame ją savo YouTube kanale ir svetainėje",
+      "Pristatome objektą pirkėjams ir nuomininkams Sakartvele ir užsienyje",
+      "Organizuojame apžiūras ir palydime sandorį"
+    ],
+    "telegram": "Rašyti į Telegram",
+    "formHeading": "Arba palikite užklausą",
+    "commentPlaceholder": "Adresas, plotas, parduoti ar išnuomoti, pageidaujama kaina",
+    "subject": "Savininkas: nori parduoti arba išnuomoti"
+  },
+  "privacy": {
+    "title": "Privatumo politika",
+    "sections": [
+      {
+        "h": "Kas tvarko duomenis",
+        "p": [
+          "Svetainė batumi-realty.org priklauso Batumio nekilnojamojo turto agentų bendruomenei Batumi Realty (Batumis, Sakartvelas). Visais klausimais dėl jūsų duomenų rašykite Telegram: @ALazarev095 arba WhatsApp: +995 511 53 65 04."
+        ]
+      },
+      {
+        "h": "Kokius duomenis renkame",
+        "p": [
+          "Duomenis, kuriuos patys nurodote užklausos formoje arba Google reklamos formoje: vardą, telefono numerį, WhatsApp arba Telegram, el. pašto adresą, komentarą, pageidavimus dėl nekilnojamojo turto.",
+          "Techninius duomenis apie apsilankymą svetainėje: IP adresą, įrenginio ir naršyklės tipą, puslapius, iš kurių atėjote, ir veiksmus svetainėje. Juos renka analitikos paslaugos naudodamos slapukus."
+        ]
+      },
+      {
+        "h": "Kokiais tikslais",
+        "p": [
+          "Kad galėtume susisiekti su jumis dėl užklausos, parinkti objektą, susitarti dėl apžiūros ir palydėti pirkimo-pardavimo ar nuomos sandorį.",
+          "Kad suprastume, kuri reklama ir kurie puslapiai veikia, ir tobulintume svetainę."
+        ]
+      },
+      {
+        "h": "Kam perduodami duomenys",
+        "p": [
+          "Tik Batumi Realty bendruomenės nekilnojamojo turto agentams, kurie dirba su jūsų užklausa. Mes neparduodame ir neperduodame jūsų duomenų trečiosioms šalims reklamos tikslais.",
+          "Analitikos ir reklamos paslaugos: Google (Google Ads, Google Analytics) ir Yandex (Yandex Metrica) gauna techninius duomenis apie apsilankymą pagal savo privatumo politikas."
+        ]
+      },
+      {
+        "h": "Kiek laiko saugome",
+        "p": [
+          "Užklausos duomenis saugome, kol dirbame su ja, ir ne ilgiau kaip 3 metus po paskutinio kontakto su jumis. Jūsų prašymu juos ištrinsime anksčiau."
+        ]
+      },
+      {
+        "h": "Jūsų teisės",
+        "p": [
+          "Galite sužinoti, kokius jūsų duomenis turime, juos ištaisyti arba paprašyti ištrinti. Parašykite Telegram @ALazarev095 arba WhatsApp +995 511 53 65 04 - atsakysime per 10 dienų.",
+          "Slapukus galite išjungti naršyklės nustatymuose. Svetainė ir toliau veiks."
+        ]
+      },
+      {
+        "h": "Pakeitimai",
+        "p": [
+          "Ši politika galioja nuo 2026 m. lapkričio 12 d. Ją pakeitę, atnaujinsime šį puslapį."
+        ]
+      }
+    ]
+  },
+  "listings": {
+    "inasaridze-7-80": {
+      "title": "Butas 3+1, 80 m², 25 aukštas, vaizdas į jūrą",
+      "address": "Batumis, Inasaridze g. 7",
+      "facts": [
+        "80 m²",
+        "3 miegamieji + svetainė su virtuve",
+        "25 aukštas",
+        "Naujas, niekas negyveno"
+      ],
+      "apartment": [
+        "Remontas darytas sau: šildomos grindys visame bute, akmens masės plytelės",
+        "Šildymas ekonomišku dujiniu katilu",
+        "Virtuvė su kvarco stalviršiu, visa technika vietoje: indaplovė, orkaitė, mikrobangų krosnelė, dujinė viryklė, dviejų kamerų šaldytuvas",
+        "Skalbimo mašina su džiovykle, didelė išskleidžiama sofa",
+        "Daug vietos daiktams laikyti",
+        "Vonios kambarys su langu, Grohe santechnika, Schneider elektros įranga",
+        "Du balkonai su vaizdu į jūrą ir kalnus"
+      ],
+      "building": [
+        "Požeminė automobilių stovėjimo aikštelė",
+        "Parduotuvė \"Magnit\" name",
+        "Du liftai, aukšte tik keturi butai",
+        "Namas oficialiai pripažintas tinkamu naudoti"
+      ]
+    },
+    "inasaridze-7-82": {
+      "title": "Butas 3+1, 82 m², 25 aukštas, vaizdas į jūrą ir kalnus",
+      "address": "Batumis, Inasaridze g. 7 - Grand Mall rajonas, 5 minutės iki paplūdimio",
+      "facts": [
+        "82 m²",
+        "3 miegamieji + svetainė su virtuve",
+        "25 aukštas",
+        "Naujas, niekas negyveno"
+      ],
+      "apartment": [
+        "Remontas darytas sau: šildomos grindys visame bute, akmens masės plytelės",
+        "Šildymas ekonomišku dujiniu katilu",
+        "Virtuvė su kvarco stalviršiu, visa technika vietoje: indaplovė, orkaitė, mikrobangų krosnelė, dujinė viryklė, dviejų kamerų šaldytuvas",
+        "Skalbimo mašina su džiovykle, didelė išskleidžiama sofa",
+        "Du miegamieji su langais, trečiasis be lango, daug vietos daiktams laikyti",
+        "Vonios kambarys su langu, Grohe santechnika, Schneider elektros įranga",
+        "Du balkonai su vaizdu į jūrą ir kalnus"
+      ],
+      "building": [
+        "Požeminė automobilių stovėjimo aikštelė",
+        "Parduotuvė \"Magnit\" name",
+        "Du liftai, aukšte tik keturi butai",
+        "Namas oficialiai pripažintas tinkamu naudoti"
+      ]
+    },
+    "gorgasali-163": {
+      "title": "Butas 160 m² su didžiule terasa, 2 miegamieji",
+      "address": "Batumis, Gorgasali g. 163 - 4 aukštas",
+      "facts": [
+        "160 m²",
+        "2 miegamieji + svetainė su virtuve",
+        "Nuosava terasa",
+        "Ilgalaikė nuoma"
+      ],
+      "apartment": [
+        "Nuosava didžiulė terasa po stogu: sūpynės, stalas ir šildytuvas",
+        "Du dideli miegamieji, stumdomos spintos su veidrodžiais",
+        "Virtuvė-svetainė, visa technika vietoje: indaplovė, viryklė, orkaitė, šaldytuvas",
+        "Valgomasis stalas visai šeimai",
+        "Dušas ir skalbimo mašina",
+        "Butas su baldais ir technika - atvažiuokite ir gyvenkite"
+      ],
+      "building": [
+        "4 aukštas",
+        "Gorgasali gatvė, Batumio centras"
+      ]
+    },
+    "shartava-32": {
+      "title": "Butas 1+1, 37 m², aukštame aukšte, su remontu ir baldais",
+      "address": "Batumis, Shartava g. 32",
+      "facts": [
+        "37 m²",
+        "Miegamasis + svetainė",
+        "Aukštame aukšte",
+        "Su baldais ir technika"
+      ],
+      "apartment": [
+        "Atskiras miegamasis ir svetainė",
+        "Virtuvė su įmontuota technika: indaplovė, orkaitė, mikrobangų krosnelė, viryklė",
+        "Dvigulė lova, didelė spinta, sofa, valgomasis stalas, televizorius",
+        "Baltas marmuras ant grindų, oro kondicionieriai, erdvus prieškambaris",
+        "Balkonas su vaizdu į visą miestą",
+        "Pilnas remontas, visi baldai ir technika lieka - galima iš karto įsikelti"
+      ],
+      "building": [
+        "Naujas namas su erdviu holu ir liftais",
+        "Tinka ir gyventi, ir nuomoti"
+      ]
+    },
+    "villa-gonio": {
+      "title": "Vila 190 m², 3 aukštai, terasa ant stogo su vaizdu į jūrą",
+      "address": "Gonio, uždara gyvenvietė - 15 minučių iki Batumio centro",
+      "facts": [
+        "190 m²",
+        "3 miegamieji, 3 vonios kambariai",
+        "Terasa ant stogo",
+        "Su remontu ir baldais"
+      ],
+      "apartment": [
+        "Trys miegamieji, kiekvienas su savo vonios kambariu ir drabužine",
+        "Svetainė su panoraminiais langais",
+        "Atskira virtuvė su įmontuota technika",
+        "Skalbykla",
+        "Terasa ant stogo su vaizdu į jūrą",
+        "Nuosavas kiemelis ir automobilio stovėjimo vieta",
+        "2026 m. statybos namas, su remontu ir baldais - galima iš karto įsikelti"
+      ],
+      "building": [
+        "Uždara 10 vilų gyvenvietė, įvažiuoti gali tik gyventojai",
+        "Iki Batumio centro 15 minučių, iki jūros 12 minučių automobiliu",
+        "Tinka leidimui gyventi gauti",
+        "Galimas mokėjimas dalimis arba būsto paskola"
+      ]
+    },
+    "zgvispiri-1": {
+      "title": "Butas 1+1, 50 m², suremontuotas, du balkonai",
+      "address": "Batumis, Zgvispiri g. 1",
+      "facts": [
+        "50 m²",
+        "Miegamasis + svetainė su virtuve",
+        "Du balkonai",
+        "Suremontuotas"
+      ],
+      "apartment": [
+        "Atskiras šviesus miegamasis su balkonu",
+        "Atskira svetainė su virtuve, taip pat su balkonu",
+        "Butas visiškai suremontuotas"
+      ],
+      "building": []
+    },
+    "lortkipanidze-6a": {
+      "title": "Butas 1+1, 33,5 m², naujas remontas, naujas namas",
+      "address": "Batumis, Grigol Lortkipanidze g. 6a",
+      "facts": [
+        "33,5 m²",
+        "Atskiras miegamasis",
+        "Naujas remontas",
+        "Naujas namas"
+      ],
+      "apartment": [
+        "Atskiras miegamasis",
+        "Naujas remontas",
+        "Iš baldų lieka lova ir virtuvės baldai",
+        "Buitinės technikos nėra"
+      ],
+      "building": [
+        "Naujas namas"
+      ]
+    },
+    "villa-gonio-2": {
+      "title": "Vila 190 m², 3 aukštai, vaizdas į kalnus, Batumį ir jūrą",
+      "address": "Gonio (Akhalsopeli), uždara kotedžų gyvenvietė",
+      "facts": [
+        "190 m²",
+        "3 aukštai",
+        "3 miegamieji su vonios kambariais",
+        "Dengta terasa"
+      ],
+      "apartment": [
+        "Pirmas aukštas: erdvi svetainė su panoraminiu langu, atskira virtuvė ir svečių tualetas",
+        "Antras aukštas: du miegamieji, kiekvienas su savo vonios kambariu, viename dar ir drabužinė",
+        "Trečias aukštas: miegamasis su vonios kambariu ir dengta terasa su vaizdu į kalnus, Batumį ir jūrą",
+        "Terasoje - minkšti baldai poilsiui, vasaros virtuvė jau užsakyta",
+        "Dujinis šildymas: šildomos grindys ir radiatoriai",
+        "Vilos teritorija netrukus bus aptverta",
+        "Galima būsto paskola. Rimtam pirkėjui - galimos derybos, sumokėjus visą sumą - gera nuolaida"
+      ],
+      "building": [
+        "Privati uždara kotedžų gyvenvietė Gonio (Akhalsopeli)",
+        "Gyvenvietėje bus baseinas, ūkininkų produktų parduotuvė, kavinė ir automobilių stovėjimo aikštelė",
+        "Aplink - persimonų ir mandarinų sodai"
+      ]
+    },
+    "gorgasali-158": {
+      "title": "Butas 1+1, 42 m², atskiras miegamasis, Senasis Batumis",
+      "address": "Batumis, Gorgasali g. 158 - 5 aukštas",
+      "facts": [
+        "42 m²",
+        "1+1, atskiras miegamasis",
+        "5 aukštas",
+        "7 minutės iki jūros"
+      ],
+      "apartment": [
+        "Visavertis miegamasis su langu ir išėjimu į balkoną",
+        "Iš svetainės taip pat išėjimas į balkoną",
+        "Balkonas nukreiptas į vidinį kiemelį - tylu",
+        "Virtuvė-valgomasis su baldais ir technika",
+        "Dušas ir skalbimo mašina"
+      ],
+      "building": [
+        "Gyvenamasis namas oficialiai pripažintas tinkamu naudoti",
+        "Dujinis šildymas",
+        "Netoliese parduotuvės, mokyklos (tarp jų Euro-2000), Batumi Mall ir DS Mall"
+      ]
+    },
+    "bi-residence-studio": {
+      "title": "Studija 38 m² su vaizdu į jūrą, 200 m iki paplūdimio",
+      "address": "Batumis, Bi Residence, Nijaradze g. 18 - 11 aukštas",
+      "facts": [
+        "38 m²",
+        "Vaizdas į jūrą",
+        "11 aukštas",
+        "Ilgalaikė nuoma nuo 1 metų"
+      ],
+      "apartment": [
+        "Langai per visą sieną ir balkonas su vaizdu į jūrą",
+        "Įmontuota virtuvė su apšvietimu ir visa technika",
+        "Didelė lova, televizorius, skalbimo mašina",
+        "Šildomos grindys eglute, dušas su marmuro imitacija"
+      ],
+      "building": [
+        "Naujas Bi Residence kompleksas Naujajame bulvare",
+        "Name - sporto salė, baseinas, pirtis ir kavinė",
+        "200 metrų iki jūros"
+      ]
+    },
+    "lortkipanidze-24": {
+      "title": "Studija 29 m² su nauju remontu ir balkonu, Your Space",
+      "address": "Batumis, Grigol Lortkipanidze g. 24 - 12 aukštas",
+      "facts": [
+        "29 m²",
+        "Studija",
+        "12 aukštas iš 26",
+        "Naujas remontas"
+      ],
+      "apartment": [
+        "Šviesus kambarys su langu iki grindų ir išėjimu į balkoną",
+        "Balkonas su vaizdu į kalnus",
+        "Naujas remontas: laminatas, taškinis apšvietimas, lygios sienos",
+        "Vonios kambarys su dušu",
+        "Be baldų ir virtuvės - įsirengsite pagal save"
+      ],
+      "building": [
+        "Your Space kompleksas, 26 aukštai, pripažintas tinkamu naudoti 2024 m.",
+        "Dujos prijungtos",
+        "Saugoma teritorija, automobilių stovėjimo aikštelė",
+        "5 minutės pėsčiomis iki parko ir jūros, šalia Naujasis bulvaras"
+      ]
+    },
+    "chavchavadze-93": {
+      "title": "Butas 3+1, 180 m², 9 aukštas, vaizdas į miestą",
+      "address": "Batumis, Ilia Chavchavadze g. 93",
+      "facts": [
+        "180 m²",
+        "3 miegamieji + svetainė",
+        "9 aukštas iš 17",
+        "Naujas, niekas negyveno"
+      ],
+      "apartment": [
+        "Trys miegamieji ir atskira svetainė, iš viso 180 m²",
+        "Atskira šviesi virtuvė su technika ir išėjimu į balkoną",
+        "Iš dviejų miegamųjų taip pat išėjimas į balkoną",
+        "Du vonios kambariai",
+        "Atskiras prieškambaris su drabužine",
+        "Dujinis šildymas, nuosavas katilas",
+        "Vaizdas į miestą"
+      ],
+      "building": [
+        "Batumio centras, Bagrationi rajonas, netoli Gegužės 6-osios parko",
+        "2019 m. statybos namas, 17 aukštų",
+        "Aukšte tik trys butai",
+        "Name yra generatorius"
+      ]
+    },
+    "ahvlediani-14": {
+      "title": "Butas 125 m² stalininiame name, 3 miegamieji, dizainerio remontas",
+      "address": "Batumis, Akhvlediani g. 14 - 1 aukštas",
+      "facts": [
+        "125 m²",
+        "3 miegamieji + svetainė",
+        "Lubos 3,5 m",
+        "Ilgalaikė nuoma"
+      ],
+      "apartment": [
+        "Stalininis namas, lubų aukštis 3,5 metro",
+        "Stilingas dizainerio remontas",
+        "Erdvi svetainė ir erdvi virtuvė su valgomojo zona",
+        "Visa reikalinga technika: skalbimo ir džiovinimo mašinos, indaplovė, didelis šaldytuvas, orkaitė, mikrobangų krosnelė",
+        "Trys televizoriai",
+        "Du vonios kambariai",
+        "Dujinis šildymas"
+      ],
+      "building": [
+        "1 aukštas",
+        "Akhvlediani gatvė, Gegužės 6-osios parko rajonas",
+        "Tik ilgam laikui, be gyvūnų",
+        "Komunalinės paslaugos apmokamos atskirai"
+      ]
+    },
+    "gorgiladze-98": {
+      "title": "Studija 30 m² 24 aukšte su tiesioginiu vaizdu į jūrą",
+      "address": "Batumis, Gorgiladze g. 98 - 24 aukštas",
+      "facts": [
+        "30 m²",
+        "24 aukštas iš 26",
+        "Vaizdas į jūrą ir bulvarą",
+        "Ilgalaikė nuoma"
+      ],
+      "apartment": [
+        "Tiesioginis vaizdas į jūrą, paplūdimį ir bulvarą pro langus ir iš balkono",
+        "Nauja, dar niekieno nenaudota technika: didelis dviejų kamerų šaldytuvas, indaplovė, indukcinė viryklė, mikrobangų krosnelė",
+        "Šildymas - šildomos grindys",
+        "Oro kondicionierius",
+        "Skalbimo mašina ir dušo kabina",
+        "Lova, sofa ir valgomojo zona"
+      ],
+      "building": [
+        "24 aukštas iš 26",
+        "Gorgiladze gatvė, šalia bulvaras ir paplūdimys",
+        "Kaina sezono metu nekyla",
+        "Be naminių gyvūnų, mokama už pirmą ir paskutinį mėnesį"
+      ]
+    },
+    "black-sea-line-30": {
+      "title": "Studija 30 m², 6 aukštas, vaizdas į jūrą ir kalnus, Black Sea Line",
+      "address": "Gonio, Tsminda Andria Pirveltsodebuli plentas 7/9",
+      "facts": [
+        "30 m²",
+        "Zonuota studija",
+        "6 aukštas iš 10",
+        "Nauja, niekas negyveno"
+      ],
+      "apartment": [
+        "30 m² studija su atskira miegamojo zona už medinės pertvaros",
+        "Virtuvės zona su technika ir baro stalu",
+        "Balkonas su vaizdu į jūrą ir kalnus",
+        "Vonios kambarys su dušu",
+        "Dujinis šildymas",
+        "Butas naujas, jame niekas negyveno"
+      ],
+      "building": [
+        "Black Sea Line Residence kompleksas Gonio, iki jūros 5 minutės pėsčiomis",
+        "Nuosava automobilių stovėjimo aikštelė ir lauko baseinas",
+        "Uždara teritorija, vaizdo stebėjimas, registratūra",
+        "Modernūs liftai",
+        "Ekologiškai švarus rajonas"
+      ]
+    },
+    "black-sea-line-40": {
+      "title": "Butas 1+1, 40 m², 7 aukštas, vaizdas į jūrą, Black Sea Line",
+      "address": "Gonio, Tsminda Andria Pirveltsodebuli plentas 7/9",
+      "facts": [
+        "40 m²",
+        "Miegamasis + svetainė su virtuve",
+        "7 aukštas iš 10",
+        "Naujas, niekas negyveno"
+      ],
+      "apartment": [
+        "Atskiras miegamasis ir svetainė su virtuve, iš viso 40 m²",
+        "Virtuvė su orkaite, kaitlente ir valgomuoju stalu",
+        "Balkonas su vaizdu į jūrą",
+        "Dujinis šildymas",
+        "Butas naujas, jame niekas negyveno"
+      ],
+      "building": [
+        "Black Sea Line Residence kompleksas Gonio, iki jūros 5 minutės pėsčiomis",
+        "Nuosava automobilių stovėjimo aikštelė ir lauko baseinas",
+        "Uždara teritorija, vaizdo stebėjimas, registratūra",
+        "Modernūs liftai",
+        "Ekologiškai švarus rajonas"
+      ]
+    },
+    "orbi-city-33": {
+      "title": "Studija 33 m², 13 aukštas, vaizdas į jūrą ir kalnus, Orbi City",
+      "address": "Batumis, Orbi City, Khimshiashvili g. 7 (C blokas) - 13 aukštas",
+      "facts": [
+        "33 m²",
+        "Studija su baldais",
+        "13 aukštas",
+        "Vaizdas į jūrą ir kalnus"
+      ],
+      "apartment": [
+        "Stiklinis balkonas su vaizdu į kalnus, jūrą ir krantinę",
+        "Saulėtoji pusė, pastato pradžioje",
+        "Baldai ir technika: šaldytuvas, skalbimo mašina, televizorius, oro kondicionierius",
+        "Elektrinė viryklė, mikrobangų krosnelė, keraminis šildytuvas",
+        "Dušas su marmuro imitacijos apdaila"
+      ],
+      "building": [
+        "Orbi City kompleksas prie jūros ir bulvaro",
+        "Khimshiashvili rajonas",
+        "Patogu nuomoti ir gauti stabilias pajamas"
+      ]
+    },
+    "gorgasali-158-arenda": {
+      "title": "Nuoma: butas 1+1, 42 m², atskiras miegamasis, Senasis Batumis",
+      "address": "Batumis, Gorgasali g. 158 - 5 aukštas",
+      "facts": [
+        "42 m²",
+        "1+1, atskiras miegamasis",
+        "5 aukštas",
+        "Ilgalaikė nuoma"
+      ],
+      "apartment": [
+        "Visavertis miegamasis su langu ir išėjimu į balkoną",
+        "Iš svetainės taip pat išėjimas į balkoną",
+        "Balkonas nukreiptas į vidinį kiemelį - tylu",
+        "Virtuvė-valgomasis su baldais ir technika",
+        "Dušas ir skalbimo mašina",
+        "Visi baldai ir technika - galima įsikelti"
+      ],
+      "building": [
+        "Dujinis šildymas",
+        "Netoliese parduotuvės, mokyklos (tarp jų Euro-2000), Batumi Mall ir DS Mall"
+      ]
+    },
+    "abashidze-60": {
+      "title": "Butas 3+1, 71 m², su remontu ir baldais, Homeside Batumi",
+      "address": "Batumis, Homeside Batumi, Haidar Abashidze g. 60",
+      "facts": [
+        "71 m²",
+        "3 miegamieji + svetainė",
+        "Remontas ir baldai",
+        "Gera vieta"
+      ],
+      "apartment": [
+        "Trys miegamieji, vienas iš jų - vaikų kambarys",
+        "Svetainė su virtuve ir valgomojo zona",
+        "Virtuvė su įmontuota technika",
+        "Vonios kambarys su dušu ir skalbimo mašina",
+        "Balkonas su vaizdu į miestą"
+      ],
+      "building": [
+        "Homeside Batumi kompleksas, pripažintas tinkamu naudoti 2021 m.",
+        "17 aukštų, liftas",
+        "Netoliese parduotuvės, mokyklos ir kavinės"
+      ]
+    },
+    "eliava-41a": {
+      "title": "Butas 2+1, 60 m², suremontuotas, Naujasis bulvaras",
+      "address": "Batumis, Casa Di Batumi, Grigol Eliava g. 41a",
+      "facts": [
+        "60 m²",
+        "2 miegamieji + svetainė",
+        "Remontas, be baldų",
+        "Naujasis bulvaras"
+      ],
+      "apartment": [
+        "Du atskiri miegamieji, vienas su balkonu",
+        "Atskira svetainė su balkonu",
+        "Atskira virtuvė",
+        "Be baldų ir technikos - įsirengsite pagal save",
+        "Vamzdžiai centrinio šildymo radiatoriams jau įrengti"
+      ],
+      "building": [
+        "Casa Di Batumi kompleksas, 18 aukštų",
+        "Visi komunaliniai mokesčiai sumokėti",
+        "Iki jūros kelios minutės"
+      ]
+    },
+    "eliava-49": {
+      "title": "Kampinis 86 m² butas su vaizdu į jūrą, be apdailos",
+      "address": "Batumis, Citron Residence, Grigol Eliava g. 49",
+      "facts": [
+        "86 m²",
+        "Kampinis",
+        "Apjuosiantis balkonas",
+        "Vaizdas į jūrą"
+      ],
+      "apartment": [
+        "Be apdailos - išplanavimą ir remontą pasirinksite patys",
+        "Panoraminiai langai į dvi puses",
+        "Butą apjuosiantis balkonas",
+        "Vaizdas į jūrą ir bulvarą"
+      ],
+      "building": [
+        "Citron Residence kompleksas Naujajame bulvare, 16 aukštų",
+        "Iki jūros 5 minutės pėsčiomis",
+        "Visa infrastruktūra šalia"
+      ]
+    },
+    "zgvispiri-1-karkas": {
+      "title": "Butas 1+1, 50 m², dalinė apdaila, New Boulevard Residence",
+      "address": "Batumis, New Boulevard Residence, Zghvisipiri g. 1",
+      "facts": [
+        "50 m²",
+        "1+1, atskiras miegamasis",
+        "Dalinė apdaila",
+        "Naujasis bulvaras"
+      ],
+      "apartment": [
+        "Atskiras šviesus miegamasis su balkonu",
+        "Atskira šviesi svetainė su balkonu",
+        "Dalinė apdaila - remontas pagal jūsų skonį",
+        "Centrinis šildymas"
+      ],
+      "building": [
+        "New Boulevard Residence kompleksas, 13 aukštų",
+        "Į namą įvestos dujos",
+        "Visi komunaliniai mokesčiai sumokėti"
+      ]
+    },
+    "tadzari-18": {
+      "title": "Butas 84 m², 2 šviesūs miegamieji, šalia Shartava prospekto",
+      "address": "Batumis, Tadzari g. 18",
+      "facts": [
+        "84 m²",
+        "2 miegamieji + svetainė",
+        "Atskira virtuvė",
+        "Šalia stadionas"
+      ],
+      "apartment": [
+        "Du šviesūs miegamieji",
+        "Svetainė su balkonu",
+        "Atskira virtuvė ir didelis vonios kambarys",
+        "Į kainą įeina vidaus durys ir įtempiamos lubos",
+        "Reikia tik baldų ir technikos"
+      ],
+      "building": [
+        "Į namą įvestos dujos",
+        "Visi komunaliniai mokesčiai sumokėti",
+        "Šalia Shartava prospektas, stadionas ir parduotuvės"
+      ]
+    },
+    "zgvispiri-4": {
+      "title": "Butas 1+1, 42 m², 100 metrų iki jūros, Al Mare",
+      "address": "Batumis, Al Mare, Zghvisipiri g. 4",
+      "facts": [
+        "42 m²",
+        "1+1, atskiras miegamasis",
+        "Remontas ir technika",
+        "100 m iki jūros"
+      ],
+      "apartment": [
+        "Atskiras šviesus miegamasis su balkonu",
+        "Svetainė su virtuve ir balkonu",
+        "Remontas, baldai ir technika - galima įsikelti",
+        "Centrinis šildymas"
+      ],
+      "building": [
+        "Al Mare kompleksas Naujajame bulvare, pripažintas tinkamu naudoti 2022 m.",
+        "Modernus holas su liftais",
+        "Šalia Batumi View, paplūdimys, kavinės ir parduotuvės"
+      ]
+    }
+  },
+  "sale": {
+    "title": "Parduodami objektai",
+    "bestTitle": "Geriausi pasiūlymai",
+    "all": "Visi parduodami objektai",
+    "subtitle": "Butai ir vilos Batumyje ir Gonio. Pirkėjui - be komisinio mokesčio, jį moka pardavėjas. Prie kiekvieno objekto - kaina ir nuotraukos, vaizdo apžvalgos - mūsų YouTube kanale.",
+    "perM2": "už m²",
+    "details": "Žiūrėti objektą",
+    "video": "Vaizdo įrašas",
+    "reduced": "Kaina sumažinta",
+    "moreTitle": "Neradote tinkamo objekto?",
+    "moreText": "Nurodykite biudžetą ir tikslą - atsiųsime variantus su kainomis ir vaizdo įrašais.",
+    "pageTitle": "Pirkti nekilnojamąjį turtą Batumyje",
+    "onRequest": "Kaina pagal užklausą"
+  },
+  "pick": {
+    "title": "Parinksime nekilnojamąjį turtą pagal jūsų poreikius",
+    "subtitle": "Trys klausimai - ir atsiųsime variantus su kainomis ir vaizdo įrašais. Atsakome per 2 valandas.",
+    "deal": "Ko ieškote",
+    "buy": "Pirkti",
+    "rent": "Išsinuomoti ilgam",
+    "goal": "Pirkimo tikslas",
+    "goals": [
+      "Gyvenimui",
+      "Nuomai",
+      "Leidimui gyventi",
+      "Kol kas tik dairausi"
+    ],
+    "budget": "Biudžetas",
+    "budgetsBuy": [
+      "iki $70 000",
+      "$70 000 - $120 000",
+      "$120 000 - $200 000",
+      "nuo $200 000"
+    ],
+    "budgetsRent": [
+      "iki $500 per mėnesį",
+      "$500 - $1000",
+      "$1000 - $2000",
+      "nuo $2000"
+    ],
+    "submit": "Gauti pasiūlymus",
+    "note": "Tai nemokama ir jūsų niekuo neįpareigoja."
+  },
+  "rentBlock": {
+    "title": "Ilgalaikė nuoma",
+    "subtitle": "Nuomojame butus ir namus Batumyje nuo 6 mėnesių. Nuomininkui - be komisinio mokesčio, jį moka savininkas.",
+    "pickTitle": "Reikia kito varianto?",
+    "pickText": "Parašykite biudžetą ir rajoną - parinksime butą ar namą ilgalaikei nuomai.",
+    "btn": "Parinkti nuomą",
+    "pageTitle": "Ilgalaikė butų nuoma Batumyje"
+  },
+  "ownersBlock": {
+    "title": "Parduodate ar nuomojate nekilnojamąjį turtą Batumyje?",
+    "text": "Įvertinsime objektą, nufilmuosime vaizdo apžvalgą ir pristatysime jį pirkėjams Sakartvele ir užsienyje.",
+    "btn": "Sužinoti sąlygas"
+  },
+  "faq": {
+    "title": "Pirkėjų klausimai",
+    "subtitle": "Trumpai apie tai, ką užsieniečiui svarbu žinoti prieš perkant turtą Sakartvele",
+    "note": "Informacija apie mokesčius ir leidimą gyventi aktuali 2026 m. lapkričio mėn. ir nepakeičia teisininko konsultacijos.",
+    "items": [
+      {
+        "q": "Ar užsienietis gali pirkti nekilnojamąjį turtą Sakartvele?",
+        "a": "Taip. Užsieniečiai perka butus, namus ir komercinį nekilnojamąjį turtą tomis pačiomis sąlygomis kaip ir Sakartvelo piliečiai. Pirkimas įforminamas pagal užsienio pasą, leidimo gyventi nereikia. Apribojimas tik vienas - žemės ūkio paskirties žemė, todėl namų su sklypu žemės paskirtis prieš sandorį tikrinama pagal išrašą."
+      },
+      {
+        "q": "Kokios išlaidos perkant, be pačios kainos?",
+        "a": "Pirkimo mokesčio ir žyminio mokesčio pirkėjui Sakartvele nėra. Nuosavybės teisės registracija Viešajame registre kainuoja 150 larių per 4 darbo dienas, 270 larių per 1 dieną arba 350 larių dokumentų pateikimo dieną. Papildomai gali prireikti vertėjo ir notaro paslaugų."
+      },
+      {
+        "q": "Ar galima pirkti neatvykstant į Batumį?",
+        "a": "Taip. Objektą parodysime vaizdo skambučiu, o sandorį gali įforminti jūsų atstovas pagal notarinį įgaliojimą. Kitoje šalyje išduotą įgaliojimą paprastai reikia patvirtinti apostile ir išversti į gruzinų kalbą. Tikslius reikalavimus jūsų šaliai pasakysime iš anksto."
+      },
+      {
+        "q": "Ar pirkimas suteikia teisę gauti leidimą gyventi?",
+        "a": "Nekilnojamojo turto, kurio rinkos vertė viršija 150 000 JAV dolerių, savininkas gali gauti trumpalaikį leidimą gyventi. Ši riba galioja nuo 2026 m. kovo 1 d. Vertę patvirtina sertifikuotas vertintojas, sutartyje nurodyta kaina tam nenaudojama. Tokį pat leidimą gyventi gali gauti savininko sutuoktinis ir vaikai."
+      },
+      {
+        "q": "Kokie mokesčiai taikomi nuomojant ir parduodant?",
+        "a": "Ilgam laikui nuomodamas būstą, privatus asmuo moka 5 % nuo nuomos mokesčio. Parduodant gyvenamąjį butą ar namą - 5 % nuo skirtumo tarp pardavimo ir pirkimo kainos, o jei būstas nuosavybėje buvo ilgiau nei 2 metus, mokesčio nėra. Viešbučių numeriams ir komerciniam nekilnojamajam turtui taikomos kitos taisyklės."
+      },
+      {
+        "q": "Kaip apžiūrėti objektą?",
+        "a": "Kiekvienas objektas svetainėje turi vaizdo apžvalgą. Toliau - apžiūra gyvai Batumyje arba vaizdo skambučiu jums patogiu laiku. Parašykite mums Telegram ar WhatsApp arba palikite užklausą objekto puslapyje."
+      }
+    ]
+  }
+}

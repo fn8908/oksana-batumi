@@ -1,0 +1,934 @@
+{
+  "nav": {
+    "buy": "Kupno",
+    "rent": "Wynajem",
+    "districts": "Dzielnice",
+    "process": "Jak wygląda zakup",
+    "faq": "Pytania",
+    "cta": "Otrzymaj ofertę"
+  },
+  "hero": {
+    "title": "Kup mieszkanie, dom lub willę w Batumi",
+    "subtitle": "Sprzedajemy nieruchomości w Batumi i Gonio. Przy każdej ofercie - cena i wideoprezentacja. Pokażemy nieruchomość osobiście lub przez wideorozmowę i poprowadzimy transakcję. U nas znajdą Państwo także wynajem długoterminowy.",
+    "cta1": "Otrzymaj ofertę",
+    "cta2": "Zobacz nieruchomości",
+    "fact1": "Wideoprezentacja każdej oferty",
+    "fact2": "Prezentacja osobiście lub przez wideorozmowę",
+    "fact3": "Cena podana od razu",
+    "location": "Batumi · Gruzja · 2026",
+    "imageAlt": "Batumi, panorama: miasto, nowe inwestycje, bulwar, plaża, góry, morze"
+  },
+  "howItWorks": {
+    "title": "Jak wygląda zakup",
+    "steps": [
+      {
+        "title": "Dobór ofert",
+        "desc": "Podają nam Państwo budżet i cel, a my przesyłamy oferty z cenami i wideo"
+      },
+      {
+        "title": "Prezentacja",
+        "desc": "Osobiście w Batumi lub przez wideorozmowę, jeśli są Państwo w innym kraju"
+      },
+      {
+        "title": "Dokumenty i umowa",
+        "desc": "Sprawdzamy dokumenty nieruchomości, uzgadniamy cenę i warunki ze sprzedającym"
+      },
+      {
+        "title": "Rejestracja i klucze",
+        "desc": "Prawo własności rejestruje się w Domu Sprawiedliwości, a Państwo otrzymują wypis z rejestru i klucze"
+      }
+    ]
+  },
+  "neighborhoods": {
+    "title": "Dzielnice Batumi",
+    "items": [
+      {
+        "name": "Nowy Bulwar",
+        "desc": "Pierwsza linia brzegowa i nowe budynki. Tu przyjeżdża się na wypoczynek, dlatego mieszkania kupuje się zarówno dla siebie, jak i pod wynajem.",
+        "price": "Nad morzem",
+        "image": "/8.jpg"
+      },
+      {
+        "name": "Stare Miasto",
+        "desc": "Klimat i historia, niska zabudowa, wszystko w zasięgu spaceru.",
+        "price": "Historyczne centrum",
+        "image": "/9.jpg"
+      },
+      {
+        "name": "Aleja Bohaterów",
+        "desc": "Nowoczesne centrum. Nowe budynki z widokiem na góry i morze.",
+        "price": "Do życia",
+        "image": "/10.avif"
+      },
+      {
+        "name": "Park 6 Maja",
+        "desc": "Prestiżowa dzielnica przy parku. Cicho, zielono, blisko do morza.",
+        "price": "Spokojne centrum",
+        "image": "/11.jpeg"
+      },
+      {
+        "name": "Gonio / Kobuleti",
+        "desc": "Za miastem: domy i wille, przyroda i cisza.",
+        "price": "Domy i wille",
+        "image": "/12.jpg"
+      }
+    ]
+  },
+  "map": {
+    "title": "Mapa nieruchomości Adżarii",
+    "subtitle": "Oferty na mapie - kliknij, aby zobaczyć szczegóły",
+    "viewDetails": "Zobacz ofertę",
+    "loading": "Ładowanie mapy…",
+    "perMonth": "/mies.",
+    "legend": {
+      "apartment": "Mieszkanie",
+      "villa": "Willa",
+      "house": "Dom"
+    },
+    "districts": {
+      "alleyHeroes": "Aleja Bohaterów",
+      "newBoulevard": "Nowy Bulwar",
+      "oldTown": "Stare Miasto",
+      "rustaveli": "Rustaveli",
+      "greenCape": "Zielony Przylądek",
+      "gonio": "Gonio",
+      "sarpi": "Sarpi",
+      "kobuleti": "Kobuleti"
+    }
+  },
+  "testimonials": {
+    "title": "Co mówią nasi klienci",
+    "items": [
+      {
+        "text": "Napisałem o 23:00, a rano miałem już odpowiedź z ofertami. Obejrzeliśmy trzy mieszkania i wybraliśmy pierwsze z pokazanych, przy Alei Bohaterów. Mieszkamy tu już 8 miesięcy i ani razu nie żałowaliśmy. Dziękuję, że nikt nie naciskał i mogliśmy spokojnie wybrać.",
+        "author": "Aleksander",
+        "city": "Londyn"
+      },
+      {
+        "text": "Leciałam sama z dwójką dzieci i trochę się obawiałam - umowa po gruzińsku, nieznany rynek. Wszystko wyjaśniono mi dokładnie i bez pośpiechu. Teraz wynajmujemy mieszkanie 2+1, a dzieci chodzą do szkoły dwie przecznice dalej. Jestem bardzo zadowolona i polecam.",
+        "author": "Helena",
+        "city": "Dublin"
+      },
+      {
+        "text": "Przeprowadziliśmy się do Batumi z jasnym celem - żeby tu mieszkać. Pomogli nam znaleźć najpierw kawalerkę, a potem większe mieszkanie z dwoma pokojami, bez żadnej biurokratycznej mitręgi. Minęło półtora roku i ani razu nie żałowaliśmy wyboru. Porządni ludzie, mówią konkretnie.",
+        "author": "Dmitrij",
+        "city": "Warszawa"
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Szukają Państwo nieruchomości w Batumi?",
+    "subtitle": "Prosimy napisać na Telegramie lub WhatsAppie - prześlemy oferty z cenami i wideo, odpowiemy w ciągu 2 godzin",
+    "btn": "Wyślij zgłoszenie",
+    "formLink": "lub otrzymaj ofertę przez formularz →"
+  },
+  "footer": {
+    "tagline": "BATUMI REALTY - społeczność pośredników nieruchomości w Batumi",
+    "copyright": "© 2024 Batumi Realty. Wszelkie prawa zastrzeżone.",
+    "nav": "Nawigacja",
+    "contacts": "Kontakt",
+    "links": [
+      "Kupno",
+      "Dzielnice",
+      "Jak wygląda zakup",
+      "Otrzymaj ofertę"
+    ],
+    "schedule": "Przyjmujemy zgłoszenia codziennie 9:00-22:00 (GMT+4)",
+    "privacy": "Polityka prywatności"
+  },
+  "whyBatumi": {
+    "title": "Dlaczego Batumi - do życia i biznesu",
+    "subtitle": "Nowoczesne i wygodne otoczenie dla przedsiębiorców, osób pracujących zdalnie i rodzin, które cenią stabilność, wolność i międzynarodowe możliwości.",
+    "tagline": "Batumi - optymalne połączenie wolności, stabilności i możliwości rozwoju",
+    "items": [
+      {
+        "icon": "💰",
+        "title": "Korzyści podatkowe",
+        "text": "Jeden z najkorzystniejszych systemów podatkowych w regionie. Dla przedsiębiorców indywidualnych stawka wynosi tylko 1%, co pozwala skutecznie rozwijać firmę przy minimalnym obciążeniu."
+      },
+      {
+        "icon": "🌐",
+        "title": "Wolny internet",
+        "text": "Stabilny internet bez blokad. Telegram, YouTube, Instagram, Facebook - wszystko działa bez ograniczeń i bez VPN."
+      },
+      {
+        "icon": "🎓",
+        "title": "Nowoczesna edukacja",
+        "text": "Standardy europejskie, nauka po angielsku i niemiecku, system boloński. Bez ideologicznego obciążenia."
+      },
+      {
+        "icon": "🏛️",
+        "title": "Łatwe zezwolenie na pobyt i wizy",
+        "text": "Uzyskanie zezwolenia na pobyt jest maksymalnie uproszczone. Nadal można otrzymać wizy Schengen na podróże po Europie."
+      },
+      {
+        "icon": "🏦",
+        "title": "Infrastruktura bankowa",
+        "text": "Cudzoziemcy mogą otworzyć konto i wyrobić karty Visa i Mastercard. To wygodne przy współpracy z zagranicznymi partnerami i klientami."
+      },
+      {
+        "icon": "✈️",
+        "title": "Dobra komunikacja",
+        "text": "Lotnisko działa stabilnie, są bezpośrednie loty do Europy i krajów WNP. Niezawodna logistyka bez przerw."
+      },
+      {
+        "icon": "🔓",
+        "title": "Bez ograniczeń sankcyjnych",
+        "text": "Dostawy międzynarodowe, przelewy bankowe z zagranicy i prowadzenie międzynarodowego biznesu - bez ograniczeń."
+      },
+      {
+        "icon": "₿",
+        "title": "Swoboda w kryptowalutach",
+        "text": "Nie ma surowych zakazów korzystania z kryptowalut. Można pracować z aktywami cyfrowymi w ramach obowiązujących przepisów."
+      }
+    ]
+  },
+  "thankYou": {
+    "heading": "Dziękujemy za zgłoszenie!",
+    "subtext": "Skontaktujemy się z Państwem w ciągu 2 godzin przez Telegram lub WhatsApp.",
+    "back": "Strona główna"
+  },
+  "floatingCta": {
+    "telegram": "Napisz na Telegramie",
+    "youtube": "Przejdź na YouTube"
+  },
+  "meta": {
+    "title": "Kup mieszkanie w Batumi: sprzedaż i wynajem nieruchomości - Batumi Realty",
+    "description": "Mieszkania, domy i wille na sprzedaż w Batumi i Gonio: cena, zdjęcia i wideoprezentacja każdej oferty. Prezentacja osobiście lub przez wideorozmowę, obsługa transakcji. Wynajem długoterminowy.",
+    "ogDescription": "Nieruchomości na sprzedaż i wynajem w Batumi i Gonio. Przy każdej ofercie cena i wideoprezentacja.",
+    "ogAlt": "Batumi Realty - nieruchomości w Batumi",
+    "keywords": [
+      "kupić mieszkanie w Batumi",
+      "nieruchomości Batumi",
+      "mieszkania na sprzedaż Batumi",
+      "kupić dom w Batumi",
+      "willa Batumi",
+      "mieszkanie w Batumi nad morzem",
+      "wynajem mieszkań Batumi",
+      "pośrednik nieruchomości Batumi"
+    ],
+    "orgDescription": "Społeczność pośredników nieruchomości w Batumi. Sprzedaż i wynajem mieszkań, domów i willi w Batumi i Gonio.",
+    "city": "Batumi",
+    "country": "Gruzja"
+  },
+  "leadForm": {
+    "name": "Imię",
+    "contact": "Telefon, WhatsApp lub Telegram",
+    "comment": "Pytanie lub dogodny termin prezentacji",
+    "submit": "Wyślij zgłoszenie",
+    "sending": "Wysyłamy...",
+    "consent": "Klikając przycisk, akceptują Państwo",
+    "consentLink": "politykę prywatności"
+  },
+  "listing": {
+    "sale": "Sprzedaż",
+    "rent": "Wynajem",
+    "telegram": "Napisz na Telegramie - cena, dokumenty, prezentacja",
+    "about": "O nieruchomości",
+    "building": "Budynek i lokalizacja",
+    "request": "Wyślij zgłoszenie",
+    "subject": "Nieruchomość",
+    "viewing": "Umów prezentację",
+    "viewingText": "Pokażemy nieruchomość osobiście lub przez wideorozmowę, jeśli nie są Państwo w Batumi. Odpowiemy w ciągu 2 godzin.",
+    "inPerson": "Przyjdę osobiście",
+    "videoCall": "Przez wideorozmowę",
+    "other": "Inne oferty",
+    "tgText": "Dzień dobry! Interesuje mnie nieruchomość:"
+  },
+  "owners": {
+    "metaTitle": "Sprzedaj lub wynajmij mieszkanie w Batumi",
+    "metaDescription": "Pomożemy sprzedać lub wynająć mieszkanie w Batumi: wycena, wideoprezentacja, pokazy dla kupujących i najemców.",
+    "heading": "Sprzedaj lub wynajmij mieszkanie w Batumi",
+    "intro": "Są Państwo właścicielem mieszkania lub domu w Batumi? Znajdziemy kupującego lub najemcę długoterminowego.",
+    "steps": [
+      "Wyceniamy mieszkanie i podajemy realną cenę rynkową",
+      "Nagrywamy wideoprezentację i publikujemy ją na naszym kanale YouTube i stronie",
+      "Przedstawiamy nieruchomość kupującym i najemcom w Gruzji i za granicą",
+      "Organizujemy prezentacje i prowadzimy transakcję"
+    ],
+    "telegram": "Napisz na Telegramie",
+    "formHeading": "Lub wyślij zgłoszenie",
+    "commentPlaceholder": "Adres, metraż, sprzedaż czy wynajem, oczekiwana cena",
+    "subject": "Właściciel: chce sprzedać lub wynająć"
+  },
+  "privacy": {
+    "title": "Polityka prywatności",
+    "sections": [
+      {
+        "h": "Kto przetwarza dane",
+        "p": [
+          "Strona batumi-realty.org należy do społeczności pośredników nieruchomości Batumi Realty (Batumi, Gruzja). We wszystkich sprawach dotyczących Państwa danych prosimy pisać na Telegramie: @ALazarev095 lub WhatsAppie: +995 511 53 65 04."
+        ]
+      },
+      {
+        "h": "Jakie dane zbieramy",
+        "p": [
+          "Dane, które Państwo sami podają w formularzu zgłoszenia lub w formularzu reklamowym Google: imię, telefon, WhatsApp lub Telegram, adres e-mail, komentarz, oczekiwania dotyczące nieruchomości.",
+          "Dane techniczne o wizycie na stronie: adres IP, rodzaj urządzenia i przeglądarki, strony, z których Państwo przyszli, oraz działania na stronie. Zbierają je usługi analityczne za pomocą plików cookie."
+        ]
+      },
+      {
+        "h": "W jakim celu",
+        "p": [
+          "Aby skontaktować się z Państwem w sprawie zgłoszenia, dobrać nieruchomość, umówić prezentację i poprowadzić transakcję kupna-sprzedaży lub najmu.",
+          "Aby rozumieć, które reklamy i strony działają, oraz ulepszać stronę."
+        ]
+      },
+      {
+        "h": "Komu przekazujemy dane",
+        "p": [
+          "Wyłącznie pośrednikom ze społeczności Batumi Realty, którzy zajmują się Państwa zgłoszeniem. Nie sprzedajemy i nie przekazujemy Państwa danych osobom trzecim w celach reklamowych.",
+          "Usługi analityczne i reklamowe: Google (Google Ads, Google Analytics) oraz Yandex (Yandex Metrica) otrzymują dane techniczne o wizycie zgodnie z własnymi politykami prywatności."
+        ]
+      },
+      {
+        "h": "Jak długo przechowujemy dane",
+        "p": [
+          "Dane zgłoszenia przechowujemy przez czas jego realizacji i nie dłużej niż 3 lata od ostatniego kontaktu z Państwem. Na Państwa prośbę usuniemy je wcześniej."
+        ]
+      },
+      {
+        "h": "Państwa prawa",
+        "p": [
+          "Mogą Państwo dowiedzieć się, jakie Państwa dane posiadamy, poprawić je lub poprosić o ich usunięcie. Prosimy napisać na Telegramie @ALazarev095 lub WhatsAppie +995 511 53 65 04 - odpowiemy w ciągu 10 dni.",
+          "Pliki cookie można wyłączyć w ustawieniach przeglądarki. Strona będzie nadal działać."
+        ]
+      },
+      {
+        "h": "Zmiany",
+        "p": [
+          "Polityka obowiązuje od 12 listopada 2026 roku. W razie zmian zaktualizujemy tę stronę."
+        ]
+      }
+    ]
+  },
+  "listings": {
+    "inasaridze-7-80": {
+      "title": "Mieszkanie 3+1, 80 m², 25. piętro, widok na morze",
+      "address": "Batumi, ul. Inasaridze 7",
+      "facts": [
+        "80 m²",
+        "3 sypialnie + salon z aneksem kuchennym",
+        "25. piętro",
+        "Nowe, nikt w nim nie mieszkał"
+      ],
+      "apartment": [
+        "Wykończone z myślą o sobie: ogrzewanie podłogowe w całym mieszkaniu, gres",
+        "Ogrzewanie z oszczędnego kotła gazowego",
+        "Kuchnia z kwarcowym blatem, pełne wyposażenie AGD: zmywarka, piekarnik, mikrofalówka, kuchenka gazowa, lodówka dwukomorowa",
+        "Pralka z suszarką, duża rozkładana sofa",
+        "Dużo miejsca do przechowywania",
+        "Łazienka z oknem, armatura Grohe, osprzęt elektryczny Schneider",
+        "Dwa balkony z widokiem na morze i góry"
+      ],
+      "building": [
+        "Parking podziemny",
+        "Sklep \"Magnit\" w budynku",
+        "Dwie windy, tylko cztery mieszkania na piętrze",
+        "Budynek formalnie oddany do użytku"
+      ]
+    },
+    "inasaridze-7-82": {
+      "title": "Mieszkanie 3+1, 82 m², 25. piętro, widok na morze i góry",
+      "address": "Batumi, ul. Inasaridze 7 - okolice Grand Mall, 5 minut do plaży",
+      "facts": [
+        "82 m²",
+        "3 sypialnie + salon z aneksem kuchennym",
+        "25. piętro",
+        "Nowe, nikt w nim nie mieszkał"
+      ],
+      "apartment": [
+        "Wykończone z myślą o sobie: ogrzewanie podłogowe w całym mieszkaniu, gres",
+        "Ogrzewanie z oszczędnego kotła gazowego",
+        "Kuchnia z kwarcowym blatem, pełne wyposażenie AGD: zmywarka, piekarnik, mikrofalówka, kuchenka gazowa, lodówka dwukomorowa",
+        "Pralka z suszarką, duża rozkładana sofa",
+        "Dwie sypialnie z oknami, trzecia bez okna, dużo miejsca do przechowywania",
+        "Łazienka z oknem, armatura Grohe, osprzęt elektryczny Schneider",
+        "Dwa balkony z widokiem na morze i góry"
+      ],
+      "building": [
+        "Parking podziemny",
+        "Sklep \"Magnit\" w budynku",
+        "Dwie windy, tylko cztery mieszkania na piętrze",
+        "Budynek formalnie oddany do użytku"
+      ]
+    },
+    "gorgasali-163": {
+      "title": "Mieszkanie 160 m² z ogromnym tarasem, 2 sypialnie",
+      "address": "Batumi, ul. Gorgasali 163 - 4. piętro",
+      "facts": [
+        "160 m²",
+        "2 sypialnie + salon z aneksem kuchennym",
+        "Własny taras",
+        "Wynajem długoterminowy"
+      ],
+      "apartment": [
+        "Własny, ogromny, zadaszony taras: huśtawka, stół i promiennik ciepła",
+        "Dwie duże sypialnie, szafy przesuwne z lustrami",
+        "Salon z aneksem kuchennym, pełne wyposażenie AGD: zmywarka, kuchenka, piekarnik, lodówka",
+        "Stół jadalniany dla całej rodziny",
+        "Prysznic i pralka",
+        "Mieszkanie z meblami i AGD - wystarczy się wprowadzić"
+      ],
+      "building": [
+        "4. piętro",
+        "Ulica Gorgasali, centrum Batumi"
+      ]
+    },
+    "shartava-32": {
+      "title": "Mieszkanie 1+1, 37 m², wysokie piętro, wykończone i umeblowane",
+      "address": "Batumi, ul. Shartava 32",
+      "facts": [
+        "37 m²",
+        "Sypialnia + salon",
+        "Wysokie piętro",
+        "Z meblami i AGD"
+      ],
+      "apartment": [
+        "Oddzielna sypialnia i salon",
+        "Kuchnia z AGD do zabudowy: zmywarka, piekarnik, mikrofalówka, płyta",
+        "Podwójne łóżko, duża szafa, sofa, stół jadalniany, telewizor",
+        "Biały marmur na podłodze, klimatyzatory, przestronny przedpokój",
+        "Balkon z widokiem na całe miasto",
+        "Wykończenie pod klucz, wszystkie meble i AGD zostają - można od razu się wprowadzić"
+      ],
+      "building": [
+        "Nowy budynek z przestronnym holem i windami",
+        "Nadaje się zarówno do zamieszkania, jak i pod wynajem"
+      ]
+    },
+    "villa-gonio": {
+      "title": "Willa 190 m², 3 kondygnacje, taras na dachu z widokiem na morze",
+      "address": "Gonio, osiedle zamknięte - 15 minut do centrum Batumi",
+      "facts": [
+        "190 m²",
+        "3 sypialnie, 3 łazienki",
+        "Taras na dachu",
+        "Wykończona i umeblowana"
+      ],
+      "apartment": [
+        "Trzy sypialnie, każda z własną łazienką i garderobą",
+        "Salon z panoramicznymi oknami",
+        "Oddzielna kuchnia z AGD do zabudowy",
+        "Pralnia",
+        "Taras na dachu z widokiem na morze",
+        "Własne podwórko i miejsce parkingowe",
+        "Budynek z 2026 roku, wykończony i umeblowany - można od razu się wprowadzić"
+      ],
+      "building": [
+        "Osiedle zamknięte z 10 willami, wjazd tylko dla mieszkańców",
+        "Do centrum Batumi 15 minut, do morza 12 minut samochodem",
+        "Uprawnia do zezwolenia na pobyt",
+        "Możliwe raty lub kredyt hipoteczny"
+      ]
+    },
+    "zgvispiri-1": {
+      "title": "Mieszkanie 1+1, 50 m², wykończone, dwa balkony",
+      "address": "Batumi, ul. Zgvispiri 1",
+      "facts": [
+        "50 m²",
+        "Sypialnia + salon z aneksem kuchennym",
+        "Dwa balkony",
+        "Wykończone"
+      ],
+      "apartment": [
+        "Oddzielna, jasna sypialnia z balkonem",
+        "Oddzielny salon z aneksem kuchennym, również z balkonem",
+        "Mieszkanie w pełni wykończone"
+      ],
+      "building": []
+    },
+    "lortkipanidze-6a": {
+      "title": "Mieszkanie 1+1, 33,5 m², nowe wykończenie, nowy budynek",
+      "address": "Batumi, ul. Grigola Lortkipanidze 6a",
+      "facts": [
+        "33,5 m²",
+        "Oddzielna sypialnia",
+        "Nowe wykończenie",
+        "Nowy budynek"
+      ],
+      "apartment": [
+        "Oddzielna sypialnia",
+        "Nowe wykończenie",
+        "Z mebli zostają łóżko i zabudowa kuchenna",
+        "Bez sprzętu AGD"
+      ],
+      "building": [
+        "Nowy budynek"
+      ]
+    },
+    "villa-gonio-2": {
+      "title": "Willa 190 m², 3 kondygnacje, widoki na góry, Batumi i morze",
+      "address": "Gonio (Akhalsopeli), zamknięte osiedle domów",
+      "facts": [
+        "190 m²",
+        "3 kondygnacje",
+        "3 sypialnie z łazienkami",
+        "Zadaszony taras"
+      ],
+      "apartment": [
+        "Parter: przestronny salon z panoramicznym oknem, oddzielna kuchnia i toaleta dla gości",
+        "Piętro: dwie sypialnie, każda z własną łazienką, jedna dodatkowo z garderobą",
+        "Drugie piętro: sypialnia z łazienką i zadaszony taras z widokiem na góry, Batumi i morze",
+        "Na tarasie meble wypoczynkowe, letnia kuchnia jest już zamówiona",
+        "Ogrzewanie gazowe: podłogowe i grzejniki",
+        "Teren willi wkrótce zostanie ogrodzony",
+        "Możliwy kredyt hipoteczny. Dla zdecydowanego kupującego możliwość negocjacji, przy płatności całości - atrakcyjny rabat"
+      ],
+      "building": [
+        "Prywatne, zamknięte osiedle domów w Gonio (Akhalsopeli)",
+        "Na osiedlu powstaną basen, sklep z produktami od rolników, kawiarnia i parking",
+        "Wokół sady z persymonami i mandarynkami"
+      ]
+    },
+    "gorgasali-158": {
+      "title": "Mieszkanie 1+1, 42 m², oddzielna sypialnia, Stare Batumi",
+      "address": "Batumi, ul. Gorgasali 158 - 5. piętro",
+      "facts": [
+        "42 m²",
+        "1+1, oddzielna sypialnia",
+        "5. piętro",
+        "7 minut do morza"
+      ],
+      "apartment": [
+        "Pełnowymiarowa sypialnia z oknem i wyjściem na balkon",
+        "Z salonu również jest wyjście na balkon",
+        "Balkon wychodzi na wewnętrzne podwórko - jest cicho",
+        "Kuchnia z jadalnią, z meblami i AGD",
+        "Prysznic i pralka"
+      ],
+      "building": [
+        "Budynek mieszkalny formalnie oddany do użytku",
+        "Ogrzewanie gazowe",
+        "W pobliżu sklepy, szkoły (w tym Euro-2000), Batumi Mall i DS Mall"
+      ]
+    },
+    "bi-residence-studio": {
+      "title": "Kawalerka 38 m² z widokiem na morze, 200 m do plaży",
+      "address": "Batumi, Bi Residence, ul. Nijaradze 18 - 11. piętro",
+      "facts": [
+        "38 m²",
+        "Widok na morze",
+        "11. piętro",
+        "Wynajem długoterminowy od 1 roku"
+      ],
+      "apartment": [
+        "Okna na całą ścianę i balkon z widokiem na morze",
+        "Kuchnia w zabudowie z podświetleniem i pełnym wyposażeniem AGD",
+        "Duże łóżko, telewizor, pralka",
+        "Ogrzewanie podłogowe pod podłogą w jodełkę, prysznic wykończony na wzór marmuru"
+      ],
+      "building": [
+        "Nowa inwestycja Bi Residence na Nowym Bulwarze",
+        "W budynku siłownia, basen, sauna i kawiarnia",
+        "200 metrów do morza"
+      ]
+    },
+    "lortkipanidze-24": {
+      "title": "Kawalerka 29 m² z nowym wykończeniem i balkonem, Your Space",
+      "address": "Batumi, ul. Grigola Lortkipanidze 24 - 12. piętro",
+      "facts": [
+        "29 m²",
+        "Kawalerka",
+        "12. piętro z 26",
+        "Nowe wykończenie"
+      ],
+      "apartment": [
+        "Jasny pokój z oknem do podłogi i wyjściem na balkon",
+        "Balkon z widokiem na góry",
+        "Nowe wykończenie: panele, oświetlenie punktowe, równe ściany",
+        "Łazienka z prysznicem",
+        "Bez mebli i kuchni - urządzą je Państwo po swojemu"
+      ],
+      "building": [
+        "Your Space, 26 pięter, oddany do użytku w 2024 roku",
+        "Podłączony gaz",
+        "Strzeżony teren, parking",
+        "5 minut pieszo do parku i morza, w pobliżu Nowy Bulwar"
+      ]
+    },
+    "chavchavadze-93": {
+      "title": "Mieszkanie 3+1, 180 m², 9. piętro, widok na miasto",
+      "address": "Batumi, ul. Ilii Chavchavadze 93",
+      "facts": [
+        "180 m²",
+        "3 sypialnie + salon",
+        "9. piętro z 17",
+        "Nowe, nikt w nim nie mieszkał"
+      ],
+      "apartment": [
+        "Trzy sypialnie i oddzielny salon, łącznie 180 m²",
+        "Oddzielna, jasna kuchnia z AGD i wyjściem na balkon",
+        "Z dwóch sypialni również jest wyjście na balkon",
+        "Dwie łazienki",
+        "Oddzielny przedpokój z garderobą",
+        "Ogrzewanie gazowe, własny kocioł",
+        "Widok na miasto"
+      ],
+      "building": [
+        "Centrum Batumi, dzielnica Bagrationi, w pobliżu Park 6 Maja",
+        "Budynek z 2019 roku, 17 pięter",
+        "Tylko trzy mieszkania na piętrze",
+        "W budynku jest generator prądu"
+      ]
+    },
+    "ahvlediani-14": {
+      "title": "Mieszkanie 125 m² w kamienicy z epoki stalinowskiej, 3 sypialnie, wykończenie designerskie",
+      "address": "Batumi, ul. Akhvlediani 14 - parter",
+      "facts": [
+        "125 m²",
+        "3 sypialnie + salon",
+        "Sufity 3,5 m",
+        "Wynajem długoterminowy"
+      ],
+      "apartment": [
+        "Kamienica z epoki stalinowskiej, sufity na wysokości 3,5 metra",
+        "Stylowe wykończenie według projektu architekta wnętrz",
+        "Przestronny salon i przestronna kuchnia z częścią jadalnianą",
+        "Całe niezbędne AGD: pralka i suszarka, zmywarka, duża lodówka, piekarnik, mikrofalówka",
+        "Trzy telewizory",
+        "Dwie łazienki",
+        "Ogrzewanie gazowe"
+      ],
+      "building": [
+        "Parter",
+        "Ulica Akhvlediani, okolice Parku 6 Maja",
+        "Tylko na długi termin, bez zwierząt",
+        "Media płatne osobno"
+      ]
+    },
+    "gorgiladze-98": {
+      "title": "Kawalerka 30 m² na 24. piętrze z bezpośrednim widokiem na morze",
+      "address": "Batumi, ul. Gorgiladze 98 - 24. piętro",
+      "facts": [
+        "30 m²",
+        "24. piętro z 26",
+        "Widok na morze i bulwar",
+        "Wynajem długoterminowy"
+      ],
+      "apartment": [
+        "Bezpośredni widok na morze, plażę i bulwar z okien i z balkonu",
+        "Nowe, jeszcze nieużywane AGD: duża lodówka dwukomorowa, zmywarka, płyta indukcyjna, mikrofalówka",
+        "Ogrzewanie - podłogowe",
+        "Klimatyzator",
+        "Pralka i kabina prysznicowa",
+        "Łóżko, sofa i część jadalniana"
+      ],
+      "building": [
+        "24. piętro z 26",
+        "Ulica Gorgiladze, w pobliżu bulwar i plaża",
+        "Cena nie rośnie w sezonie",
+        "Bez zwierząt domowych, płatność za pierwszy i ostatni miesiąc"
+      ]
+    },
+    "black-sea-line-30": {
+      "title": "Kawalerka 30 m², 6. piętro, widok na morze i góry, Black Sea Line",
+      "address": "Gonio, szosa Tsminda Andria Pirveltsodebuli 7/9",
+      "facts": [
+        "30 m²",
+        "Kawalerka podzielona na strefy",
+        "6. piętro z 10",
+        "Nowe, nikt w nim nie mieszkał"
+      ],
+      "apartment": [
+        "Kawalerka 30 m² z oddzielną strefą sypialną za drewnianą ścianką",
+        "Strefa kuchenna z AGD i barkiem",
+        "Balkon z widokiem na morze i góry",
+        "Łazienka z prysznicem",
+        "Ogrzewanie gazowe",
+        "Mieszkanie jest nowe, nikt w nim nie mieszkał"
+      ],
+      "building": [
+        "Black Sea Line Residence w Gonio, 5 minut pieszo do morza",
+        "Własny parking i basen odkryty",
+        "Zamknięty teren, monitoring, recepcja",
+        "Nowoczesne windy",
+        "Ekologicznie czysta okolica"
+      ]
+    },
+    "black-sea-line-40": {
+      "title": "Mieszkanie 1+1, 40 m², 7. piętro, widok na morze, Black Sea Line",
+      "address": "Gonio, szosa Tsminda Andria Pirveltsodebuli 7/9",
+      "facts": [
+        "40 m²",
+        "Sypialnia + salon z aneksem kuchennym",
+        "7. piętro z 10",
+        "Nowe, nikt w nim nie mieszkał"
+      ],
+      "apartment": [
+        "Oddzielna sypialnia i salon z aneksem kuchennym, łącznie 40 m²",
+        "Kuchnia z piekarnikiem, płytą grzewczą i stołem jadalnianym",
+        "Balkon z widokiem na morze",
+        "Ogrzewanie gazowe",
+        "Mieszkanie jest nowe, nikt w nim nie mieszkał"
+      ],
+      "building": [
+        "Black Sea Line Residence w Gonio, 5 minut pieszo do morza",
+        "Własny parking i basen odkryty",
+        "Zamknięty teren, monitoring, recepcja",
+        "Nowoczesne windy",
+        "Ekologicznie czysta okolica"
+      ]
+    },
+    "orbi-city-33": {
+      "title": "Kawalerka 33 m², 13. piętro, widok na morze i góry, Orbi City",
+      "address": "Batumi, Orbi City, ul. Khimshiashvili 7 (blok C) - 13. piętro",
+      "facts": [
+        "33 m²",
+        "Kawalerka z meblami",
+        "13. piętro",
+        "Widok na morze i góry"
+      ],
+      "apartment": [
+        "Przeszklony balkon z widokiem na góry, morze i nabrzeże",
+        "Strona słoneczna, początek budynku",
+        "Meble i AGD: lodówka, pralka, telewizor, klimatyzator",
+        "Kuchenka elektryczna, mikrofalówka, grzejnik ceramiczny",
+        "Prysznic wykończony na wzór marmuru"
+      ],
+      "building": [
+        "Orbi City nad morzem, przy bulwarze",
+        "Okolica ulicy Khimshiashvili",
+        "Dobre pod wynajem i stały dochód"
+      ]
+    },
+    "gorgasali-158-arenda": {
+      "title": "Wynajem: mieszkanie 1+1, 42 m², oddzielna sypialnia, Stare Batumi",
+      "address": "Batumi, ul. Gorgasali 158 - 5. piętro",
+      "facts": [
+        "42 m²",
+        "1+1, oddzielna sypialnia",
+        "5. piętro",
+        "Wynajem długoterminowy"
+      ],
+      "apartment": [
+        "Pełnowymiarowa sypialnia z oknem i wyjściem na balkon",
+        "Z salonu również jest wyjście na balkon",
+        "Balkon wychodzi na wewnętrzne podwórko - jest cicho",
+        "Kuchnia z jadalnią, z meblami i AGD",
+        "Prysznic i pralka",
+        "Pełne umeblowanie i AGD - można się wprowadzać"
+      ],
+      "building": [
+        "Ogrzewanie gazowe",
+        "W pobliżu sklepy, szkoły (w tym Euro-2000), Batumi Mall i DS Mall"
+      ]
+    },
+    "abashidze-60": {
+      "title": "Mieszkanie 3+1, 71 m², wykończone i umeblowane, Homeside Batumi",
+      "address": "Batumi, Homeside Batumi, ul. Haidara Abashidze 60",
+      "facts": [
+        "71 m²",
+        "3 sypialnie + salon",
+        "Wykończenie i meble",
+        "Dobra lokalizacja"
+      ],
+      "apartment": [
+        "Trzy sypialnie, jedna z nich to pokój dziecięcy",
+        "Salon z aneksem kuchennym i częścią jadalnianą",
+        "Kuchnia z AGD do zabudowy",
+        "Łazienka z prysznicem i pralką",
+        "Balkon z widokiem na miasto"
+      ],
+      "building": [
+        "Homeside Batumi, oddany do użytku w 2021 roku",
+        "17 pięter, winda",
+        "W pobliżu sklepy, szkoły i kawiarnie"
+      ]
+    },
+    "eliava-41a": {
+      "title": "Mieszkanie 2+1, 60 m², wykończone, Nowy Bulwar",
+      "address": "Batumi, Casa Di Batumi, ul. Grigola Eliavy 41a",
+      "facts": [
+        "60 m²",
+        "2 sypialnie + salon",
+        "Wykończone, bez mebli",
+        "Nowy Bulwar"
+      ],
+      "apartment": [
+        "Dwie oddzielne sypialnie, jedna z balkonem",
+        "Oddzielny salon z balkonem",
+        "Oddzielna kuchnia",
+        "Bez mebli i AGD - urządzą je Państwo po swojemu",
+        "Rury pod grzejniki centralnego ogrzewania są już doprowadzone"
+      ],
+      "building": [
+        "Casa Di Batumi, 18 pięter",
+        "Wszystkie opłaty za media uregulowane",
+        "Kilka minut do morza"
+      ]
+    },
+    "eliava-49": {
+      "title": "Narożne mieszkanie 86 m² z widokiem na morze, stan surowy",
+      "address": "Batumi, Citron Residence, ul. Grigola Eliavy 49",
+      "facts": [
+        "86 m²",
+        "Narożne",
+        "Balkon dookoła mieszkania",
+        "Widok na morze"
+      ],
+      "apartment": [
+        "Stan surowy - układ i wykończenie według własnego projektu",
+        "Panoramiczne okna z dwóch stron",
+        "Balkon dookoła mieszkania",
+        "Widok na morze i bulwar"
+      ],
+      "building": [
+        "Citron Residence na Nowym Bulwarze, 16 pięter",
+        "5 minut pieszo do morza",
+        "Cała infrastruktura w pobliżu"
+      ]
+    },
+    "zgvispiri-1-karkas": {
+      "title": "Mieszkanie 1+1, 50 m², stan deweloperski, New Boulevard Residence",
+      "address": "Batumi, New Boulevard Residence, ul. Zghvisipiri 1",
+      "facts": [
+        "50 m²",
+        "1+1, oddzielna sypialnia",
+        "Stan deweloperski",
+        "Nowy Bulwar"
+      ],
+      "apartment": [
+        "Oddzielna, jasna sypialnia z balkonem",
+        "Oddzielny, jasny salon z balkonem",
+        "Stan deweloperski - wykończenie według Państwa gustu",
+        "Centralne ogrzewanie"
+      ],
+      "building": [
+        "New Boulevard Residence, 13 pięter",
+        "Budynek z przyłączem gazowym",
+        "Wszystkie opłaty za media uregulowane"
+      ]
+    },
+    "tadzari-18": {
+      "title": "Mieszkanie 84 m², 2 jasne sypialnie, w pobliżu alei Shartava",
+      "address": "Batumi, ul. Tadzari 18",
+      "facts": [
+        "84 m²",
+        "2 sypialnie + salon",
+        "Oddzielna kuchnia",
+        "W pobliżu stadion"
+      ],
+      "apartment": [
+        "Dwie jasne sypialnie",
+        "Salon z balkonem",
+        "Oddzielna kuchnia i duża łazienka",
+        "W cenie drzwi wewnętrzne i sufit napinany",
+        "Potrzebne są tylko meble i AGD"
+      ],
+      "building": [
+        "Budynek z przyłączem gazowym",
+        "Wszystkie opłaty za media uregulowane",
+        "W pobliżu aleja Shartava, stadion i sklepy"
+      ]
+    },
+    "zgvispiri-4": {
+      "title": "Mieszkanie 1+1, 42 m², 100 metrów do morza, Al Mare",
+      "address": "Batumi, Al Mare, ul. Zghvisipiri 4",
+      "facts": [
+        "42 m²",
+        "1+1, oddzielna sypialnia",
+        "Wykończenie i AGD",
+        "100 m do morza"
+      ],
+      "apartment": [
+        "Oddzielna, jasna sypialnia z balkonem",
+        "Salon z aneksem kuchennym i balkonem",
+        "Wykończenie, meble i AGD - można się wprowadzać",
+        "Centralne ogrzewanie"
+      ],
+      "building": [
+        "Al Mare na Nowym Bulwarze, oddany do użytku w 2022 roku",
+        "Nowoczesny hol z windami",
+        "W pobliżu Batumi View, plaża, kawiarnie i sklepy"
+      ]
+    }
+  },
+  "sale": {
+    "title": "Nieruchomości na sprzedaż",
+    "bestTitle": "Najlepsze oferty",
+    "all": "Wszystkie nieruchomości na sprzedaż",
+    "subtitle": "Mieszkania i wille w Batumi i Gonio. Kupujący nie płaci prowizji - pokrywa ją sprzedający. Przy każdej ofercie cena i zdjęcia, wideoprezentacje - na naszym kanale YouTube.",
+    "perM2": "za m²",
+    "details": "Zobacz ofertę",
+    "video": "Wideo",
+    "reduced": "Obniżona cena",
+    "moreTitle": "Nie znaleźli Państwo odpowiedniej oferty?",
+    "moreText": "Prosimy podać budżet i cel - prześlemy oferty z cenami i wideo.",
+    "pageTitle": "Kup nieruchomość w Batumi",
+    "onRequest": "Cena na zapytanie"
+  },
+  "pick": {
+    "title": "Dobierzemy nieruchomość do Państwa potrzeb",
+    "subtitle": "Trzy pytania - i prześlemy oferty z cenami i wideo. Odpowiadamy w ciągu 2 godzin.",
+    "deal": "Czego Państwo szukają",
+    "buy": "Kupno",
+    "rent": "Wynajem długoterminowy",
+    "goal": "Cel zakupu",
+    "goals": [
+      "Do zamieszkania",
+      "Pod wynajem",
+      "Do uzyskania zezwolenia na pobyt",
+      "Na razie się rozglądam"
+    ],
+    "budget": "Budżet",
+    "budgetsBuy": [
+      "do $70 000",
+      "$70 000 - $120 000",
+      "$120 000 - $200 000",
+      "od $200 000"
+    ],
+    "budgetsRent": [
+      "do $500 miesięcznie",
+      "$500 - $1000",
+      "$1000 - $2000",
+      "od $2000"
+    ],
+    "submit": "Otrzymaj ofertę",
+    "note": "To nic nie kosztuje i do niczego nie zobowiązuje."
+  },
+  "rentBlock": {
+    "title": "Wynajem długoterminowy",
+    "subtitle": "Wynajmujemy mieszkania i domy w Batumi od 6 miesięcy. Najemca nie płaci prowizji - pokrywa ją właściciel.",
+    "pickTitle": "Potrzebują Państwo innej opcji?",
+    "pickText": "Prosimy podać budżet i dzielnicę - dobierzemy mieszkanie lub dom na wynajem długoterminowy.",
+    "btn": "Dobierz wynajem",
+    "pageTitle": "Wynajem długoterminowy mieszkań w Batumi"
+  },
+  "ownersBlock": {
+    "title": "Sprzedają lub wynajmują Państwo nieruchomość w Batumi?",
+    "text": "Wycenimy nieruchomość, nagramy wideoprezentację i pokażemy ją kupującym w Gruzji i za granicą.",
+    "btn": "Poznaj warunki"
+  },
+  "faq": {
+    "title": "Pytania kupujących",
+    "subtitle": "W skrócie o tym, co cudzoziemiec powinien wiedzieć przed zakupem w Gruzji",
+    "note": "Informacje o podatkach i zezwoleniu na pobyt są aktualne na listopad 2026 roku i nie zastępują porady prawnika.",
+    "items": [
+      {
+        "q": "Czy cudzoziemiec może kupić nieruchomość w Gruzji?",
+        "a": "Tak. Cudzoziemcy kupują mieszkania, domy i nieruchomości komercyjne na tych samych warunkach co obywatele Gruzji. Zakup odbywa się na podstawie paszportu, zezwolenie na pobyt nie jest potrzebne. Jest tylko jedno ograniczenie - grunty rolne, dlatego w przypadku domów z działką kategorię gruntu sprawdza się w wypisie z rejestru przed transakcją."
+      },
+      {
+        "q": "Jakie są koszty zakupu poza ceną?",
+        "a": "W Gruzji kupujący nie płaci podatku od zakupu ani opłaty skarbowej. Rejestracja prawa własności w Rejestrze Publicznym kosztuje 150 lari w ciągu 4 dni roboczych, 270 lari w ciągu 1 dnia lub 350 lari w dniu złożenia wniosku. Dodatkowo mogą być potrzebne usługi tłumacza i notariusza."
+      },
+      {
+        "q": "Czy można kupić nieruchomość bez przyjazdu do Batumi?",
+        "a": "Tak. Pokażemy nieruchomość przez wideorozmowę, a transakcję może przeprowadzić Państwa pełnomocnik na podstawie pełnomocnictwa notarialnego. Pełnomocnictwo wystawione w innym kraju zwykle wymaga apostille i tłumaczenia na język gruziński. Dokładne wymagania dla Państwa kraju przekażemy z wyprzedzeniem."
+      },
+      {
+        "q": "Czy zakup daje prawo do zezwolenia na pobyt?",
+        "a": "Właściciel nieruchomości o wartości rynkowej powyżej 150 000 dolarów amerykańskich może uzyskać krótkoterminowe zezwolenie na pobyt. Ten próg obowiązuje od 1 marca 2026 roku. Wartość potwierdza certyfikowany rzeczoznawca, cena z umowy nie jest do tego brana pod uwagę. Takie samo zezwolenie na pobyt mogą otrzymać małżonek oraz dzieci właściciela."
+      },
+      {
+        "q": "Jakie podatki obowiązują przy wynajmie i sprzedaży?",
+        "a": "Przy długoterminowym wynajmie mieszkania osoba prywatna płaci 5 % od czynszu najmu. Przy sprzedaży mieszkania lub domu - 5 % od różnicy między ceną sprzedaży a ceną zakupu, a jeśli nieruchomość była w posiadaniu dłużej niż 2 lata, podatku nie ma. Dla pokoi hotelowych i nieruchomości komercyjnych obowiązują inne zasady."
+      },
+      {
+        "q": "Jak obejrzeć nieruchomość?",
+        "a": "Każda oferta na stronie ma wideoprezentację. Następnie - prezentacja osobiście w Batumi lub przez wideorozmowę w dogodnym dla Państwa terminie. Prosimy napisać do nas na Telegramie lub WhatsAppie albo wysłać zgłoszenie na stronie oferty."
+      }
+    ]
+  }
+}

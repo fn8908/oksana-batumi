@@ -1,0 +1,934 @@
+{
+  "nav": {
+    "buy": "Ost",
+    "rent": "Üür",
+    "districts": "Linnaosad",
+    "process": "Kuidas ost käib",
+    "faq": "Küsimused",
+    "cta": "Saada mulle valik"
+  },
+  "hero": {
+    "title": "Osta korter, maja või villa Batumis",
+    "subtitle": "Müüme kinnisvara Batumis ja Gonios. Igal objektil on hind ja videoülevaade. Näitame objekti kohapeal või videokõne kaudu ning aitame tehingu lõpuni viia. Pikaajaline üür - samuti meie kaudu.",
+    "cta1": "Saada mulle valik",
+    "cta2": "Vaata objekte",
+    "fact1": "Iga objekti videoülevaade",
+    "fact2": "Näitamine kohapeal või videokõne kaudu",
+    "fact3": "Hind on kohe näha",
+    "location": "Batumi · Gruusia · 2026",
+    "imageAlt": "Batumi panoraam: linn, uusarendused, puiestee, rand, mäed, meri"
+  },
+  "howItWorks": {
+    "title": "Kuidas ost käib",
+    "steps": [
+      {
+        "title": "Valik",
+        "desc": "Teie ütlete eelarve ja eesmärgi, meie saadame sobivad variandid koos hindade ja videotega"
+      },
+      {
+        "title": "Näitamine",
+        "desc": "Kohapeal Batumis või videokõne kaudu, kui olete teises riigis"
+      },
+      {
+        "title": "Dokumendid ja leping",
+        "desc": "Kontrollime objekti dokumendid ning lepime müüjaga kokku hinna ja tingimused"
+      },
+      {
+        "title": "Registreerimine ja võtmed",
+        "desc": "Omandiõigus registreeritakse Avalike Teenuste Majas, teie saate registriväljavõtte ja võtmed"
+      }
+    ]
+  },
+  "neighborhoods": {
+    "title": "Batumi linnaosad",
+    "items": [
+      {
+        "name": "Uus puiestee",
+        "desc": "Esimene rida ja uued majad. Siia tullakse puhkama, seepärast ostetakse kortereid nii endale kui ka väljaüürimiseks.",
+        "price": "Mere ääres",
+        "image": "/8.jpg"
+      },
+      {
+        "name": "Vanalinn",
+        "desc": "Õhkkond ja ajalugu, madalad majad, kõik on jalutuskäigu kaugusel.",
+        "price": "Ajalooline kesklinn",
+        "image": "/9.jpg"
+      },
+      {
+        "name": "Kangelaste allee",
+        "desc": "Moodne kesklinn. Uued majad vaatega mägedele ja merele.",
+        "price": "Elamiseks",
+        "image": "/10.avif"
+      },
+      {
+        "name": "6. mai park",
+        "desc": "Prestiižne piirkond pargi ääres. Vaikne, roheline ja mereni pole kaugel.",
+        "price": "Vaikne kesklinn",
+        "image": "/11.jpeg"
+      },
+      {
+        "name": "Gonio / Kobuleti",
+        "desc": "Linnast väljas: majad ja villad, loodus ja vaikus.",
+        "price": "Majad ja villad",
+        "image": "/12.jpg"
+      }
+    ]
+  },
+  "map": {
+    "title": "Adžaaria kinnisvarakaart",
+    "subtitle": "Objektid kaardil - vajutage, et näha üksikasju",
+    "viewDetails": "Vaata objekti",
+    "loading": "Kaart laadib…",
+    "perMonth": "/kuus",
+    "legend": {
+      "apartment": "Korter",
+      "villa": "Villa",
+      "house": "Maja"
+    },
+    "districts": {
+      "alleyHeroes": "Kangelaste allee",
+      "newBoulevard": "Uus puiestee",
+      "oldTown": "Vanalinn",
+      "rustaveli": "Rustaveli",
+      "greenCape": "Roheline neem",
+      "gonio": "Gonio",
+      "sarpi": "Sarpi",
+      "kobuleti": "Kobuleti"
+    }
+  },
+  "testimonials": {
+    "title": "Mida meie kliendid ütlevad",
+    "items": [
+      {
+        "text": "Kirjutasin kell 11 õhtul, hommikuks oli vastus koos variantidega juba käes. Vaatasime kolme korterit ja valisime kohe esimese neist, mis meile Kangelaste allee juures näidati. Elame seal juba 8 kuud - pole kordagi kahetsenud. Aitäh, et ei käinud peale ja lasite rahulikult valida.",
+        "author": "Aleksandr",
+        "city": "Moskva"
+      },
+      {
+        "text": "Lendasin üksi kahe lapsega ja muretsesin veidi - leping on gruusia keeles, turg võõras. Kõik selgitati põhjalikult ja ilma kiirustamata. Praegu üürime 2+1 korterit, lapsed käivad kooli kahe kvartali kaugusel. Olen väga rahul ja soovitan.",
+        "author": "Jelena",
+        "city": "Odessa"
+      },
+      {
+        "text": "Kolisime Batumisse selge eesmärgiga - siin elada. Aidati leida algul stuudio, siis suurem kahetoaline korter, ilma igasuguse venitamiseta. Poolteist aastat - pole kordagi oma valikut kahetsenud. Normaalsed tegijad, räägivad asjast.",
+        "author": "Dmitri",
+        "city": "Minsk"
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Otsite kinnisvara Batumis?",
+    "subtitle": "Kirjutage Telegrami või WhatsAppi - saadame variandid koos hindade ja videotega, vastame 2 tunni jooksul",
+    "btn": "Jäta päring",
+    "formLink": "või telli valik vormi kaudu →"
+  },
+  "footer": {
+    "tagline": "BATUMI REALTY - Batumi maaklerite kogukond",
+    "copyright": "© 2024 Batumi Realty. Kõik õigused kaitstud.",
+    "nav": "Navigeerimine",
+    "contacts": "Kontaktid",
+    "links": [
+      "Ost",
+      "Linnaosad",
+      "Kuidas ost käib",
+      "Saada mulle valik"
+    ],
+    "schedule": "Võtame päringuid vastu iga päev 9:00-22:00 (GMT+4)",
+    "privacy": "Privaatsuspoliitika"
+  },
+  "whyBatumi": {
+    "title": "Miks Batumi - elamiseks ja äriks",
+    "subtitle": "Moodne ja mugav keskkond ettevõtjatele, kaugtöötajatele ja peredele, kes hindavad stabiilsust, vabadust ja rahvusvahelisi võimalusi.",
+    "tagline": "Batumi - parim vabaduse, stabiilsuse ja kasvuvõimaluste kooslus",
+    "items": [
+      {
+        "icon": "💰",
+        "title": "Maksueelised",
+        "text": "Üks piirkonna soodsamaid maksurežiime. Füüsilisest isikust ettevõtjale on maksumäär vaid 1%, mis võimaldab äri arendada minimaalse koormusega."
+      },
+      {
+        "icon": "🌐",
+        "title": "Vaba internet",
+        "text": "Stabiilne internet ilma blokeeringuteta. Telegram, YouTube, Instagram, Facebook - kõik töötab piiranguteta ja ilma VPN-ita."
+      },
+      {
+        "icon": "🎓",
+        "title": "Kaasaegne haridus",
+        "text": "Euroopa standardid, õpe inglise ja saksa keeles, Bologna süsteem. Ideoloogilist koormust ei ole."
+      },
+      {
+        "icon": "🏛️",
+        "title": "Lihtne elamisluba ja viisad",
+        "text": "Elamisloa taotlemine on võimalikult lihtsaks tehtud. Endiselt on võimalik saada Schengeni viisasid Euroopas reisimiseks."
+      },
+      {
+        "icon": "🏦",
+        "title": "Pangandustaristu",
+        "text": "Välismaalased saavad avada pangakonto ning taotleda Visa ja Mastercardi kaarte. Mugav välispartnerite ja klientidega töötamiseks."
+      },
+      {
+        "icon": "✈️",
+        "title": "Head ühendused",
+        "text": "Lennujaam töötab stabiilselt, otselennud Euroopasse ja SRÜ riikidesse. Usaldusväärne logistika ilma katkestusteta."
+      },
+      {
+        "icon": "🔓",
+        "title": "Sanktsioonipiiranguteta",
+        "text": "Rahvusvahelised tarned, pangaülekanded välismaalt ja rahvusvaheline äritegevus - ilma piiranguteta."
+      },
+      {
+        "icon": "₿",
+        "title": "Paindlikkus krüptorahaga",
+        "text": "Krüpto kasutamisele ei ole rangeid keelde. Digivaradega saab tegeleda kehtivate seaduste raames."
+      }
+    ]
+  },
+  "thankYou": {
+    "heading": "Aitäh päringu eest!",
+    "subtext": "Võtame teiega 2 tunni jooksul ühendust Telegramis või WhatsAppis.",
+    "back": "Avalehele"
+  },
+  "floatingCta": {
+    "telegram": "Kirjuta Telegramis",
+    "youtube": "Mine YouTube'i"
+  },
+  "meta": {
+    "title": "Osta korter Batumis: kinnisvara müük ja üür - Batumi Realty",
+    "description": "Müügis korterid, majad ja villad Batumis ja Gonios: iga objekti hind, fotod ja videoülevaade. Näitamine kohapeal või videokõne kaudu, abi tehingu juures. Pikaajaline üür.",
+    "ogDescription": "Kinnisvara Batumis ja Gonios müügiks ja üürile. Igal objektil hind ja videoülevaade.",
+    "ogAlt": "Batumi Realty - kinnisvara Batumis",
+    "keywords": [
+      "osta korter Batumis",
+      "kinnisvara Batumi",
+      "korterite müük Batumi",
+      "osta maja Batumis",
+      "villa Batumi",
+      "korter Batumis mere ääres",
+      "korterite üür Batumi",
+      "kinnisvaramaakler Batumi"
+    ],
+    "orgDescription": "Batumi maaklerite kogukond. Korterite, majade ja villade müük ja üür Batumis ja Gonios.",
+    "city": "Batumi",
+    "country": "Gruusia"
+  },
+  "leadForm": {
+    "name": "Teie nimi",
+    "contact": "Telefon, WhatsApp või Telegram",
+    "comment": "Küsimus või teile sobiv aeg objekti vaatamiseks",
+    "submit": "Saada päring",
+    "sending": "Saadame...",
+    "consent": "Nupule vajutades nõustute",
+    "consentLink": "privaatsuspoliitikaga"
+  },
+  "listing": {
+    "sale": "Müük",
+    "rent": "Üür",
+    "telegram": "Kirjuta Telegramis - hind, dokumendid, näitamine",
+    "about": "Objektist",
+    "building": "Maja ja asukoht",
+    "request": "Jäta päring",
+    "subject": "Objekt",
+    "viewing": "Registreeru vaatamisele",
+    "viewingText": "Näitame objekti kohapeal või videokõne kaudu, kui te ei ole Batumis. Vastame 2 tunni jooksul.",
+    "inPerson": "Tulen kohale",
+    "videoCall": "Videokõne kaudu",
+    "other": "Teised objektid",
+    "tgText": "Tere! Mind huvitab objekt:"
+  },
+  "owners": {
+    "metaTitle": "Müü või üüri välja korter Batumis",
+    "metaDescription": "Aitame müüa või välja üürida korteri Batumis: hinnang, videoülevaade, näitamine ostjatele ja üürnikele.",
+    "heading": "Müü või üüri välja korter Batumis",
+    "intro": "Olete korteri või maja omanik Batumis? Leiame ostja või pikaajalise üürniku.",
+    "steps": [
+      "Hindame korteri ja ütleme tegeliku turuhinna",
+      "Filmime videoülevaate ja avaldame selle meie YouTube'i kanalil ja veebilehel",
+      "Tutvustame objekti ostjatele ja üürnikele Gruusias ja välismaal",
+      "Korraldame näitamised ja aitame tehingu lõpuni viia"
+    ],
+    "telegram": "Kirjuta Telegramis",
+    "formHeading": "Või jätke päring",
+    "commentPlaceholder": "Aadress, pindala, müük või üür, soovitud hind",
+    "subject": "Omanik: soovib müüa või välja üürida"
+  },
+  "privacy": {
+    "title": "Privaatsuspoliitika",
+    "sections": [
+      {
+        "h": "Kes andmeid töötleb",
+        "p": [
+          "Veebileht batumi-realty.org kuulub kinnisvaramaaklerite kogukonnale Batumi Realty (Batumi, Gruusia). Kõigis teie andmetega seotud küsimustes kirjutage Telegrami: @ALazarev095 või WhatsAppi: +995 511 53 65 04."
+        ]
+      },
+      {
+        "h": "Milliseid andmeid me kogume",
+        "p": [
+          "Andmed, mille te ise esitate päringuvormis või Google'i reklaamivormis: nimi, telefoninumber, WhatsApp või Telegram, e-posti aadress, kommentaar, soovid kinnisvara kohta.",
+          "Tehnilised andmed veebilehe külastuse kohta: IP-aadress, seadme ja brauseri tüüp, leheküljed, millelt te tulite, ning tegevused veebilehel. Neid koguvad analüütikateenused küpsiste abil."
+        ]
+      },
+      {
+        "h": "Milleks",
+        "p": [
+          "Et võtta teiega päringu asjus ühendust, leida sobiv objekt, leppida kokku näitamine ning aidata ostu-müügi- või üüritehingu juures.",
+          "Et mõista, milline reklaam ja millised leheküljed toimivad, ning veebilehte paremaks teha."
+        ]
+      },
+      {
+        "h": "Kellele andmeid edastatakse",
+        "p": [
+          "Ainult Batumi Realty kogukonna maakleritele, kes teie päringuga tegelevad. Me ei müü ega edasta teie andmeid kolmandatele isikutele reklaami eesmärgil.",
+          "Analüütika- ja reklaamiteenused: Google (Google Ads, Google Analytics) ja Yandex (Yandex Metrica) saavad tehnilisi andmeid külastuste kohta kooskõlas oma privaatsuspoliitikaga."
+        ]
+      },
+      {
+        "h": "Kui kaua andmeid säilitame",
+        "p": [
+          "Päringu andmeid säilitame seni, kuni päringuga tegeleme, ja mitte kauem kui 3 aastat pärast viimast kontakti teiega. Teie soovil kustutame need varem."
+        ]
+      },
+      {
+        "h": "Teie õigused",
+        "p": [
+          "Teil on õigus teada saada, milliseid teie andmeid me säilitame, neid parandada või paluda need kustutada. Kirjutage Telegrami @ALazarev095 või WhatsAppi +995 511 53 65 04 - vastame 10 päeva jooksul.",
+          "Küpsised saate keelata oma brauseri seadetes. Veebileht töötab ka edasi."
+        ]
+      },
+      {
+        "h": "Muudatused",
+        "p": [
+          "Poliitika kehtib alates 12. novembrist 2026. Muudatuste korral uuendame seda lehekülge."
+        ]
+      }
+    ]
+  },
+  "listings": {
+    "inasaridze-7-80": {
+      "title": "Korter 3+1, 80 m², 25. korrus, merevaade",
+      "address": "Batumi, Inasaridze tänav 7",
+      "facts": [
+        "80 m²",
+        "3 magamistuba + elutuba köögiga",
+        "25. korrus",
+        "Uus, keegi pole elanud"
+      ],
+      "apartment": [
+        "Remont on tehtud endale: põrandaküte kogu korteris, keraamiline graniit",
+        "Küte säästliku gaasikatlaga",
+        "Köök kvartstööpinnaga, kõik seadmed olemas: nõudepesumasin, ahi, mikrolaineahi, gaasipliit, kahe kambriga külmik",
+        "Kuivatiga pesumasin, suur lahtikäiv diivan",
+        "Palju hoiuruumi",
+        "Aknaga vannituba, Grohe sanitaartehnika, Schneideri elektrisüsteem",
+        "Kaks rõdu vaatega merele ja mägedele"
+      ],
+      "building": [
+        "Maa-alune parkla",
+        "Majas on \"Magnit\" kauplus",
+        "Kaks lifti, korrusel ainult neli korterit",
+        "Maja on dokumentide järgi kasutusse võetud"
+      ]
+    },
+    "inasaridze-7-82": {
+      "title": "Korter 3+1, 82 m², 25. korrus, vaade merele ja mägedele",
+      "address": "Batumi, Inasaridze tänav 7 - Grand Malli piirkond, 5 minutit rannani",
+      "facts": [
+        "82 m²",
+        "3 magamistuba + elutuba köögiga",
+        "25. korrus",
+        "Uus, keegi pole elanud"
+      ],
+      "apartment": [
+        "Remont on tehtud endale: põrandaküte kogu korteris, keraamiline graniit",
+        "Küte säästliku gaasikatlaga",
+        "Köök kvartstööpinnaga, kõik seadmed olemas: nõudepesumasin, ahi, mikrolaineahi, gaasipliit, kahe kambriga külmik",
+        "Kuivatiga pesumasin, suur lahtikäiv diivan",
+        "Kaks magamistuba aknaga, kolmas aknata, palju hoiuruumi",
+        "Aknaga vannituba, Grohe sanitaartehnika, Schneideri elektrisüsteem",
+        "Kaks rõdu vaatega merele ja mägedele"
+      ],
+      "building": [
+        "Maa-alune parkla",
+        "Majas on \"Magnit\" kauplus",
+        "Kaks lifti, korrusel ainult neli korterit",
+        "Maja on dokumentide järgi kasutusse võetud"
+      ]
+    },
+    "gorgasali-163": {
+      "title": "Korter 160 m² suure terrassiga, 2 magamistuba",
+      "address": "Batumi, Gorgasali tänav 163 - 4. korrus",
+      "facts": [
+        "160 m²",
+        "2 magamistuba + elutuba köögiga",
+        "Oma terrass",
+        "Pikaajaline üür"
+      ],
+      "apartment": [
+        "Oma suur katusealune terrass: kiik, laud ja soojendaja",
+        "Kaks suurt magamistuba, peeglitega lükandustega kapid",
+        "Köök-elutuba, kõik seadmed olemas: nõudepesumasin, pliit, ahi, külmik",
+        "Söögilaud kogu perele",
+        "Dušširuum ja pesumasin",
+        "Korter on mööbli ja seadmetega - koli sisse ja ela"
+      ],
+      "building": [
+        "4. korrus",
+        "Gorgasali tänav, Batumi kesklinn"
+      ]
+    },
+    "shartava-32": {
+      "title": "Korter 1+1, 37 m², kõrge korrus, remonditud ja möbleeritud",
+      "address": "Batumi, Shartava tänav 32",
+      "facts": [
+        "37 m²",
+        "Magamistuba + elutuba",
+        "Kõrge korrus",
+        "Mööbli ja seadmetega"
+      ],
+      "apartment": [
+        "Eraldi magamistuba ja elutuba",
+        "Köök integreeritud seadmetega: nõudepesumasin, ahi, mikrolaineahi, pliit",
+        "Kaheinimesevoodi, suur kapp, diivan, söögilaud, teler",
+        "Valge marmorpõrand, kliimaseadmed, avar esik",
+        "Rõdu vaatega kogu linnale",
+        "Võtmed-kätte remont, kogu mööbel ja tehnika jäävad - võib kohe sisse kolida"
+      ],
+      "building": [
+        "Uus maja avara fuajee ja liftidega",
+        "Sobib nii elamiseks kui ka väljaüürimiseks"
+      ]
+    },
+    "villa-gonio": {
+      "title": "Villa 190 m², 3 korrust, katuseterrass merevaatega",
+      "address": "Gonio, suletud elurajoon - 15 minutit Batumi kesklinna",
+      "facts": [
+        "190 m²",
+        "3 magamistuba, 3 vannituba",
+        "Katuseterrass",
+        "Remonditud ja möbleeritud"
+      ],
+      "apartment": [
+        "Kolm magamistuba, igaühel oma vannituba ja garderoob",
+        "Panoraamakendega elutuba",
+        "Eraldi köök integreeritud seadmetega",
+        "Pesuruum",
+        "Katuseterrass merevaatega",
+        "Oma õueke ja parkimiskoht",
+        "Maja on 2026. aastast, remonditud ja möbleeritud - võib kohe sisse kolida"
+      ],
+      "building": [
+        "Suletud elurajoon 10 villaga, sissepääs ainult elanikele",
+        "Batumi kesklinna 15 minutit, mereni 12 minutit autoga",
+        "Sobib elamisloa saamiseks",
+        "Võimalik järelmaks või hüpoteeklaen"
+      ]
+    },
+    "zgvispiri-1": {
+      "title": "Korter 1+1, 50 m², remonditud, kaks rõdu",
+      "address": "Batumi, Zgvispiri tänav 1",
+      "facts": [
+        "50 m²",
+        "Magamistuba + elutuba köögiga",
+        "Kaks rõdu",
+        "Remonditud"
+      ],
+      "apartment": [
+        "Eraldi valgusküllane magamistuba rõduga",
+        "Eraldi elutuba köögiga, samuti rõduga",
+        "Korter on täielikult remonditud"
+      ],
+      "building": []
+    },
+    "lortkipanidze-6a": {
+      "title": "Korter 1+1, 33,5 m², uus remont, uus maja",
+      "address": "Batumi, Grigol Lortkipanidze tänav 6a",
+      "facts": [
+        "33,5 m²",
+        "Eraldi magamistuba",
+        "Uus remont",
+        "Uus maja"
+      ],
+      "apartment": [
+        "Eraldi magamistuba",
+        "Uus remont",
+        "Mööblist jäävad voodi ja köök",
+        "Kodumasinaid ei ole"
+      ],
+      "building": [
+        "Uus maja"
+      ]
+    },
+    "villa-gonio-2": {
+      "title": "Villa 190 m², 3 korrust, vaade mägedele, Batumile ja merele",
+      "address": "Gonio (Akhalsopeli), suletud ridaelamute rajoon",
+      "facts": [
+        "190 m²",
+        "3 korrust",
+        "3 magamistuba oma vannitubadega",
+        "Kaetud terrass"
+      ],
+      "apartment": [
+        "Esimene korrus: avar elutuba panoraamaknaga, eraldi köök ja külaliste WC",
+        "Teine korrus: kaks magamistuba, kummalgi oma vannituba, ühel ka garderoob",
+        "Kolmas korrus: magamistuba vannitoaga ja kaetud terrass vaatega mägedele, Batumile ja merele",
+        "Terrassil on pehme mööbel puhkamiseks, suvekööki on juba tellitud",
+        "Gaasiküte: põrandaküte ja radiaatorid",
+        "Villa krunt piiratakse peagi aiaga",
+        "Võimalik hüpoteeklaen. Tõsisele ostjale hinnaalandus, täismaksel hea soodustus"
+      ],
+      "building": [
+        "Privaatne suletud ridaelamute rajoon Gonios (Akhalsopeli)",
+        "Rajoonis tulevad bassein, taluturu pood, kohvik ja parkla",
+        "Ümberringi hurma- ja mandariiniaiad"
+      ]
+    },
+    "gorgasali-158": {
+      "title": "Korter 1+1, 42 m², eraldi magamistuba, Vana-Batumi",
+      "address": "Batumi, Gorgasali tänav 158 - 5. korrus",
+      "facts": [
+        "42 m²",
+        "1+1, eraldi magamistuba",
+        "5. korrus",
+        "7 minutit mereni"
+      ],
+      "apartment": [
+        "Täisväärtuslik magamistuba akna ja rõdu väljapääsuga",
+        "Elutoast on samuti väljapääs rõdule",
+        "Rõdu avaneb siseõue - vaikne",
+        "Köök-söögituba mööbli ja seadmetega",
+        "Dušširuum ja pesumasin"
+      ],
+      "building": [
+        "Elumaja on dokumentide järgi kasutusse võetud",
+        "Gaasiküte",
+        "Lähedal poed, koolid (sh Euro-2000), Batumi Mall ja DS Mall"
+      ]
+    },
+    "bi-residence-studio": {
+      "title": "Stuudio 38 m² merevaatega, 200 m rannani",
+      "address": "Batumi, Bi Residence, Nijaradze tänav 18 - 11. korrus",
+      "facts": [
+        "38 m²",
+        "Merevaade",
+        "11. korrus",
+        "Pikaajaline üür alates 1 aastast"
+      ],
+      "apartment": [
+        "Seinasuurused aknad ja rõdu merevaatega",
+        "Integreeritud köök valgustuse ja kõigi seadmetega",
+        "Suur voodi, teler, pesumasin",
+        "Kalasabamustris põrandaküte, marmorimitatsiooniga dušširuum"
+      ],
+      "building": [
+        "Uus elukompleks Bi Residence Uuel puiesteel",
+        "Majas on jõusaal, bassein, saun ja kohvik",
+        "200 meetrit mereni"
+      ]
+    },
+    "lortkipanidze-24": {
+      "title": "Stuudio 29 m² uue remondi ja rõduga, Your Space",
+      "address": "Batumi, Grigol Lortkipanidze tänav 24 - 12. korrus",
+      "facts": [
+        "29 m²",
+        "Stuudio",
+        "12. korrus 26-st",
+        "Uus remont"
+      ],
+      "apartment": [
+        "Valgusküllane tuba põrandani akna ja väljapääsuga rõdule",
+        "Rõdu vaatega mägedele",
+        "Uus remont: laminaat, kohtvalgustid, sirged seinad",
+        "Dušiga vannituba",
+        "Ilma mööbli ja köögita - sisustate oma maitse järgi"
+      ],
+      "building": [
+        "Elukompleks Your Space, 26 korrust, valmis 2024. aastal",
+        "Gaas on ühendatud",
+        "Valvega territoorium, parkla",
+        "5 minutit jalgsi pargi ja mereni, lähedal Uus puiestee"
+      ]
+    },
+    "chavchavadze-93": {
+      "title": "Korter 3+1, 180 m², 9. korrus, linnavaade",
+      "address": "Batumi, Ilia Chavchavadze tänav 93",
+      "facts": [
+        "180 m²",
+        "3 magamistuba + elutuba",
+        "9. korrus 17-st",
+        "Uus, keegi pole elanud"
+      ],
+      "apartment": [
+        "Kolm magamistuba ja eraldi elutuba, kokku 180 m²",
+        "Eraldi valgusküllane köök seadmete ja väljapääsuga rõdule",
+        "Ka kahest magamistoast on väljapääs rõdule",
+        "Kaks vannituba",
+        "Eraldi esik garderoobiga",
+        "Gaasiküte, oma katel",
+        "Linnavaade"
+      ],
+      "building": [
+        "Batumi kesklinn, Bagrationi piirkond, lähedal 6. mai park",
+        "Maja on 2019. aastast, 17 korrust",
+        "Korrusel ainult kolm korterit",
+        "Majal on generaator"
+      ]
+    },
+    "ahvlediani-14": {
+      "title": "Korter 125 m² stalinistlikus majas, 3 magamistuba, disainerremont",
+      "address": "Batumi, Akhvlediani tänav 14 - 1. korrus",
+      "facts": [
+        "125 m²",
+        "3 magamistuba + elutuba",
+        "Laed 3,5 m",
+        "Pikaajaline üür"
+      ],
+      "apartment": [
+        "Stalinistlik maja, laed 3,5 meetrit",
+        "Stiilne disainerremont",
+        "Avar elutuba ja avar köök söögialaga",
+        "Kõik vajalikud seadmed: pesumasin ja kuivati, nõudepesumasin, suur külmik, ahi, mikrolaineahi",
+        "Kolm telerit",
+        "Kaks vannituba",
+        "Gaasiküte"
+      ],
+      "building": [
+        "1. korrus",
+        "Akhvlediani tänav, 6. mai pargi piirkond",
+        "Ainult pikaajaliselt, ilma lemmikloomadeta",
+        "Kommunaalteenused makstakse eraldi"
+      ]
+    },
+    "gorgiladze-98": {
+      "title": "Stuudio 30 m² 24. korrusel otsese merevaatega",
+      "address": "Batumi, Gorgiladze tänav 98 - 24. korrus",
+      "facts": [
+        "30 m²",
+        "24. korrus 26-st",
+        "Vaade merele ja puiesteele",
+        "Pikaajaline üür"
+      ],
+      "apartment": [
+        "Akendest ja rõdult otsene vaade merele, rannale ja puiesteele",
+        "Uued seadmed, mida keegi pole veel kasutanud: suur kahe kambriga külmik, nõudepesumasin, induktsioonpliit, mikrolaineahi",
+        "Küte - põrandaküte",
+        "Kliimaseade",
+        "Pesumasin ja dušikabiin",
+        "Voodi, diivan ja söögiala"
+      ],
+      "building": [
+        "24. korrus 26-st",
+        "Gorgiladze tänav, lähedal puiestee ja rand",
+        "Hind hooajal ei tõuse",
+        "Ilma lemmikloomadeta, tasutakse esimene ja viimane kuu"
+      ]
+    },
+    "black-sea-line-30": {
+      "title": "Stuudio 30 m², 6. korrus, vaade merele ja mägedele, Black Sea Line",
+      "address": "Gonio, Tsminda Andria Pirveltsodebuli maantee 7/9",
+      "facts": [
+        "30 m²",
+        "Tsoneeritud stuudio",
+        "6. korrus 10-st",
+        "Uus, keegi pole elanud"
+      ],
+      "apartment": [
+        "Stuudio 30 m², eraldi magamisala puidust vaheseina taga",
+        "Kööginurk seadmete ja baarilauaga",
+        "Rõdu vaatega merele ja mägedele",
+        "Vannituba dušiga",
+        "Gaasiküte",
+        "Korter on uus, keegi pole seal elanud"
+      ],
+      "building": [
+        "Elukompleks Black Sea Line Residence Gonios, mereni 5 minutit jalgsi",
+        "Oma parkla ja välibassein",
+        "Suletud territoorium, videovalve, vastuvõtt",
+        "Kaasaegsed liftid",
+        "Ökoloogiliselt puhas piirkond"
+      ]
+    },
+    "black-sea-line-40": {
+      "title": "Korter 1+1, 40 m², 7. korrus, merevaade, Black Sea Line",
+      "address": "Gonio, Tsminda Andria Pirveltsodebuli maantee 7/9",
+      "facts": [
+        "40 m²",
+        "Magamistuba + elutuba köögiga",
+        "7. korrus 10-st",
+        "Uus, keegi pole elanud"
+      ],
+      "apartment": [
+        "Eraldi magamistuba ja elutuba köögiga, kokku 40 m²",
+        "Köök ahju, pliidiplaadi ja söögilauaga",
+        "Rõdu merevaatega",
+        "Gaasiküte",
+        "Korter on uus, keegi pole seal elanud"
+      ],
+      "building": [
+        "Elukompleks Black Sea Line Residence Gonios, mereni 5 minutit jalgsi",
+        "Oma parkla ja välibassein",
+        "Suletud territoorium, videovalve, vastuvõtt",
+        "Kaasaegsed liftid",
+        "Ökoloogiliselt puhas piirkond"
+      ]
+    },
+    "orbi-city-33": {
+      "title": "Stuudio 33 m², 13. korrus, vaade merele ja mägedele, Orbi City",
+      "address": "Batumi, Orbi City, Khimshiashvili tänav 7 (C-blokk) - 13. korrus",
+      "facts": [
+        "33 m²",
+        "Möbleeritud stuudio",
+        "13. korrus",
+        "Vaade merele ja mägedele"
+      ],
+      "apartment": [
+        "Klaaspiirdega rõdu vaatega mägedele, merele ja rannapromenaadile",
+        "Päikesepoolne külg, hoone alguses",
+        "Mööbel ja seadmed: külmik, pesumasin, teler, kliimaseade",
+        "Elektripliit, mikrolaineahi, keraamiline soojendaja",
+        "Marmorimitatsiooniga dušširuum"
+      ],
+      "building": [
+        "Elukompleks Orbi City mere ja puiestee ääres",
+        "Khimshiashvili piirkond",
+        "Sobib väljaüürimiseks ja stabiilse sissetuleku saamiseks"
+      ]
+    },
+    "gorgasali-158-arenda": {
+      "title": "Üürile: korter 1+1, 42 m², eraldi magamistuba, Vana-Batumi",
+      "address": "Batumi, Gorgasali tänav 158 - 5. korrus",
+      "facts": [
+        "42 m²",
+        "1+1, eraldi magamistuba",
+        "5. korrus",
+        "Pikaajaline üür"
+      ],
+      "apartment": [
+        "Täisväärtuslik magamistuba akna ja rõdu väljapääsuga",
+        "Elutoast on samuti väljapääs rõdule",
+        "Rõdu avaneb siseõue - vaikne",
+        "Köök-söögituba mööbli ja seadmetega",
+        "Dušširuum ja pesumasin",
+        "Kogu mööbel ja tehnika olemas - võib sisse kolida"
+      ],
+      "building": [
+        "Gaasiküte",
+        "Lähedal poed, koolid (sh Euro-2000), Batumi Mall ja DS Mall"
+      ]
+    },
+    "abashidze-60": {
+      "title": "Korter 3+1, 71 m², remonditud ja möbleeritud, Homeside Batumi",
+      "address": "Batumi, Homeside Batumi, Haidar Abashidze tänav 60",
+      "facts": [
+        "71 m²",
+        "3 magamistuba + elutuba",
+        "Remont ja mööbel",
+        "Hea asukoht"
+      ],
+      "apartment": [
+        "Kolm magamistuba, neist üks lastetuba",
+        "Elutuba köögi ja söögialaga",
+        "Köök integreeritud seadmetega",
+        "Vannituba dušši ja pesumasinaga",
+        "Rõdu linnavaatega"
+      ],
+      "building": [
+        "Elukompleks Homeside Batumi, valmis 2021. aastal",
+        "17 korrust, lift",
+        "Lähedal poed, koolid ja kohvikud"
+      ]
+    },
+    "eliava-41a": {
+      "title": "Korter 2+1, 60 m², remonditud, Uus puiestee",
+      "address": "Batumi, Casa Di Batumi, Grigol Eliava tänav 41a",
+      "facts": [
+        "60 m²",
+        "2 magamistuba + elutuba",
+        "Remonditud, mööblita",
+        "Uus puiestee"
+      ],
+      "apartment": [
+        "Kaks eraldi magamistuba, üks rõduga",
+        "Eraldi elutuba rõduga",
+        "Eraldi köök",
+        "Ilma mööbli ja seadmeteta - sisustate oma maitse järgi",
+        "Torud keskkütte radiaatorite jaoks on juba olemas"
+      ],
+      "building": [
+        "Elukompleks Casa Di Batumi, 18 korrust",
+        "Kõik kommunaalmaksed on tasutud",
+        "Mereni mõni minut"
+      ]
+    },
+    "eliava-49": {
+      "title": "Nurgakorter 86 m² merevaatega, viimistluseta",
+      "address": "Batumi, Citron Residence, Grigol Eliava tänav 49",
+      "facts": [
+        "86 m²",
+        "Nurgakorter",
+        "Ümbritsev rõdu",
+        "Merevaade"
+      ],
+      "apartment": [
+        "Viimistluseta (must karkass) - planeering ja remont oma maitse järgi",
+        "Panoraamaknad kahel küljel",
+        "Ümbritsev rõdu",
+        "Vaade merele ja puiesteele"
+      ],
+      "building": [
+        "Elukompleks Citron Residence Uuel puiesteel, 16 korrust",
+        "Mereni 5 minutit jalgsi",
+        "Kogu taristu on lähedal"
+      ]
+    },
+    "zgvispiri-1-karkas": {
+      "title": "Korter 1+1, 50 m², lihtviimistlusega, New Boulevard Residence",
+      "address": "Batumi, New Boulevard Residence, Zghvisipiri tänav 1",
+      "facts": [
+        "50 m²",
+        "1+1, eraldi magamistuba",
+        "Lihtviimistlus",
+        "Uus puiestee"
+      ],
+      "apartment": [
+        "Eraldi valgusküllane magamistuba rõduga",
+        "Eraldi valgusküllane elutuba rõduga",
+        "Lihtviimistlus (valge karkass) - remont teie maitse järgi",
+        "Keskküte"
+      ],
+      "building": [
+        "Elukompleks New Boulevard Residence, 13 korrust",
+        "Majas on gaas",
+        "Kõik kommunaalmaksed on tasutud"
+      ]
+    },
+    "tadzari-18": {
+      "title": "Korter 84 m², 2 valgusküllast magamistuba, Shartava prospekti lähedal",
+      "address": "Batumi, Tadzari tänav 18",
+      "facts": [
+        "84 m²",
+        "2 magamistuba + elutuba",
+        "Eraldi köök",
+        "Staadion lähedal"
+      ],
+      "apartment": [
+        "Kaks valgusküllast magamistuba",
+        "Rõduga elutuba",
+        "Eraldi köök ja suur vannituba",
+        "Hinna sees on siseuksed ja pingelagi",
+        "Vaja on ainult mööblit ja seadmeid"
+      ],
+      "building": [
+        "Majas on gaas",
+        "Kõik kommunaalmaksed on tasutud",
+        "Lähedal Shartava prospekt, staadion ja poed"
+      ]
+    },
+    "zgvispiri-4": {
+      "title": "Korter 1+1, 42 m², 100 meetrit mereni, Al Mare",
+      "address": "Batumi, Al Mare, Zghvisipiri tänav 4",
+      "facts": [
+        "42 m²",
+        "1+1, eraldi magamistuba",
+        "Remont ja seadmed",
+        "100 m mereni"
+      ],
+      "apartment": [
+        "Eraldi valgusküllane magamistuba rõduga",
+        "Elutuba köögi ja rõduga",
+        "Remont, mööbel ja seadmed - võib sisse kolida",
+        "Keskküte"
+      ],
+      "building": [
+        "Elukompleks Al Mare Uuel puiesteel, valmis 2022. aastal",
+        "Kaasaegne fuajee liftidega",
+        "Lähedal Batumi View, rand, kohvikud ja poed"
+      ]
+    }
+  },
+  "sale": {
+    "title": "Müügis olevad objektid",
+    "bestTitle": "Parimad pakkumised",
+    "all": "Kõik müügis olevad objektid",
+    "subtitle": "Korterid ja villad Batumis ja Gonios. Ostjale vahendustasuta - selle maksab müüja. Igal objektil on hind ja fotod, videoülevaated leiate meie YouTube'i kanalilt.",
+    "perM2": "m² kohta",
+    "details": "Vaata objekti",
+    "video": "Video",
+    "reduced": "Hind alandatud",
+    "moreTitle": "Ei leidnud sobivat objekti?",
+    "moreText": "Öelge eelarve ja eesmärk - saadame variandid koos hindade ja videotega.",
+    "pageTitle": "Osta kinnisvara Batumis",
+    "onRequest": "Hind päringu peale"
+  },
+  "pick": {
+    "title": "Leiame teie vajadustele sobiva kinnisvara",
+    "subtitle": "Kolm küsimust - ja saadame variandid koos hindade ja videotega. Vastame 2 tunni jooksul.",
+    "deal": "Mida otsite",
+    "buy": "Osta",
+    "rent": "Üürida pikaks ajaks",
+    "goal": "Ostu eesmärk",
+    "goals": [
+      "Elamiseks",
+      "Väljaüürimiseks",
+      "Elamisloa saamiseks",
+      "Alles vaatan ringi"
+    ],
+    "budget": "Eelarve",
+    "budgetsBuy": [
+      "kuni $70 000",
+      "$70 000 - $120 000",
+      "$120 000 - $200 000",
+      "alates $200 000"
+    ],
+    "budgetsRent": [
+      "kuni $500 kuus",
+      "$500 - $1000",
+      "$1000 - $2000",
+      "alates $2000"
+    ],
+    "submit": "Saada mulle valik",
+    "note": "See on tasuta ega kohusta teid millekski."
+  },
+  "rentBlock": {
+    "title": "Pikaajaline üür",
+    "subtitle": "Üürime välja kortereid ja maju Batumis alates 6 kuust. Üürnikule vahendustasuta - selle maksab omanik.",
+    "pickTitle": "Vajate muud varianti?",
+    "pickText": "Kirjutage eelarve ja piirkond - leiame korteri või maja pikaajaliseks üürimiseks.",
+    "btn": "Leia üüripind",
+    "pageTitle": "Pikaajaline korterite üür Batumis"
+  },
+  "ownersBlock": {
+    "title": "Müüte või üürite välja kinnisvara Batumis?",
+    "text": "Hindame objekti, filmime videoülevaate ja tutvustame seda ostjatele Gruusias ja välismaal.",
+    "btn": "Uuri tingimusi"
+  },
+  "faq": {
+    "title": "Ostjate küsimused",
+    "subtitle": "Lühidalt sellest, mida välismaalane peaks enne Gruusias ostmist teadma",
+    "note": "Teave maksude ja elamisloa kohta on seisuga november 2026 ega asenda juristi konsultatsiooni.",
+    "items": [
+      {
+        "q": "Kas välismaalane võib Gruusias kinnisvara osta?",
+        "a": "Jah. Välismaalased ostavad kortereid, maju ja ärikinnisvara samadel tingimustel nagu Gruusia kodanikud. Ost vormistatakse välispassi alusel, elamisluba pole vaja. Ainus piirang puudutab põllumajandusmaad, seepärast kontrollitakse krundiga majade puhul maa sihtotstarvet enne tehingut registriväljavõttest."
+      },
+      {
+        "q": "Millised kulud on lisaks hinnale?",
+        "a": "Ostja ei maksa Gruusias ostumaksu ega tempelmaksu. Omandiõiguse registreerimine avalikus registris maksab 150 larit 4 tööpäeva jooksul, 270 larit 1 päevaga või 350 larit taotluse esitamise päeval. Lisaks võib vaja minna tõlgi ja notari teenuseid."
+      },
+      {
+        "q": "Kas saab osta ilma Batumisse tulemata?",
+        "a": "Jah. Näitame objekti videokõne kaudu ning tehingu võib vormistada teie esindaja notariaalse volikirja alusel. Teises riigis välja antud volikiri tuleb tavaliselt apostillida ja tõlkida gruusia keelde. Täpsed nõuded teie riigi kohta ütleme teile ette."
+      },
+      {
+        "q": "Kas ost annab elamisloa?",
+        "a": "Kinnisvara omanik, kelle kinnisvara turuväärtus on üle 150 000 USA dollari, võib saada lühiajalise elamisloa. See piirmäär kehtib alates 1. märtsist 2026. Väärtuse kinnitab sertifitseeritud hindaja, lepingus märgitud hinda selleks ei kasutata. Sama elamisloa võivad saada ka omaniku abikaasa ja lapsed."
+      },
+      {
+        "q": "Millised maksud on väljaüürimisel ja müümisel?",
+        "a": "Eluaseme pikaajalisel väljaüürimisel maksab eraisik 5 % üüritulust. Korteri või elumaja müümisel - 5 % müügi- ja ostuhinna vahest, kuid kui eluase on olnud omandis üle 2 aasta, maksu ei ole. Hotellinumbrite ja ärikinnisvara kohta kehtivad teised reeglid."
+      },
+      {
+        "q": "Kuidas objekti vaadata?",
+        "a": "Igal veebilehel oleval objektil on videoülevaade. Edasi - näitamine kohapeal Batumis või videokõne kaudu teile sobival ajal. Kirjutage meile Telegrami või WhatsAppi või jätke päring objekti lehel."
+      }
+    ]
+  }
+}

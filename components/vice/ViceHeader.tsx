@@ -12,6 +12,10 @@ const LANG_OPTIONS: { code: Lang; flag: string; label: string }[] = [
   { code: "ru", flag: "🇷🇺", label: "RU" },
   { code: "tr", flag: "🇹🇷", label: "TR" },
   { code: "he", flag: "🇮🇱", label: "HE" },
+  { code: "lv", flag: "🇱🇻", label: "LV" },
+  { code: "et", flag: "🇪🇪", label: "ET" },
+  { code: "lt", flag: "🇱🇹", label: "LT" },
+  { code: "pl", flag: "🇵🇱", label: "PL" },
 ];
 
 const NAV = [
