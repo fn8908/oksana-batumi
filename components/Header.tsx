@@ -9,9 +9,9 @@ import { TG_CHANNEL_URL } from "@/lib/contacts";
 const LANG_OPTIONS: { code: Lang; flag: string; label: string }[] = [
   { code: "ka", flag: "🇬🇪", label: "KA" },
   { code: "en", flag: "🇬🇧", label: "EN" },
+  { code: "uk", flag: "🇺🇦", label: "UK" },
   { code: "ru", flag: "🇷🇺", label: "RU" },
   { code: "tr", flag: "🇹🇷", label: "TR" },
-  { code: "uk", flag: "🇺🇦", label: "UK" },
   { code: "he", flag: "🇮🇱", label: "HE" },
 ];
 
