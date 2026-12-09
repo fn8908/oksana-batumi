@@ -8,7 +8,7 @@ export const KUPIT_IZ: { slug: string; langs: string[]; subject: string }[] = [
   { slug: "izrailya", langs: ["ru", "he", "en"], subject: "Заявка со страницы для Израиля" },
   { slug: "baltii", langs: ["ru", "en"], subject: "Заявка со страницы для Балтии" },
   { slug: "ukrainy", langs: ["uk", "ru"], subject: "Заявка со страницы для Украины" },
-  { slug: "kazahstana", langs: ["ru", "en"], subject: "Заявка со страницы для Казахстана" },
+  { slug: "kazahstana", langs: ["ru"], subject: "Заявка со страницы для Казахстана" },
 ];
 
 export function getKupitIz(lang: string, slug: string): Article | undefined {
