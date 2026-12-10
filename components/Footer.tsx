@@ -92,6 +92,17 @@ export default function Footer() {
                   </button>
                 </li>
               ))}
+              {lang === "ru" && (
+                <li>
+                  <a
+                    href="/ru/pereezd"
+                    className="text-sm transition-colors hover:text-gold"
+                    style={{ color: "rgba(245,240,232,0.75)" }}
+                  >
+                    Переезд в Грузию
+                  </a>
+                </li>
+              )}
               {(lang === "ru" || lang === "en") && (
                 <li>
                   <a

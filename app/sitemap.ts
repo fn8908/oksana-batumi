@@ -6,6 +6,7 @@ import { complexes } from "@/lib/complexes";
 import { ARTICLE_LANGS, getArticles } from "@/lib/articles";
 import { PODBORKI_LANGS, podborki } from "@/lib/podborki";
 import { KUPIT_IZ, getKupitIz } from "@/lib/kupitIz";
+import { PEREEZD_LANGS, getPereezd, pereezdPages } from "@/lib/pereezd";
 
 const SITE = "https://batumi-realty.org";
 
@@ -67,7 +68,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: Object.fromEntries(p.langs.filter((l) => getKupitIz(l, p.slug)).map((l) => [l, `${SITE}/${l}/kupit-iz/${p.slug}`])) },
     }))
   );
-  return [...zhk, ...podb, ...stati, ...kupitIz, ...pages.flatMap(({ path, changeFrequency, priority }) =>
+  // Раздел "Переезд в Грузию"
+  const pereezd = PEREEZD_LANGS.filter((lang) => getPereezd(lang, "index")).flatMap((lang) => [
+    { url: `${SITE}/${lang}/pereezd`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.8 },
+    ...pereezdPages(lang).map((t) => ({
+      url: `${SITE}/${lang}/pereezd/${t.slug}`,
+      lastModified: new Date(t.date),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
+  ]);
+  return [...zhk, ...podb, ...stati, ...kupitIz, ...pereezd, ...pages.flatMap(({ path, changeFrequency, priority }) =>
     LANGS.map((lang) => ({
       url: `${SITE}/${lang}${path}`,
       lastModified: new Date(),
