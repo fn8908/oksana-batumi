@@ -19,6 +19,9 @@ const T: Record<string, string> = {
   en: "Apartments and villas for sale",
   he: "דירות ווילות למכירה",
   uk: "Квартири та вілли на продаж",
+  lv: "Dzīvokļi un villas pārdošanā",
+  et: "Müügis korterid ja villad",
+  lt: "Parduodami butai ir vilos",
 };
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {

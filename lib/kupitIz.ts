@@ -6,7 +6,7 @@ import { parse, type Article, type ArticleLang } from "@/lib/articles";
 
 export const KUPIT_IZ: { slug: string; langs: string[]; subject: string }[] = [
   { slug: "izrailya", langs: ["ru", "he", "en"], subject: "Заявка со страницы для Израиля" },
-  { slug: "baltii", langs: ["ru", "en"], subject: "Заявка со страницы для Балтии" },
+  { slug: "baltii", langs: ["ru", "en", "lv", "et", "lt"], subject: "Заявка со страницы для Балтии" },
   { slug: "ukrainy", langs: ["uk", "ru"], subject: "Заявка со страницы для Украины" },
   { slug: "kazahstana", langs: ["ru"], subject: "Заявка со страницы для Казахстана" },
 ];

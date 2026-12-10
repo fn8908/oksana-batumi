@@ -10,6 +10,9 @@ const KUPIT_IZ_LINKS: Record<string, [string, string][]> = {
   en: [["izrailya", "Buyers from Israel"], ["baltii", "Buyers from the Baltics"]],
   he: [["izrailya", "לקונים מישראל"]],
   uk: [["ukrainy", "Покупцям з України"]],
+  lv: [["baltii", "Pircējiem no Baltijas"]],
+  et: [["baltii", "Ostjatele Baltimaadest"]],
+  lt: [["baltii", "Pirkėjams iš Baltijos šalių"]],
 };
 
 export default function Footer() {
