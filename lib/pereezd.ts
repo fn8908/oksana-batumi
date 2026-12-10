@@ -21,9 +21,18 @@ export const PEREEZD: {
 }[] = [
   { slug: "vnzh-za-nedvizhimost", group: "vnzh", deal: "buy", pick: (l) => l.deal === "sale" && l.priceNum > 150000, subject: "Заявка: переезд, ВНЖ за недвижимость" },
   { slug: "vnzh-za-investicii", group: "vnzh", deal: "buy", pick: (l) => l.deal === "sale" && l.priceNum > 150000, subject: "Заявка: переезд, ВНЖ за инвестиции" },
+  { slug: "vnzh-po-rabote", group: "vnzh", deal: "rent", pick: (l) => l.deal === "rent", subject: "Заявка: переезд, ВНЖ по работе" },
+  { slug: "vnzh-dlya-it", group: "vnzh", deal: "buy", pick: (l) => l.deal === "sale", subject: "Заявка: переезд, ВНЖ для IT" },
+  { slug: "vnzh-dlya-semi", group: "vnzh", deal: "buy", pick: (l) => l.deal === "sale", subject: "Заявка: переезд, ВНЖ для семьи" },
+  { slug: "vnzh-po-uchebe", group: "vnzh", deal: "rent", pick: (l) => l.deal === "rent", subject: "Заявка: переезд, ВНЖ по учёбе" },
   { slug: "o-batumi", group: "info", deal: "buy", pick: (l) => l.deal === "sale", subject: "Заявка: переезд, о Батуми" },
+  { slug: "rayony-batumi", group: "info", deal: "buy", pick: (l) => l.deal === "sale", subject: "Заявка: переезд, районы Батуми" },
+  { slug: "pokupka-kvartiry", group: "info", deal: "buy", pick: (l) => l.deal === "sale", subject: "Заявка: переезд, покупка по шагам" },
   { slug: "arenda-zhilya", group: "info", deal: "rent", pick: (l) => l.deal === "rent", subject: "Заявка: переезд, аренда жилья" },
+  { slug: "rabota-i-udalenka", group: "info", deal: "rent", pick: (l) => l.deal === "rent", subject: "Заявка: переезд, работа и удалёнка" },
   { slug: "dengi-i-nalogi", group: "info", deal: "buy", pick: (l) => l.deal === "sale", subject: "Заявка: переезд, деньги и налоги" },
+  { slug: "s-detmi", group: "info", deal: "buy", pick: (l) => l.deal === "sale", subject: "Заявка: переезд с детьми" },
+  { slug: "s-zhivotnymi", group: "info", deal: "rent", pick: (l) => l.deal === "rent", subject: "Заявка: переезд с животными" },
 ];
 
 export type PereezdText = {
