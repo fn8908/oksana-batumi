@@ -22,11 +22,23 @@ export const PEREEZD_T = {
     allSale: "Все объекты на продажу",
     allRent: "Все объекты в аренду",
   },
+  en: {
+    section: "Moving to Georgia",
+    overview: "Overview",
+    updated: "Updated",
+    path: "Step by step",
+    consultTitle: "Still have questions? We can advise",
+    consultText: "We have a specialist in residence permits and property deals. Message us - we will look at your situation and find a home that fits it.",
+    consultMsg: "Hello! I need advice on moving to Georgia. Page: ",
+    allSale: "All properties for sale",
+    allRent: "All properties for rent",
+  },
 };
+export const pereezdT = (lang: string) => (lang === "en" ? PEREEZD_T.en : PEREEZD_T.ru);
 
 // Вкладки раздела; на телефоне прокручиваются вбок
 export function PereezdTabs({ lang, pages, active }: { lang: string; pages: PereezdText[]; active: string }) {
-  const t = PEREEZD_T.ru;
+  const t = pereezdT(lang);
   const tab = (slug: string, label: string) => (
     <Link
       key={slug}
@@ -78,12 +90,12 @@ export function PereezdStats({ stats }: { stats: string[][] }) {
 }
 
 // Путь по шагам: ВНЖ -> постоянный ВНЖ -> гражданство
-export function PereezdSteps({ steps }: { steps: string[][] }) {
+export function PereezdSteps({ steps, lang }: { steps: string[][]; lang: string }) {
   if (!steps.length) return null;
   return (
     <div className="mb-10">
       <h2 className="font-cormorant font-semibold text-3xl mb-4" style={{ color: cream }}>
-        {PEREEZD_T.ru.path}
+        {pereezdT(lang).path}
       </h2>
       <ol className="grid grid-cols-1 md:grid-cols-3 gap-3">
         {steps.map(([title, term, text], i) => (
@@ -110,8 +122,8 @@ export function PereezdSteps({ steps }: { steps: string[][] }) {
 }
 
 // Блок консультации: сообщение уходит с названием страницы
-export function PereezdConsult({ page }: { page: string }) {
-  const t = PEREEZD_T.ru;
+export function PereezdConsult({ page, lang }: { page: string; lang: string }) {
+  const t = pereezdT(lang);
   return (
     <div className="mt-12 p-6 rounded-2xl" style={{ background: "rgba(201,169,110,0.08)", border: "1px solid rgba(201,169,110,0.3)" }}>
       <h2 className="font-cormorant font-semibold text-2xl mb-2" style={{ color: cream }}>
@@ -134,7 +146,7 @@ export function PereezdConsult({ page }: { page: string }) {
 
 // Наши объекты под текстом + ссылка на весь каталог
 export function PereezdListings({ lang, title, items, deal }: { lang: Lang; title: string; items: Listing[]; deal: "buy" | "rent" }) {
-  const t = PEREEZD_T.ru;
+  const t = pereezdT(lang);
   return (
     <div className="max-w-5xl mx-auto px-4 pt-14">
       <h2 className="font-cormorant font-semibold text-3xl mb-6" style={{ color: cream }}>

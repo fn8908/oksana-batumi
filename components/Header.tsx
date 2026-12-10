@@ -126,13 +126,13 @@ export default function Header() {
                 {t(item.key)}
               </button>
             ))}
-            {lang === "ru" && (
+            {(lang === "ru" || lang === "en") && (
               <a
-                href="/ru/pereezd"
+                href={`/${lang}/pereezd`}
                 className="text-sm font-nunito transition-colors duration-200 hover:opacity-100"
                 style={{ color: "rgba(245,240,232,0.75)" }}
               >
-                Переезд
+                {lang === "en" ? "Relocation" : "Переезд"}
               </a>
             )}
             {(lang === "ru" || lang === "en") && (
@@ -328,13 +328,13 @@ export default function Header() {
                 {t(item.key)}
               </button>
             ))}
-            {lang === "ru" && (
+            {(lang === "ru" || lang === "en") && (
               <a
-                href="/ru/pereezd"
+                href={`/${lang}/pereezd`}
                 className="block w-full text-left py-3 px-2 text-sm font-nunito"
                 style={{ color: "rgba(245,240,232,0.8)" }}
               >
-                Переезд в Грузию
+                {lang === "en" ? "Moving to Georgia" : "Переезд в Грузию"}
               </a>
             )}
             {(lang === "ru" || lang === "en") && (

@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import ArticleBody from "@/components/ArticleBody";
 import SelectionForm from "@/components/SelectionForm";
 import FloatingCTA from "@/components/FloatingCTA";
-import { PEREEZD_T, PereezdConsult, PereezdListings, PereezdStats, PereezdTabs } from "@/components/PereezdParts";
+import { pereezdT, PereezdConsult, PereezdListings, PereezdStats, PereezdTabs } from "@/components/PereezdParts";
 import { listings } from "@/lib/listings";
 import type { Lang } from "@/lib/i18n";
 import { PEREEZD, PEREEZD_LANGS, getPereezd, pereezdPages } from "@/lib/pereezd";
@@ -17,6 +17,7 @@ export function generateStaticParams() {
 
 const GROUPS = {
   ru: { vnzh: "Основания для ВНЖ", info: "Полезное о стране и городе", best: "Лучшие предложения", sale: "Квартиры и виллы на продажу", rent: "Долгосрочная аренда" },
+  en: { vnzh: "Routes to a residence permit", info: "Useful facts about the country and the city", best: "Best offers", sale: "Apartments and villas for sale", rent: "Long-term rentals" },
 };
 // Те же три объекта, что в "Лучших предложениях" на главной
 const BEST = ["villa-gonio-2", "inasaridze-7-80", "black-sea-line-40"];
@@ -28,7 +29,10 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   return {
     title: a.title,
     description: a.description,
-    alternates: { canonical: `/${lang}/pereezd` },
+    alternates: {
+      canonical: `/${lang}/pereezd`,
+      languages: Object.fromEntries(PEREEZD_LANGS.filter((l) => getPereezd(l, "index")).map((l) => [l, `/${l}/pereezd`])),
+    },
     openGraph: { title: a.title, description: a.description },
   };
 }
@@ -38,7 +42,7 @@ export default async function PereezdHub({ params }: { params: Params }) {
   const a = getPereezd(lang, "index");
   if (!a) notFound();
   const pages = pereezdPages(lang);
-  const g = GROUPS.ru;
+  const g = lang === "en" ? GROUPS.en : GROUPS.ru;
   const group = (name: "vnzh" | "info") => pages.filter((t) => PEREEZD.find((p) => p.slug === t.slug)!.group === name);
   const tiles = (name: "vnzh" | "info") => (
     <div className="mb-10">
@@ -81,7 +85,7 @@ export default async function PereezdHub({ params }: { params: Params }) {
           {a.title}
         </h1>
         <p className="text-sm mb-8" style={{ color: "rgba(245,240,232,0.5)" }}>
-          {PEREEZD_T.ru.updated} {a.date.split("-").reverse().join(".")}
+          {pereezdT(lang).updated} {a.date.split("-").reverse().join(".")}
         </p>
         <PereezdStats stats={a.stats} />
         {tiles("vnzh")}
@@ -92,7 +96,7 @@ export default async function PereezdHub({ params }: { params: Params }) {
         </div>
         <div className="max-w-3xl">
           <ArticleBody body={a.body} />
-          <PereezdConsult page={PEREEZD_T.ru.section} />
+          <PereezdConsult page={pereezdT(lang).section} lang={lang} />
         </div>
       </div>
       <PereezdListings lang={lang as Lang} title={g.best} items={listings.filter((l) => BEST.includes(l.slug))} deal="buy" />

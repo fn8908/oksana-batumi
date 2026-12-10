@@ -92,14 +92,14 @@ export default function Footer() {
                   </button>
                 </li>
               ))}
-              {lang === "ru" && (
+              {(lang === "ru" || lang === "en") && (
                 <li>
                   <a
-                    href="/ru/pereezd"
+                    href={`/${lang}/pereezd`}
                     className="text-sm transition-colors hover:text-gold"
                     style={{ color: "rgba(245,240,232,0.75)" }}
                   >
-                    Переезд в Грузию
+                    {lang === "en" ? "Moving to Georgia" : "Переезд в Грузию"}
                   </a>
                 </li>
               )}

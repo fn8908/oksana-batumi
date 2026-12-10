@@ -10,7 +10,7 @@ import fs from "node:fs";
 import path from "node:path";
 import type { Listing } from "@/lib/listings";
 
-export const PEREEZD_LANGS = ["ru"] as const;
+export const PEREEZD_LANGS = ["ru", "en"] as const;
 
 export const PEREEZD: {
   slug: string;
