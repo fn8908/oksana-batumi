@@ -8,7 +8,7 @@ Since 1 March 2026, buying property in Georgia gives you a residence permit if i
 
 - Market value of the property: **over $150,000**, in the GEL equivalent.
 - What counts is the market value set by a certified appraiser, not the price in the contract.
-- Several properties can be combined to reach the threshold.
+- The law does not say directly whether several properties can be combined to reach the threshold - check before you buy.
 - Agricultural land does not count.
 - The owner's spouse and children can also get the permit.
 - The permit is issued for 1 year and renewed every year as long as you own the property. If you sell it, you lose the right to the permit.
@@ -43,7 +43,7 @@ Plus the property valuation: usually $100-300, ready in 2-5 working days.
 
 If the property is worth over $300,000 (or you invest $300,000 or more in a business), you can get an investment residence permit:
 
-- issued for 5 years, renewable for 3 years at a time;
+- issued for 5 years at once;
 - after 5 years of owning the property you can apply for a permanent permit, with a registry certificate showing 5 years of ownership.
 
 ## FAQ
