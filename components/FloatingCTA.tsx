@@ -31,7 +31,7 @@ export default function FloatingCTA() {
   }, []);
 
   const fade: React.CSSProperties = {
-    transition: "opacity 0.35s ease, transform 0.35s ease",
+    transition: "opacity 0.35s ease, transform 0.35s ease, scale 0.2s ease",
     opacity: visible ? 1 : 0,
     pointerEvents: visible ? "auto" : "none",
     transform: visible ? "translateY(0)" : "translateY(16px)",
