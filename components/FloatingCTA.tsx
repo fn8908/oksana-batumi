@@ -3,19 +3,20 @@
 import { useEffect, useState } from "react";
 import { ymGoal } from "@/lib/ym";
 import { useLanguage } from "@/context/LanguageContext";
-import { TG_URL, WA_URL } from "@/lib/contacts";
+import { TG_URL, WA_URL, TIKTOK_EN_URL } from "@/lib/contacts";
 import { SocialIcon, socialStyle } from "@/components/vice/ViceFloating";
 
 // EN, TR, HE -> английский канал; KA, RU, UK -> русский
 const YT_RU = "https://www.youtube.com/channel/UCTXjFpssnnLvfBZavhTz1jw/";
 const YT_EN = "https://www.youtube.com/channel/UC5wNLVrfLXr0DLcDRHMibyg/";
 
-type Kind = "telegram" | "whatsapp" | "instagram" | "youtube";
+type Kind = "telegram" | "whatsapp" | "instagram" | "youtube" | "tiktok";
 
 // Плавающие кнопки: только фирменные круглые логотипы (03.12.2026), как в неоновой версии
 export default function FloatingCTA() {
   const { t, lang } = useLanguage();
-  const YT_URL = ["en", "tr", "he", "lv", "et", "lt", "pl"].includes(lang) ? YT_EN : YT_RU;
+  const isEn = ["en", "tr", "he", "lv", "et", "lt", "pl"].includes(lang);
+  const YT_URL = isEn ? YT_EN : YT_RU;
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -40,6 +41,8 @@ export default function FloatingCTA() {
     { kind: "telegram", href: TG_URL, label: t("floatingCta.telegram"), goal: "telegram_floating_click" },
     { kind: "whatsapp", href: WA_URL, label: "WhatsApp", goal: "whatsapp_floating_click" },
     { kind: "youtube", href: YT_URL, label: t("floatingCta.youtube") },
+    // ТикТок пока только английский (14.12.2026); русский аккаунт добавить для ru/uk/ka, когда появится
+    ...(isEn ? [{ kind: "tiktok" as Kind, href: TIKTOK_EN_URL, label: "TikTok" }] : []),
   ];
 
   const icon = (l: (typeof links)[number], size: number, extra: React.CSSProperties, cls: string) => (
