@@ -75,7 +75,7 @@ export default function ViceHeader() {
               <button
                 key={item.key}
                 onClick={() => scrollTo(item.id)}
-                className="vice-tag whitespace-nowrap transition-colors"
+                className="nav-pop vice-tag whitespace-nowrap transition-colors"
                 style={{ fontSize: "10px", color: "rgba(243,228,255,0.75)" }}
                 onMouseEnter={(e) => (e.currentTarget.style.color = "#00e5ff")}
                 onMouseLeave={(e) => (e.currentTarget.style.color = "rgba(243,228,255,0.75)")}
@@ -89,7 +89,7 @@ export default function ViceHeader() {
             <div className="relative" ref={langRef}>
               <button
                 onClick={() => setLangOpen(!langOpen)}
-                className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs font-semibold"
+                className="nav-pop flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs font-semibold"
                 style={{
                   background: "rgba(255,255,255,0.07)",
                   border: "1px solid rgba(0,229,255,0.4)",
@@ -131,7 +131,7 @@ export default function ViceHeader() {
               )}
             </div>
 
-            <button onClick={() => scrollTo("contact-form")} className="hidden sm:inline-flex vice-btn px-4 py-2 text-xs">
+            <button onClick={() => scrollTo("contact-form")} className="nav-pop hidden sm:inline-flex vice-btn px-4 py-2 text-xs">
               {t("nav.cta")}
             </button>
 

@@ -170,3 +170,11 @@ input[type="range"]::-moz-range-thumb {
   opacity: 1;
   transform: translateY(0);
 }
+
+/* Кнопки верхней панели: чуть увеличиваются при наведении, как плавающие соцсети (14.12.2026) */
+.nav-pop {
+  transition: scale 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, color 0.2s ease, background-color 0.2s ease, opacity 0.2s ease;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .nav-pop:hover { scale: 1.1; }
+}

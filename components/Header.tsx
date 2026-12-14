@@ -106,7 +106,7 @@ export default function Header() {
                 key={item.key}
                 href={item.href}
                 onMouseEnter={() => setMega(item.deal!)}
-                className="text-sm font-nunito font-semibold px-4 py-2 rounded-full transition-colors duration-200"
+                className="nav-pop text-sm font-nunito font-semibold px-4 py-2 rounded-full transition-colors duration-200"
                 style={
                   mega === item.deal
                     ? { background: "#F5F0E8", color: "#0F1C2E" }
@@ -120,7 +120,7 @@ export default function Header() {
                 key={item.key}
                 onClick={() => scrollTo(item.id)}
                 onMouseEnter={() => setMega(null)}
-                className="text-sm font-nunito transition-colors duration-200 hover:opacity-100"
+                className="nav-pop text-sm font-nunito transition-colors duration-200 hover:opacity-100"
                 style={{ color: "rgba(245,240,232,0.75)" }}
               >
                 {t(item.key)}
@@ -129,7 +129,7 @@ export default function Header() {
             {(lang === "ru" || lang === "en") && (
               <a
                 href={`/${lang}/pereezd`}
-                className="text-sm font-nunito transition-colors duration-200 hover:opacity-100"
+                className="nav-pop text-sm font-nunito transition-colors duration-200 hover:opacity-100"
                 style={{ color: "rgba(245,240,232,0.75)" }}
               >
                 {lang === "en" ? "Relocation" : "Переезд"}
@@ -138,7 +138,7 @@ export default function Header() {
             {(lang === "ru" || lang === "en") && (
               <a
                 href={`/${lang}/stati`}
-                className="text-sm font-nunito transition-colors duration-200 hover:opacity-100"
+                className="nav-pop text-sm font-nunito transition-colors duration-200 hover:opacity-100"
                 style={{ color: "rgba(245,240,232,0.75)" }}
               >
                 {lang === "ru" ? "Блог" : "Blog"}
@@ -152,7 +152,7 @@ export default function Header() {
             <div className="relative" ref={langRef}>
               <button
                 onClick={() => setLangOpen(!langOpen)}
-                className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs font-semibold transition-all duration-200"
+                className="nav-pop flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs font-semibold transition-all duration-200"
                 style={{
                   background: "rgba(255,255,255,0.08)",
                   border: "1px solid rgba(255,255,255,0.12)",
@@ -208,7 +208,7 @@ export default function Header() {
             {/* CTA button */}
             <button
               onClick={() => scrollTo("contact-form")}
-              className="hidden sm:block text-sm font-semibold px-4 py-2 rounded-full transition-all duration-200 hover:opacity-90"
+              className="nav-pop hidden sm:block text-sm font-semibold px-4 py-2 rounded-full transition-all duration-200 hover:opacity-90"
               style={{ background: "#C9A96E", color: "#0F1C2E" }}
             >
               {t("nav.cta")}
