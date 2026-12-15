@@ -1,6 +1,7 @@
 title: What clients complain about in Batumi real estate agencies: 10 complaints from reviews and how we avoid them
 description: We read the Google Maps reviews of 147 real estate agencies in Batumi and listed what buyers and tenants are most unhappy about. Next to each - how we work so that it does not happen.
 date: 2026-12-10
+category: blog
 ---
 In December 2026 we went through every real estate agency and realtor in Batumi listed on Google Maps. That is 147 companies. For each one we read every one- to four-star review - 105 complaints in total.
 
