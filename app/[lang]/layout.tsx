@@ -132,6 +132,13 @@ export default async function RootLayout({
                   name: m.country,
                 },
               },
+              telephone: "+995511536504",
+              sameAs: [
+                "https://t.me/batumi_realty_org",
+                "https://www.youtube.com/channel/UCTXjFpssnnLvfBZavhTz1jw/",
+                "https://www.youtube.com/channel/UC5wNLVrfLXr0DLcDRHMibyg/",
+                "https://www.tiktok.com/@batumi.realty1",
+              ],
               contactPoint: {
                 "@type": "ContactPoint",
                 contactType: "customer service",

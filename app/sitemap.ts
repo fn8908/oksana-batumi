@@ -7,6 +7,8 @@ import { ARTICLE_LANGS, getArticles } from "@/lib/articles";
 import { PODBORKI_LANGS, podborki } from "@/lib/podborki";
 import { KUPIT_IZ, getKupitIz } from "@/lib/kupitIz";
 import { PEREEZD_LANGS, getPereezd, pereezdPages } from "@/lib/pereezd";
+import { getPage } from "@/lib/md";
+import { CATEGORIES, INFO, SECTION_LANGS, USLUGI } from "@/lib/sections";
 
 const SITE = "https://batumi-realty.org";
 
@@ -48,9 +50,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: { ru: `${SITE}/ru/podborki/${p.slug}`, en: `${SITE}/en/podborki/${p.slug}` } },
     })),
   ]);
-  // Статьи - только русский и английский
-  const stati = ARTICLE_LANGS.flatMap((lang) => [
+  // Статьи и их рубрики - русский, английский, грузинский (где есть тексты)
+  const stati = ARTICLE_LANGS.filter((lang) => getArticles(lang).length).flatMap((lang) => [
     { url: `${SITE}/${lang}/stati`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.6 },
+    ...CATEGORIES.filter((c) => getArticles(lang).some((x) => x.category === c.slug)).map((c) => ({
+      url: `${SITE}/${lang}/stati/rubrika/${c.slug}`,
+      lastModified: new Date(),
+      changeFrequency: "weekly" as const,
+      priority: 0.5,
+    })),
     ...getArticles(lang).map((a) => ({
       url: `${SITE}/${lang}/stati/${a.slug}`,
       lastModified: new Date(a.date),
@@ -78,7 +86,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     })),
   ]);
-  return [...zhk, ...podb, ...stati, ...kupitIz, ...pereezd, ...pages.flatMap(({ path, changeFrequency, priority }) =>
+  // Услуги, "О компании", "Отзывы", "Контакты", карта сайта
+  const sections = SECTION_LANGS.flatMap((lang) => [
+    ...["index", ...USLUGI.map((u) => u.slug)].flatMap((slug) => {
+      const p = getPage("uslugi", lang, slug);
+      const path = slug === "index" ? "/uslugi" : `/uslugi/${slug}`;
+      return p ? [{ url: `${SITE}/${lang}${path}`, lastModified: new Date(p.date), changeFrequency: "monthly" as const, priority: 0.8 }] : [];
+    }),
+    ...INFO.flatMap((i) => {
+      const p = getPage("info", lang, i.slug);
+      return p ? [{ url: `${SITE}/${lang}/${i.slug}`, lastModified: new Date(p.date), changeFrequency: "monthly" as const, priority: 0.5 }] : [];
+    }),
+    { url: `${SITE}/${lang}/karta-sayta`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.3 },
+  ]);
+  return [...zhk, ...podb, ...stati, ...sections, ...kupitIz, ...pereezd, ...pages.flatMap(({ path, changeFrequency, priority }) =>
     LANGS.map((lang) => ({
       url: `${SITE}/${lang}${path}`,
       lastModified: new Date(),

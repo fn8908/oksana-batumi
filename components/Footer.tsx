@@ -1,7 +1,11 @@
 "use client";
 
 import { useLanguage } from "@/context/LanguageContext";
+import { PHONE, PHONE_HREF, TG_CHANNEL_URL, TG_URL, WA_URL } from "@/lib/contacts";
+import { KINDS, KIND_TEXT } from "@/lib/kinds";
+import { CATEGORIES, INFO, SECTION_T, USLUGI, isSectionLang } from "@/lib/sections";
 
+// Якоря на главной - для языков, где нет разделов "Услуги" и "Статьи"
 const anchorIds = ["sale", "neighborhoods", "how-it-works", "contact-form"];
 
 // Страницы для покупателей из других стран (lib/kupitIz.ts) - только языки, где есть текст
@@ -15,15 +19,74 @@ const KUPIT_IZ_LINKS: Record<string, [string, string][]> = {
   lt: [["baltii", "Pirkėjams iš Baltijos šalių"]],
 };
 
+const headStyle = { color: "rgba(245,240,232,0.55)" };
+const linkStyle = { color: "rgba(245,240,232,0.75)" };
+
+function Column({ title, links, children }: { title: string; links: [string, string][]; children?: React.ReactNode }) {
+  return (
+    <div>
+      <h4 className="text-xs font-semibold uppercase tracking-widest mb-5" style={headStyle}>
+        {title}
+      </h4>
+      <ul className="space-y-2.5">
+        {links.map(([href, text]) => (
+          <li key={href}>
+            <a
+              href={href}
+              className="text-sm transition-colors hover:text-gold"
+              style={linkStyle}
+              {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+            >
+              {text}
+            </a>
+          </li>
+        ))}
+      </ul>
+      {children}
+    </div>
+  );
+}
+
+// Подвал: каталог, услуги, информация, контакты (как у порталов недвижимости)
 export default function Footer() {
   const { t, tArr, lang } = useLanguage();
+  const k = KIND_TEXT[lang];
+  const kupitIz = (KUPIT_IZ_LINKS[lang] ?? []).map(([slug, text]): [string, string] => [`/${lang}/kupit-iz/${slug}`, text]);
 
-  const links = tArr<string>("footer.links");
+  const catalog: [string, string][] = [
+    ...KINDS.sale.map((kind): [string, string] => [`/${lang}/prodazha/${kind}`, k.sale[kind]]),
+    [`/${lang}/arenda`, k.rentHead],
+    [`/${lang}/vladeltsam`, t("owners.heading")],
+  ];
+  const contacts: [string, string][] = [
+    [PHONE_HREF, PHONE],
+    [WA_URL, "WhatsApp"],
+    [TG_URL, "Telegram"],
+    [TG_CHANNEL_URL, lang === "ru" ? "Telegram-канал с объектами" : "Telegram channel"],
+  ];
 
-  const scrollTo = (id: string) => {
-    const el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: "smooth" });
-  };
+  let middle: React.ReactNode;
+  if (isSectionLang(lang)) {
+    const s = SECTION_T[lang];
+    contacts.push([`/${lang}/kontakty`, s.writeUs]);
+    middle = (
+      <>
+        <Column title={s.uslugiFooter} links={[...USLUGI.map((u): [string, string] => [`/${lang}/uslugi/${u.slug}`, u.label[lang]]), [`/${lang}/uslugi`, s.uslugi]]} />
+        <Column
+          title={s.info}
+          links={[
+            ...INFO.filter((i) => i.slug !== "kontakty").map((i): [string, string] => [`/${lang}/${i.slug}`, i.label[lang]]),
+            ...CATEGORIES.map((c): [string, string] => [`/${lang}/stati/rubrika/${c.slug}`, `${s.articles} / ${c.label[lang]}`]),
+            ...(lang === "ka" ? [] : [[`/${lang}/pereezd`, s.moving] as [string, string]]),
+            ...kupitIz,
+            [`/${lang}/karta-sayta`, s.sitemap],
+          ]}
+        />
+      </>
+    );
+  } else {
+    middle = <Column title={t("footer.nav")} links={[...tArr<string>("footer.links").map((text, i): [string, string] => [`/${lang}#${anchorIds[i]}`, text]), ...kupitIz]} />;
+  }
 
   return (
     <footer
@@ -34,124 +97,14 @@ export default function Footer() {
       }}
     >
       <div className="max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-10 sm:gap-6 mb-10">
-          {/* Column 1: Logo + tagline */}
-          <div>
-            <div className="mb-3">
-              <span
-                className="font-cormorant font-bold text-2xl tracking-wider"
-                style={{ color: "#C9A96E" }}
-              >
-                BATUMI
-              </span>
-              <span
-                className="font-cormorant font-semibold text-2xl tracking-wider ml-1"
-                style={{ color: "#F5F0E8" }}
-              >
-                REALTY
-              </span>
-            </div>
-            <p
-              className="text-sm leading-relaxed mb-2"
-              style={{ color: "rgba(245,240,232,0.65)" }}
-            >
-              {t("footer.tagline")}
+        <div className={`grid grid-cols-1 sm:grid-cols-2 ${isSectionLang(lang) ? "lg:grid-cols-4" : "lg:grid-cols-3"} gap-10 sm:gap-8 mb-10`}>
+          <Column title={k.buyHead} links={catalog} />
+          {middle}
+          <Column title={t("footer.contacts")} links={contacts}>
+            <p className="text-sm leading-relaxed mt-5" style={{ color: "rgba(245,240,232,0.55)" }}>
+              {t("footer.schedule")}
             </p>
-            <p
-              className="text-xs"
-              style={{ color: "rgba(245,240,232,0.45)" }}
-            >
-              {t("footer.copyright")}
-            </p>
-            <a
-              href={`/${lang}/privacy`}
-              className="text-xs underline"
-              style={{ color: "rgba(245,240,232,0.45)" }}
-            >
-              {t("footer.privacy")}
-            </a>
-          </div>
-
-          {/* Column 2: Links */}
-          <div>
-            <h4
-              className="text-xs font-semibold uppercase tracking-widest mb-5"
-              style={{ color: "rgba(245,240,232,0.55)" }}
-            >
-              {t("footer.nav")}
-            </h4>
-            <ul className="space-y-2.5">
-              {links.map((link, i) => (
-                <li key={i}>
-                  <button
-                    onClick={() => scrollTo(anchorIds[i])}
-                    className="text-sm transition-colors hover:text-gold text-left"
-                    style={{ color: "rgba(245,240,232,0.75)" }}
-                  >
-                    {link}
-                  </button>
-                </li>
-              ))}
-              {(lang === "ru" || lang === "en") && (
-                <li>
-                  <a
-                    href={`/${lang}/pereezd`}
-                    className="text-sm transition-colors hover:text-gold"
-                    style={{ color: "rgba(245,240,232,0.75)" }}
-                  >
-                    {lang === "en" ? "Moving to Georgia" : "Переезд в Грузию"}
-                  </a>
-                </li>
-              )}
-              {(lang === "ru" || lang === "en") && (
-                <li>
-                  <a
-                    href={`/${lang}/stati`}
-                    className="text-sm transition-colors hover:text-gold"
-                    style={{ color: "rgba(245,240,232,0.75)" }}
-                  >
-                    {lang === "ru" ? "Блог" : "Blog"}
-                  </a>
-                </li>
-              )}
-              {(KUPIT_IZ_LINKS[lang] ?? []).map(([slug, text]) => (
-                <li key={slug}>
-                  <a
-                    href={`/${lang}/kupit-iz/${slug}`}
-                    className="text-sm transition-colors hover:text-gold"
-                    style={{ color: "rgba(245,240,232,0.75)" }}
-                  >
-                    {text}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Column 3: Schedule */}
-          <div>
-            <h4
-              className="text-xs font-semibold uppercase tracking-widest mb-5"
-              style={{ color: "rgba(245,240,232,0.55)" }}
-            >
-              {t("footer.contacts")}
-            </h4>
-            <div
-              className="flex items-start gap-3 p-4 rounded-xl"
-              style={{
-                background: "rgba(201,169,110,0.06)",
-                border: "1px solid rgba(201,169,110,0.12)",
-              }}
-            >
-              <span className="text-xl mt-0.5">🕘</span>
-              <p
-                className="text-sm leading-relaxed"
-                style={{ color: "rgba(245,240,232,0.8)" }}
-              >
-                {t("footer.schedule")}
-              </p>
-            </div>
-          </div>
+          </Column>
         </div>
 
         {/* Bottom bar */}
@@ -159,23 +112,26 @@ export default function Footer() {
           className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3"
           style={{ borderTop: "1px solid rgba(255,255,255,0.06)" }}
         >
-          <p
-            className="text-xs"
-            style={{ color: "rgba(245,240,232,0.45)" }}
-          >
-            Made with ❤️ for Batumi real estate community
-          </p>
-          <div className="flex items-center gap-1.5">
-            <span
-              className="w-1.5 h-1.5 rounded-full animate-pulse"
-              style={{ background: "#4ECDC4" }}
-            />
-            <span
-              className="text-xs"
-              style={{ color: "rgba(245,240,232,0.55)" }}
-            >
-              Online
-            </span>
+          <div>
+            <a href={`/${lang}`}>
+              <span className="font-cormorant font-bold text-xl tracking-wider" style={{ color: "#C9A96E" }}>
+                BATUMI
+              </span>
+              <span className="font-cormorant font-semibold text-xl tracking-wider ml-1" style={{ color: "#F5F0E8" }}>
+                REALTY
+              </span>
+            </a>
+            <p className="text-xs mt-1" style={{ color: "rgba(245,240,232,0.45)" }}>
+              {t("footer.tagline")}
+            </p>
+          </div>
+          <div className="text-center sm:text-end">
+            <p className="text-xs" style={{ color: "rgba(245,240,232,0.45)" }}>
+              {t("footer.copyright")}
+            </p>
+            <a href={`/${lang}/privacy`} className="text-xs underline" style={{ color: "rgba(245,240,232,0.45)" }}>
+              {t("footer.privacy")}
+            </a>
           </div>
         </div>
       </div>

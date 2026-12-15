@@ -1,11 +1,12 @@
 // Статьи-гайды: content/stati/<slug>.<lang>.md
-// Шапка файла: строки "title: ...", "description: ...", "date: YYYY-MM-DD", затем строка "---" и текст.
-// Текст: "## " - подзаголовок, "- " - список, "1. " - нумерованный список, "| a | b |" - таблица,
+// Шапка файла: строки "title: ...", "description: ...", "date: YYYY-MM-DD", "category: ..." (рубрика из lib/sections.ts,
+// без неё - "polezno"), затем строка "---" и текст.
+// Текст: "## " - подзаголовок, "### " - подзаголовок поменьше (вопрос со знаком "?" попадает в разметку вопросов-ответов), "- " - список, "1. " - нумерованный список, "| a | b |" - таблица,
 // [текст](ссылка) - ссылка, **жирный**, пустая строка - новый абзац.
 import fs from "node:fs";
 import path from "node:path";
 
-export const ARTICLE_LANGS = ["ru", "en"] as const;
+export const ARTICLE_LANGS = ["ru", "en", "ka"] as const;
 export type ArticleLang = (typeof ARTICLE_LANGS)[number];
 
 export type Article = {
@@ -14,6 +15,7 @@ export type Article = {
   title: string;
   description: string;
   date: string;
+  category: string;
   body: string;
 };
 
@@ -37,11 +39,12 @@ export function parse(slug: string, lang: ArticleLang, raw: string): Article {
   const meta = Object.fromEntries(
     head.split("\n").map((l) => [l.slice(0, l.indexOf(":")).trim(), l.slice(l.indexOf(":") + 1).trim()])
   );
-  return { slug, lang, title: meta.title, description: meta.description, date: meta.date, body: rest.join("\n---\n").trim() };
+  return { slug, lang, title: meta.title, description: meta.description, date: meta.date, category: meta.category || "polezno", body: rest.join("\n---\n").trim() };
 }
 
 export type Block =
   | { type: "h2"; text: string }
+  | { type: "h3"; text: string }
   | { type: "p"; text: string }
   | { type: "ul" | "ol"; items: string[] }
   | { type: "table"; rows: string[][] };
@@ -51,8 +54,9 @@ export function blocks(body: string): Block[] {
   for (const chunk of body.split(/\n\s*\n/)) {
     const lines = chunk.split("\n").map((l) => l.trim()).filter(Boolean);
     if (!lines.length) continue;
-    if (lines[0].startsWith("## ")) {
-      out.push({ type: "h2", text: lines[0].slice(3) });
+    if (lines[0].startsWith("## ") || lines[0].startsWith("### ")) {
+      const h3 = lines[0].startsWith("### ");
+      out.push({ type: h3 ? "h3" : "h2", text: lines[0].slice(h3 ? 4 : 3) });
       if (lines.length > 1) out.push(...blocks(lines.slice(1).join("\n")));
     } else if (lines.every((l) => l.startsWith("- "))) {
       out.push({ type: "ul", items: lines.map((l) => l.slice(2)) });
@@ -70,4 +74,32 @@ export function blocks(body: string): Block[] {
     }
   }
   return out;
+}
+
+// Вопросы-ответы для разметки FAQPage: подзаголовок "### ...?" и абзацы под ним
+export function faq(body: string): { q: string; a: string }[] {
+  const out: { q: string; a: string }[] = [];
+  let open = false;
+  for (const b of blocks(body)) {
+    if (b.type === "h3" && b.text.endsWith("?")) {
+      out.push({ q: b.text, a: "" });
+      open = true;
+    } else if (open && b.type === "p") {
+      const last = out[out.length - 1];
+      last.a = (last.a + " " + b.text.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*/g, "")).trim();
+    } else if (b.type === "h2" || b.type === "h3") {
+      open = false;
+    }
+  }
+  return out.filter((x) => x.a);
+}
+
+export function faqJsonLd(body: string) {
+  const items = faq(body);
+  if (!items.length) return null;
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })),
+  };
 }

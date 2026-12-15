@@ -44,6 +44,12 @@ export default function ArticleBody({ body }: { body: string }) {
               {b.text}
             </h2>
           );
+        if (b.type === "h3")
+          return (
+            <h3 key={i} className="font-cormorant font-semibold text-2xl pt-2" style={{ color: "#F5F0E8" }}>
+              {b.text}
+            </h3>
+          );
         if (b.type === "p")
           return (
             <p key={i} style={muted}>

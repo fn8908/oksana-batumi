@@ -5,6 +5,7 @@ import { useLanguage, Lang } from "@/context/LanguageContext";
 import { KINDS, KIND_TEXT, type Deal } from "@/lib/kinds";
 import { KAT_TEXT, MAG_BG } from "@/lib/katalogi";
 import { TG_CHANNEL_URL } from "@/lib/contacts";
+import { CATEGORIES, SECTION_T, isSectionLang } from "@/lib/sections";
 
 const LANG_OPTIONS: { code: Lang; flag: string; label: string }[] = [
   { code: "ka", flag: "🇬🇪", label: "KA" },
@@ -135,13 +136,22 @@ export default function Header() {
                 {lang === "en" ? "Relocation" : "Переезд"}
               </a>
             )}
-            {(lang === "ru" || lang === "en") && (
+            {isSectionLang(lang) && (
+              <a
+                href={`/${lang}/uslugi`}
+                className="nav-pop text-sm font-nunito transition-colors duration-200 hover:opacity-100"
+                style={{ color: "rgba(245,240,232,0.75)" }}
+              >
+                {SECTION_T[lang].uslugi}
+              </a>
+            )}
+            {isSectionLang(lang) && (
               <a
                 href={`/${lang}/stati`}
                 className="nav-pop text-sm font-nunito transition-colors duration-200 hover:opacity-100"
                 style={{ color: "rgba(245,240,232,0.75)" }}
               >
-                {lang === "ru" ? "Блог" : "Blog"}
+                {CATEGORIES[2].label[lang]}
               </a>
             )}
           </nav>
@@ -337,13 +347,22 @@ export default function Header() {
                 {lang === "en" ? "Moving to Georgia" : "Переезд в Грузию"}
               </a>
             )}
-            {(lang === "ru" || lang === "en") && (
+            {isSectionLang(lang) && (
+              <a
+                href={`/${lang}/uslugi`}
+                className="block w-full text-left py-3 px-2 text-sm font-nunito"
+                style={{ color: "rgba(245,240,232,0.8)" }}
+              >
+                {SECTION_T[lang].uslugi}
+              </a>
+            )}
+            {isSectionLang(lang) && (
               <a
                 href={`/${lang}/stati`}
                 className="block w-full text-left py-3 px-2 text-sm font-nunito"
                 style={{ color: "rgba(245,240,232,0.8)" }}
               >
-                {lang === "ru" ? "Блог" : "Blog"}
+                {CATEGORIES[2].label[lang]}
               </a>
             )}
             <button
