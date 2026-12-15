@@ -101,7 +101,7 @@ export default function Header() {
           </div>
 
           {/* Desktop nav */}
-          <nav className="hidden lg:flex items-center gap-6">
+          <nav className="hidden lg:flex items-center gap-3 xl:gap-6 whitespace-nowrap">
             {navItems.map((item) => item.deal ? (
               <a
                 key={item.key}
@@ -130,7 +130,7 @@ export default function Header() {
             {(lang === "ru" || lang === "en") && (
               <a
                 href={`/${lang}/pereezd`}
-                className="nav-pop text-sm font-nunito transition-colors duration-200 hover:opacity-100"
+                className="hidden xl:inline nav-pop text-sm font-nunito transition-colors duration-200 hover:opacity-100"
                 style={{ color: "rgba(245,240,232,0.75)" }}
               >
                 {lang === "en" ? "Relocation" : "Переезд"}
@@ -148,7 +148,7 @@ export default function Header() {
             {isSectionLang(lang) && (
               <a
                 href={`/${lang}/stati`}
-                className="nav-pop text-sm font-nunito transition-colors duration-200 hover:opacity-100"
+                className="hidden xl:inline nav-pop text-sm font-nunito transition-colors duration-200 hover:opacity-100"
                 style={{ color: "rgba(245,240,232,0.75)" }}
               >
                 {CATEGORIES[2].label[lang]}

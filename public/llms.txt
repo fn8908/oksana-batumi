@@ -1,0 +1,34 @@
+# Batumi Realty
+
+> Batumi Realty is a real estate agency in Batumi, Georgia. It sells and rents out (long-term) apartments, studios and villas in Batumi and Gonio, checks property documents in the Public Registry and accompanies the purchase until registration. Viewings in person or by video call. Phone and WhatsApp: +995 511 53 65 04. Website: https://batumi-realty.org (Russian, English, Georgian and 7 more languages).
+
+The agency does not do short-term (daily) rentals or property management. Facts about taxes, residence permits and the market are published with dates and sources and are updated.
+
+## Services
+- [Turnkey purchase and document check](https://batumi-realty.org/en/uslugi/sdelka-pod-klyuch): steps of a purchase, what is checked in the Public Registry, registration fees and terms
+- [Developer installment plans](https://batumi-realty.org/en/uslugi/rassrochka): typical down payment, terms, risks, calculator
+- [Mortgage for foreigners](https://batumi-realty.org/en/uslugi/ipoteka): banks, rates, National Bank limits, documents, calculator
+- [Investment advice](https://batumi-realty.org/en/uslugi/investicii): rental yield, prices per sq m, taxes, risks
+- [Developer discounts and offers](https://batumi-realty.org/en/uslugi/akcii-zastroyshchikov): typical discounts and how to verify them
+
+## Catalogue
+- [Properties for sale in Batumi](https://batumi-realty.org/en/prodazha)
+- [Long-term rentals in Batumi](https://batumi-realty.org/en/arenda)
+
+## Guides and articles
+- [All articles](https://batumi-realty.org/en/stati): market, taxes, districts, residence permit, money transfers, travel, city facts
+- [Batumi property market in 2026](https://batumi-realty.org/en/stati/rynok-nedvizhimosti-batumi-2026)
+- [Districts of Batumi with prices per sq m](https://batumi-realty.org/en/stati/rayony-batumi)
+- [Property taxes in Georgia](https://batumi-realty.org/en/stati/nalogi-na-nedvizhimost-v-gruzii)
+- [How a foreigner buys an apartment in Batumi](https://batumi-realty.org/en/stati/kak-kupit-kvartiru-v-batumi-inostrancu)
+- [Rental income from an apartment in Batumi](https://batumi-realty.org/en/stati/dohod-ot-arendy-kvartiry-v-batumi)
+- [Batumi in figures](https://batumi-realty.org/en/stati/batumi-fakty-i-cifry)
+- [Moving to Georgia: residence permits, banks, schools, pets](https://batumi-realty.org/en/pereezd)
+
+## About
+- [About the agency](https://batumi-realty.org/en/o-kompanii)
+- [Contacts](https://batumi-realty.org/en/kontakty)
+- [Reviews](https://batumi-realty.org/en/otzyvy)
+- [Sitemap](https://batumi-realty.org/en/karta-sayta)
+
+Russian versions: replace /en/ with /ru/. Georgian versions of services and new articles: /ka/.

@@ -54,7 +54,7 @@ export default function Footer() {
   const kupitIz = (KUPIT_IZ_LINKS[lang] ?? []).map(([slug, text]): [string, string] => [`/${lang}/kupit-iz/${slug}`, text]);
 
   const catalog: [string, string][] = [
-    ...KINDS.sale.map((kind): [string, string] => [`/${lang}/prodazha/${kind}`, k.sale[kind]]),
+    ...KINDS.sale.map((kind): [string, string] => [`/${lang}/prodazha/${kind}`, k.label[kind]]),
     [`/${lang}/arenda`, k.rentHead],
     [`/${lang}/vladeltsam`, t("owners.heading")],
   ];

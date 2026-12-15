@@ -44,6 +44,7 @@ export default async function ServicePage({ params }: { params: Params }) {
   const p = u ? getPage("uslugi", lang, slug) : undefined;
   if (!u || !p || !isSectionLang(lang)) notFound();
   const t = SECTION_T[lang];
+  const [lead, ...rest] = p.body.split(/\n\s*\n/);
   const items = listings.filter((l) => BEST.includes(l.slug));
   const service = {
     "@context": "https://schema.org",
@@ -68,6 +69,10 @@ export default async function ServicePage({ params }: { params: Params }) {
           <p className="text-sm mb-8" style={{ color: "rgba(245,240,232,0.5)" }}>
             {t.updated} {p.date.split("-").reverse().join(".")}
           </p>
+          {/* первый абзац - прямой ответ, он идёт сразу под заголовком */}
+          <div className="mb-8">
+            <ArticleBody body={lead} />
+          </div>
           <PereezdStats stats={p.stats} />
           {p.steps.length > 0 && (
             <div className="mb-10">
@@ -94,7 +99,7 @@ export default async function ServicePage({ params }: { params: Params }) {
             </div>
           )}
           {u.calc && <Calculator kind={u.calc} lang={lang} />}
-          <ArticleBody body={p.body} />
+          <ArticleBody body={rest.join("\n\n")} />
           <AskBlock title={t.ask} text={t.askText} msg={t.askMsg + u.label[lang]} />
 
           <h2 className="font-cormorant font-semibold text-3xl mt-12 mb-4" style={{ color: "#F5F0E8" }}>
