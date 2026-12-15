@@ -842,6 +842,117 @@
         "Asansörlü modern lobi",
         "Batumi View, plaj, kafeler ve marketler yakında"
       ]
+    },
+    "griboedova-43-59": {
+      "title": "2+1 daire, 59 m², 7. kat, eşyalı",
+      "address": "Batum, Griboyedov Caddesi 43",
+      "facts": [
+        "59 m²",
+        "2 yatak odası + salon",
+        "7. kat",
+        "Mobilya ve beyaz eşya"
+      ],
+      "apartment": [
+        "İki yatak odası ve mutfaklı salon",
+        "Açık renklerde yeni tadilat, laminat zemin",
+        "Fırın, ocak ve buzdolaplı mutfak",
+        "Duşakabin ve çamaşır makineli banyo",
+        "Doğalgaz ısıtma"
+      ],
+      "building": [
+        "Konut binası",
+        "Mobilya ve beyaz eşyalarla satılıyor - hemen taşınılabilir"
+      ]
+    },
+    "black-sea-line-30-rent": {
+      "title": "Kiralık stüdyo 30 m², Black Sea Line, Gonio",
+      "address": "Gonio, Black Sea Line sitesi - denize ikinci hat",
+      "facts": [
+        "30 m²",
+        "4. kat",
+        "Sitede havuz",
+        "Uzun dönem kiralık"
+      ],
+      "apartment": [
+        "Yatak alanı ahşap bölmeyle ayrılmış",
+        "Tüm beyaz eşyalı mutfak",
+        "Duş ve çamaşır makineli banyo",
+        "Doğalgazlı yerden ısıtma",
+        "Dağ ve havuz manzaralı balkon",
+        "Eşyalı"
+      ],
+      "building": [
+        "Bariyerli kapalı avlu, bina önünde otopark",
+        "İki modern asansör",
+        "Açık yüzme havuzu",
+        "Gonio - deniz kenarında sakin ve temiz bölge",
+        "Fiyat: aylık $315 + faturalar"
+      ]
+    },
+    "lortkipanidze-24a-67-1": {
+      "title": "2+1 daire, 67,5 m², 14. kat, Your Space",
+      "address": "Batum, Grigol Lortkipanidze Caddesi 24a - denize 5 dakika",
+      "facts": [
+        "67,5 m²",
+        "2 yatak odası + salon",
+        "14. kat",
+        "Hemen oturulabilir"
+      ],
+      "apartment": [
+        "İki yatak odası, mutfaklı ve balkonlu salon",
+        "Tamamen güneşli cephe",
+        "Modern tadilat: LED aydınlatma, çamaşır ve kurutma makineli giyinme odası, küvetli banyo",
+        "Merkezi ısıtma, binada doğalgaz",
+        "Tüm faturalar ödenmiş"
+      ],
+      "building": [
+        "Your Space, 2024'te teslim, 26 kat",
+        "Denize 5 dakika yürüme, Yeni Bulvar yakınında",
+        "Tüm altyapı yakında"
+      ]
+    },
+    "lortkipanidze-24a-67-2": {
+      "title": "2+1 daire, 67,5 m², 18. kat, Your Space",
+      "address": "Batum, Grigol Lortkipanidze Caddesi 24a - denize 5 dakika",
+      "facts": [
+        "67,5 m²",
+        "2 yatak odası + salon",
+        "18. kat",
+        "Hemen oturulabilir"
+      ],
+      "apartment": [
+        "İki yatak odası, mutfaklı ve balkonlu salon",
+        "Tamamen güneşli cephe",
+        "Sıcak ışıklı tasarım tadilat, mobilya ve beyaz eşya mevcut, duşlu banyo",
+        "Merkezi ısıtma, binada doğalgaz",
+        "Tüm faturalar ödenmiş"
+      ],
+      "building": [
+        "Your Space, 2024'te teslim, 26 kat",
+        "Denize 5 dakika yürüme, Yeni Bulvar yakınında",
+        "Tüm altyapı yakında"
+      ]
+    },
+    "abashidze-65-48": {
+      "title": "1+1 daire, 48 m², Batum merkez, eşyalı",
+      "address": "Batum, Haydar Abaşidze Caddesi 65",
+      "facts": [
+        "Tapuda 48 m²",
+        "1 yatak odası + salon",
+        "10. kat",
+        "Şehir merkezi"
+      ],
+      "apartment": [
+        "Pencereli ayrı yatak odası",
+        "Mutfaklı ve balkonlu salon",
+        "Duşlu banyo",
+        "Mobilya ve beyaz eşya",
+        "Merkezi ısıtma, binada doğalgaz"
+      ],
+      "building": [
+        "Batum merkezi, tüm altyapı yakında",
+        "Tapuda 48 m², toplam 50 m²"
+      ]
     }
   },
   "sale": {

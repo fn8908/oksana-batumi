@@ -842,6 +842,117 @@
         "Modern lobby with elevators",
         "Batumi View, the beach, cafes and shops nearby"
       ]
+    },
+    "griboedova-43-59": {
+      "title": "2-bedroom apartment, 59 m², 7th floor, furnished",
+      "address": "Batumi, 43 Griboedov Street",
+      "facts": [
+        "59 m²",
+        "2 bedrooms + living room",
+        "7th floor",
+        "Furniture and appliances"
+      ],
+      "apartment": [
+        "Two bedrooms and a living room with kitchen",
+        "Fresh renovation in light colours, laminate floors",
+        "Kitchen with oven, hob and fridge",
+        "Bathroom with shower cabin and washing machine",
+        "Gas heating"
+      ],
+      "building": [
+        "Residential building",
+        "Sold with furniture and appliances - ready to move in"
+      ]
+    },
+    "black-sea-line-30-rent": {
+      "title": "Studio 30 m² for rent, Black Sea Line, Gonio",
+      "address": "Gonio, Black Sea Line complex - second line from the sea",
+      "facts": [
+        "30 m²",
+        "4th floor",
+        "Pool in the complex",
+        "Long-term rent"
+      ],
+      "apartment": [
+        "Sleeping area separated by a wooden partition",
+        "Kitchen with all appliances",
+        "Bathroom with shower and washing machine",
+        "Gas underfloor heating",
+        "Balcony with mountain and pool views",
+        "Fully furnished"
+      ],
+      "building": [
+        "Gated courtyard, parking next to the building",
+        "Two modern lifts",
+        "Outdoor swimming pool",
+        "Gonio - quiet, green area by the sea",
+        "Price: $315 per month + utilities"
+      ]
+    },
+    "lortkipanidze-24a-67-1": {
+      "title": "2-bedroom apartment, 67.5 m², floor 14, Your Space",
+      "address": "Batumi, 24a Grigol Lortkipanidze Street - 5 minutes to the sea",
+      "facts": [
+        "67.5 m²",
+        "2 bedrooms + living room",
+        "Floor 14",
+        "Ready to move in"
+      ],
+      "apartment": [
+        "Two bedrooms and a living room with kitchen and balcony",
+        "Fully on the sunny side",
+        "Modern renovation: LED lighting, walk-in wardrobe with washer and dryer, bathroom with a bathtub",
+        "Central heating, gas in the building",
+        "All utility bills paid"
+      ],
+      "building": [
+        "Your Space, completed in 2024, 26 floors",
+        "5 minutes' walk to the sea, next to the New Boulevard",
+        "All amenities nearby"
+      ]
+    },
+    "lortkipanidze-24a-67-2": {
+      "title": "2-bedroom apartment, 67.5 m², floor 18, Your Space",
+      "address": "Batumi, 24a Grigol Lortkipanidze Street - 5 minutes to the sea",
+      "facts": [
+        "67.5 m²",
+        "2 bedrooms + living room",
+        "Floor 18",
+        "Ready to move in"
+      ],
+      "apartment": [
+        "Two bedrooms and a living room with kitchen and balcony",
+        "Fully on the sunny side",
+        "Designer renovation with warm ambient lighting, furniture and appliances in place, shower room",
+        "Central heating, gas in the building",
+        "All utility bills paid"
+      ],
+      "building": [
+        "Your Space, completed in 2024, 26 floors",
+        "5 minutes' walk to the sea, next to the New Boulevard",
+        "All amenities nearby"
+      ]
+    },
+    "abashidze-65-48": {
+      "title": "1-bedroom apartment, 48 m², central Batumi, furnished",
+      "address": "Batumi, 65 Haidar Abashidze Street",
+      "facts": [
+        "48 m² by registry",
+        "1 bedroom + living room",
+        "10th floor",
+        "City centre"
+      ],
+      "apartment": [
+        "Separate bedroom with a window",
+        "Living room with kitchen and balcony",
+        "Shower room",
+        "Furniture and appliances",
+        "Central heating, gas in the building"
+      ],
+      "building": [
+        "Central Batumi, all amenities nearby",
+        "48 m² by registry, 50 m² in total"
+      ]
     }
   },
   "sale": {

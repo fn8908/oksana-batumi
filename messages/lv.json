@@ -842,6 +842,117 @@
         "Mūsdienīgs vestibils ar liftiem",
         "Tuvumā Batumi View, pludmale, kafejnīcas un veikali"
       ]
+    },
+    "griboedova-43-59": {
+      "title": "Dzīvoklis 2+1, 59 m², 7. stāvs, ar mēbelēm un tehniku",
+      "address": "Batumi, Griboedov iela 43",
+      "facts": [
+        "59 m²",
+        "2 guļamistabas + viesistaba",
+        "7. stāvs",
+        "Mēbeles un tehnika"
+      ],
+      "apartment": [
+        "Divas guļamistabas un viesistaba ar virtuvi",
+        "Svaigs remonts gaišos toņos, lamināts",
+        "Virtuve ar krāsni, plīts virsmu un ledusskapi",
+        "Sanitārais mezgls ar dušas kabīni un veļas mašīnu",
+        "Gāzes apkure"
+      ],
+      "building": [
+        "Dzīvojamā ēka",
+        "Tiek pārdots ar mēbelēm un tehniku - var uzreiz ievākties"
+      ]
+    },
+    "black-sea-line-30-rent": {
+      "title": "Studija 30 m² īrei, Black Sea Line komplekss, Gonio",
+      "address": "Gonio, komplekss Black Sea Line - otrā līnija no jūras",
+      "facts": [
+        "30 m²",
+        "4. stāvs",
+        "Baseins kompleksā",
+        "Ilgtermiņa īre"
+      ],
+      "apartment": [
+        "Guļamzona nodalīta ar koka starpsienu",
+        "Virtuve ar visu tehniku",
+        "Sanitārais mezgls ar dušu un veļas mašīnu",
+        "Gāzes apkure - grīdas apsilde",
+        "Balkons ar skatu uz kalniem un baseinu",
+        "Pilnībā mēbelēts"
+      ],
+      "building": [
+        "Slēgts pagalms, stāvvieta pie mājas",
+        "Divi mūsdienīgi lifti",
+        "Āra baseins",
+        "Gonio - kluss, zaļš rajons pie jūras",
+        "Cena: $315 mēnesī + komunālie maksājumi"
+      ]
+    },
+    "lortkipanidze-24a-67-1": {
+      "title": "Dzīvoklis 2+1, 67,5 m², 14. stāvs, Your Space",
+      "address": "Batumi, Grigol Lortkipanidze iela 24a - 5 minūtes līdz jūrai",
+      "facts": [
+        "67,5 m²",
+        "2 guļamistabas + viesistaba",
+        "14. stāvs",
+        "Var uzreiz dzīvot"
+      ],
+      "apartment": [
+        "Divas guļamistabas un viesistaba ar virtuvi un balkonu",
+        "Pilnībā saulainā pusē",
+        "Mūsdienīgs remonts: LED apgaismojums, garderobe ar veļas mazgājamo un žāvējamo mašīnu, vannas istaba ar vannu",
+        "Centrālā apkure, mājā ir gāze",
+        "Visi komunālie rēķini samaksāti"
+      ],
+      "building": [
+        "Your Space, nodots 2024. gadā, 26 stāvi",
+        "5 minūtes kājām līdz jūrai, blakus Jaunais bulvāris",
+        "Visa infrastruktūra tuvumā"
+      ]
+    },
+    "lortkipanidze-24a-67-2": {
+      "title": "Dzīvoklis 2+1, 67,5 m², 18. stāvs, Your Space",
+      "address": "Batumi, Grigol Lortkipanidze iela 24a - 5 minūtes līdz jūrai",
+      "facts": [
+        "67,5 m²",
+        "2 guļamistabas + viesistaba",
+        "18. stāvs",
+        "Var uzreiz dzīvot"
+      ],
+      "apartment": [
+        "Divas guļamistabas un viesistaba ar virtuvi un balkonu",
+        "Pilnībā saulainā pusē",
+        "Dizaina remonts ar siltu apgaismojumu, mēbeles un tehnika uz vietas, dušas telpa",
+        "Centrālā apkure, mājā ir gāze",
+        "Visi komunālie rēķini samaksāti"
+      ],
+      "building": [
+        "Your Space, nodots 2024. gadā, 26 stāvi",
+        "5 minūtes kājām līdz jūrai, blakus Jaunais bulvāris",
+        "Visa infrastruktūra tuvumā"
+      ]
+    },
+    "abashidze-65-48": {
+      "title": "Dzīvoklis 1+1, 48 m², Batumi centrs, ar mēbelēm",
+      "address": "Batumi, Haidar Abashidze iela 65",
+      "facts": [
+        "48 m² pēc reģistra",
+        "1 guļamistaba + viesistaba",
+        "10. stāvs",
+        "Pilsētas centrs"
+      ],
+      "apartment": [
+        "Atsevišķa guļamistaba ar logu",
+        "Viesistaba ar virtuvi un balkonu",
+        "Dušas telpa",
+        "Mēbeles un tehnika",
+        "Centrālā apkure, mājā ir gāze"
+      ],
+      "building": [
+        "Batumi centrs, tuvumā visa infrastruktūra",
+        "Pēc reģistra 48 m², kopā 50 m²"
+      ]
     }
   },
   "sale": {

@@ -25,7 +25,12 @@ export interface Listing {
     | "eliava-49"
     | "zgvispiri-1-karkas"
     | "tadzari-18"
-    | "zgvispiri-4";
+    | "zgvispiri-4"
+    | "griboedova-43-59"
+    | "lortkipanidze-24a-67-1"
+    | "lortkipanidze-24a-67-2"
+    | "abashidze-65-48"
+    | "black-sea-line-30-rent";
   deal: "sale" | "rent";
   price: string; // пусто - цена по запросу
   oldPrice?: string;
@@ -57,11 +62,16 @@ export const listings: Listing[] = [
   { slug: "zgvispiri-1-karkas", deal: "sale", price: "$74\u00a0550", priceNum: 74550, area: 50, videoId: "WtkW5jBxXqU", videoIdEn: "4Je8yzKRs9A", photos: 9 },
   { slug: "tadzari-18", deal: "sale", price: "$132\u00a0300", priceNum: 132300, area: 84, videoId: "2GxbwYN5YWo", videoIdEn: "YWJsNlAQsjg", photos: 8 },
   { slug: "zgvispiri-4", deal: "sale", price: "$100\u00a0800", priceNum: 100800, area: 42, videoId: "dx5W40sQGYw", videoIdEn: "AW7ku4cK9Hk", photos: 12 },
+  { slug: "griboedova-43-59", deal: "sale", price: "$141\u00a0750", priceNum: 141750, area: 59, photos: 12 },
+  { slug: "lortkipanidze-24a-67-1", deal: "sale", price: "$157\u00a0500", priceNum: 157500, area: 67.5, photos: 9 },
+  { slug: "lortkipanidze-24a-67-2", deal: "sale", price: "$157\u00a0500", priceNum: 157500, area: 67.5, photos: 9 },
+  { slug: "abashidze-65-48", deal: "sale", price: "$105\u00a0000", priceNum: 105000, area: 48, photos: 7 },
   { slug: "gorgasali-163", deal: "rent", price: "$1\u00a0600", priceNum: 1600, area: 160, videoId: "j9yXwK26SUU", videoIdEn: "1L72nxQIYU0", photos: 8 },
   { slug: "bi-residence-studio", deal: "rent", price: "$400", priceNum: 400, area: 38, videoId: "hbq9hWvEw0Y", photos: 10, kind: "studio" },
   { slug: "ahvlediani-14", deal: "rent", price: "$1\u00a0470", priceNum: 1470, area: 125, videoId: "eheTHXlbld0", videoIdEn: "YwMRtgm0Jv8", photos: 11 },
   { slug: "gorgiladze-98", deal: "rent", price: "$420", priceNum: 420, area: 30, photos: 13, kind: "studio" },
   { slug: "gorgasali-158-arenda", deal: "rent", price: "$525", priceNum: 525, area: 42, videoId: "FdBozjOI2_I", videoIdEn: "FYZ89hSh-AQ", photos: 6 },
+  { slug: "black-sea-line-30-rent", deal: "rent", price: "$315", priceNum: 315, area: 30, photos: 10, kind: "studio" },
 ];
 
 // EN, TR, HE смотрят английский ролик, остальные - русский (как кнопка ютуба)

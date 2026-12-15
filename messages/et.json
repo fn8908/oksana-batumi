@@ -842,6 +842,117 @@
         "Kaasaegne fuajee liftidega",
         "Lähedal Batumi View, rand, kohvikud ja poed"
       ]
+    },
+    "griboedova-43-59": {
+      "title": "Korter 2+1, 59 m², 7. korrus, mööbli ja tehnikaga",
+      "address": "Batumi, Griboedovi tänav 43",
+      "facts": [
+        "59 m²",
+        "2 magamistuba + elutuba",
+        "7. korrus",
+        "Mööbel ja tehnika"
+      ],
+      "apartment": [
+        "Kaks magamistuba ning elutuba köögiga",
+        "Värske remont heledates toonides, laminaat",
+        "Köök ahju, pliidiplaadi ja külmikuga",
+        "Vannituba dušikabiini ja pesumasinaga",
+        "Gaasiküte"
+      ],
+      "building": [
+        "Elumaja",
+        "Müüakse mööbli ja tehnikaga - saab kohe sisse kolida"
+      ]
+    },
+    "black-sea-line-30-rent": {
+      "title": "Stuudio 30 m² üürile, Black Sea Line, Gonio",
+      "address": "Gonio, elukompleks Black Sea Line - teine rida merest",
+      "facts": [
+        "30 m²",
+        "4. korrus",
+        "Bassein kompleksis",
+        "Pikaajaline üür"
+      ],
+      "apartment": [
+        "Magamisala eraldatud puitvaheseinaga",
+        "Köök kogu vajaliku tehnikaga",
+        "Vannituba dušši ja pesumasinaga",
+        "Gaasiküte - põrandaküte",
+        "Rõdu mägede ja basseini vaatega",
+        "Täielikult möbleeritud"
+      ],
+      "building": [
+        "Suletud hoov, parkimine maja juures",
+        "Kaks kaasaegset lifti",
+        "Välibassein",
+        "Gonio - vaikne ja roheline piirkond mere ääres",
+        "Hind: $315 kuus + kommunaalkulud"
+      ]
+    },
+    "lortkipanidze-24a-67-1": {
+      "title": "Korter 2+1, 67,5 m², 14. korrus, Your Space",
+      "address": "Batumi, Grigol Lortkipanidze tänav 24a - 5 minutit mereni",
+      "facts": [
+        "67,5 m²",
+        "2 magamistuba + elutuba",
+        "14. korrus",
+        "Saab kohe elama asuda"
+      ],
+      "apartment": [
+        "Kaks magamistuba ning elutuba köögi ja rõduga",
+        "Täielikult päikesepoolel",
+        "Kaasaegne remont: LED-valgustus, garderoob pesumasina ja kuivatiga, vannituba vanniga",
+        "Keskküte, majas on gaas",
+        "Kõik kommunaalarved on makstud"
+      ],
+      "building": [
+        "Your Space, valmis 2024. aastal, 26 korrust",
+        "5 minutit jalgsi mereni, kõrval Uus puiestee",
+        "Kogu taristu läheduses"
+      ]
+    },
+    "lortkipanidze-24a-67-2": {
+      "title": "Korter 2+1, 67,5 m², 18. korrus, Your Space",
+      "address": "Batumi, Grigol Lortkipanidze tänav 24a - 5 minutit mereni",
+      "facts": [
+        "67,5 m²",
+        "2 magamistuba + elutuba",
+        "18. korrus",
+        "Saab kohe elama asuda"
+      ],
+      "apartment": [
+        "Kaks magamistuba ning elutuba köögi ja rõduga",
+        "Täielikult päikesepoolel",
+        "Disainerremont soojas valguses, mööbel ja tehnika olemas, duširuum",
+        "Keskküte, majas on gaas",
+        "Kõik kommunaalarved on makstud"
+      ],
+      "building": [
+        "Your Space, valmis 2024. aastal, 26 korrust",
+        "5 minutit jalgsi mereni, kõrval Uus puiestee",
+        "Kogu taristu läheduses"
+      ]
+    },
+    "abashidze-65-48": {
+      "title": "Korter 1+1, 48 m², Batumi kesklinn, möbleeritud",
+      "address": "Batumi, Haidar Abashidze tänav 65",
+      "facts": [
+        "48 m² registri järgi",
+        "1 magamistuba + elutuba",
+        "10. korrus",
+        "Kesklinn"
+      ],
+      "apartment": [
+        "Eraldi magamistuba aknaga",
+        "Elutuba köögi ja rõduga",
+        "Duširuum",
+        "Mööbel ja tehnika",
+        "Keskküte, majas on gaas"
+      ],
+      "building": [
+        "Batumi kesklinn, lähedal kogu taristu",
+        "Registri järgi 48 m², kokku 50 m²"
+      ]
     }
   },
   "sale": {

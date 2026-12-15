@@ -842,6 +842,117 @@
         "Nowoczesny hol z windami",
         "W pobliżu Batumi View, plaża, kawiarnie i sklepy"
       ]
+    },
+    "griboedova-43-59": {
+      "title": "Mieszkanie 2+1, 59 m², 7. piętro, z meblami i sprzętem",
+      "address": "Batumi, ul. Griboiedowa 43",
+      "facts": [
+        "59 m²",
+        "2 sypialnie + salon",
+        "7. piętro",
+        "Meble i AGD"
+      ],
+      "apartment": [
+        "Dwie sypialnie i salon z kuchnią",
+        "Świeży remont w jasnych kolorach, panele laminowane",
+        "Kuchnia z piekarnikiem, płytą grzewczą i lodówką",
+        "Łazienka z kabiną prysznicową i pralką",
+        "Ogrzewanie gazowe"
+      ],
+      "building": [
+        "Budynek mieszkalny",
+        "Sprzedawane z meblami i AGD - można od razu się wprowadzić"
+      ]
+    },
+    "black-sea-line-30-rent": {
+      "title": "Kawalerka 30 m² do wynajęcia, Black Sea Line, Gonio",
+      "address": "Gonio, kompleks Black Sea Line - druga linia od morza",
+      "facts": [
+        "30 m²",
+        "4. piętro",
+        "Basen w kompleksie",
+        "Wynajem długoterminowy"
+      ],
+      "apartment": [
+        "Część sypialna oddzielona drewnianą przegrodą",
+        "Kuchnia z kompletem AGD",
+        "Łazienka z prysznicem i pralką",
+        "Ogrzewanie gazowe - podłogowe",
+        "Balkon z widokiem na góry i basen",
+        "W pełni umeblowane"
+      ],
+      "building": [
+        "Zamknięty dziedziniec, parking przy budynku",
+        "Dwie nowoczesne windy",
+        "Basen zewnętrzny",
+        "Gonio - spokojna, zielona okolica nad morzem",
+        "Cena: $315 miesięcznie + media"
+      ]
+    },
+    "lortkipanidze-24a-67-1": {
+      "title": "Mieszkanie 2+1, 67,5 m², 14. piętro, Your Space",
+      "address": "Batumi, ul. Grigola Lortkipanidze 24a - 5 minut do morza",
+      "facts": [
+        "67,5 m²",
+        "2 sypialnie + salon",
+        "14. piętro",
+        "Gotowe do zamieszkania"
+      ],
+      "apartment": [
+        "Dwie sypialnie i salon z kuchnią oraz balkonem",
+        "W całości po słonecznej stronie",
+        "Nowoczesny remont: oświetlenie LED, garderoba z pralką i suszarką, łazienka z wanną",
+        "Ogrzewanie centralne, w budynku jest gaz",
+        "Wszystkie rachunki za media opłacone"
+      ],
+      "building": [
+        "Your Space, oddany do użytku w 2024 roku, 26 pięter",
+        "5 minut pieszo do morza, obok Nowy Bulwar",
+        "Cała infrastruktura w pobliżu"
+      ]
+    },
+    "lortkipanidze-24a-67-2": {
+      "title": "Mieszkanie 2+1, 67,5 m², 18. piętro, Your Space",
+      "address": "Batumi, ul. Grigola Lortkipanidze 24a - 5 minut do morza",
+      "facts": [
+        "67,5 m²",
+        "2 sypialnie + salon",
+        "18. piętro",
+        "Gotowe do zamieszkania"
+      ],
+      "apartment": [
+        "Dwie sypialnie i salon z kuchnią oraz balkonem",
+        "W całości po słonecznej stronie",
+        "Remont projektanta z ciepłym oświetleniem, meble i AGD na miejscu, łazienka z prysznicem",
+        "Ogrzewanie centralne, w budynku jest gaz",
+        "Wszystkie rachunki za media opłacone"
+      ],
+      "building": [
+        "Your Space, oddany do użytku w 2024 roku, 26 pięter",
+        "5 minut pieszo do morza, obok Nowy Bulwar",
+        "Cała infrastruktura w pobliżu"
+      ]
+    },
+    "abashidze-65-48": {
+      "title": "Mieszkanie 1+1, 48 m², centrum Batumi, z meblami",
+      "address": "Batumi, ul. Haidara Abashidze 65",
+      "facts": [
+        "48 m² według rejestru",
+        "1 sypialnia + salon",
+        "10. piętro",
+        "Centrum miasta"
+      ],
+      "apartment": [
+        "Osobna sypialnia z oknem",
+        "Salon z kuchnią i balkonem",
+        "Łazienka z prysznicem",
+        "Meble i AGD",
+        "Ogrzewanie centralne, w budynku jest gaz"
+      ],
+      "building": [
+        "Centrum Batumi, cała infrastruktura w pobliżu",
+        "Według rejestru 48 m², łącznie 50 m²"
+      ]
     }
   },
   "sale": {

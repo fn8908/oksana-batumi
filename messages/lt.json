@@ -842,6 +842,117 @@
         "Modernus holas su liftais",
         "Šalia Batumi View, paplūdimys, kavinės ir parduotuvės"
       ]
+    },
+    "griboedova-43-59": {
+      "title": "Butas 2+1, 59 m², 7 aukštas, su baldais ir technika",
+      "address": "Batumis, Griboedov g. 43",
+      "facts": [
+        "59 m²",
+        "2 miegamieji + svetainė",
+        "7 aukštas",
+        "Baldai ir technika"
+      ],
+      "apartment": [
+        "Du miegamieji ir svetainė su virtuve",
+        "Šviežias remontas šviesiais tonais, laminatas",
+        "Virtuvė su orkaite, kaitlente ir šaldytuvu",
+        "Vonios kambarys su dušo kabina ir skalbimo mašina",
+        "Dujinis šildymas"
+      ],
+      "building": [
+        "Gyvenamasis namas",
+        "Parduodamas su baldais ir technika - galima iš karto apsigyventi"
+      ]
+    },
+    "black-sea-line-30-rent": {
+      "title": "Studija 30 m² nuomai, Black Sea Line kompleksas, Gonio",
+      "address": "Gonio, kompleksas Black Sea Line - antra linija nuo jūros",
+      "facts": [
+        "30 m²",
+        "4 aukštas",
+        "Baseinas komplekse",
+        "Ilgalaikė nuoma"
+      ],
+      "apartment": [
+        "Miegamoji zona atskirta medine pertvara",
+        "Virtuvė su visa technika",
+        "Vonios kambarys su dušu ir skalbimo mašina",
+        "Dujinis šildymas - šildomos grindys",
+        "Balkonas su vaizdu į kalnus ir baseiną",
+        "Pilnai įrengta baldais"
+      ],
+      "building": [
+        "Uždaras kiemas, automobilių stovėjimo vieta prie namo",
+        "Du modernūs liftai",
+        "Lauko baseinas",
+        "Gonio - tylus, žalias rajonas prie jūros",
+        "Kaina: $315 per mėnesį + komunaliniai mokesčiai"
+      ]
+    },
+    "lortkipanidze-24a-67-1": {
+      "title": "Butas 2+1, 67,5 m², 14 aukštas, Your Space",
+      "address": "Batumis, Grigol Lortkipanidze g. 24a - 5 minutės iki jūros",
+      "facts": [
+        "67,5 m²",
+        "2 miegamieji + svetainė",
+        "14 aukštas",
+        "Galima iš karto gyventi"
+      ],
+      "apartment": [
+        "Du miegamieji ir svetainė su virtuve bei balkonu",
+        "Visiškai saulėta pusė",
+        "Modernus remontas: LED apšvietimas, drabužinė su skalbimo ir džiovinimo mašinomis, vonios kambarys su vonia",
+        "Centrinis šildymas, name yra dujos",
+        "Visos komunalinės sąskaitos apmokėtos"
+      ],
+      "building": [
+        "Your Space, pastatytas 2024 m., 26 aukštai",
+        "5 minutės pėsčiomis iki jūros, šalia Naujasis bulvaras",
+        "Visa infrastruktūra šalia"
+      ]
+    },
+    "lortkipanidze-24a-67-2": {
+      "title": "Butas 2+1, 67,5 m², 18 aukštas, Your Space",
+      "address": "Batumis, Grigol Lortkipanidze g. 24a - 5 minutės iki jūros",
+      "facts": [
+        "67,5 m²",
+        "2 miegamieji + svetainė",
+        "18 aukštas",
+        "Galima iš karto gyventi"
+      ],
+      "apartment": [
+        "Du miegamieji ir svetainė su virtuve bei balkonu",
+        "Visiškai saulėta pusė",
+        "Dizainerio remontas su šiltu apšvietimu, baldai ir technika vietoje, dušo kambarys",
+        "Centrinis šildymas, name yra dujos",
+        "Visos komunalinės sąskaitos apmokėtos"
+      ],
+      "building": [
+        "Your Space, pastatytas 2024 m., 26 aukštai",
+        "5 minutės pėsčiomis iki jūros, šalia Naujasis bulvaras",
+        "Visa infrastruktūra šalia"
+      ]
+    },
+    "abashidze-65-48": {
+      "title": "Butas 1+1, 48 m², Batumio centras, su baldais",
+      "address": "Batumis, Haidar Abashidze g. 65",
+      "facts": [
+        "48 m² pagal registrą",
+        "1 miegamasis + svetainė",
+        "10 aukštas",
+        "Miesto centras"
+      ],
+      "apartment": [
+        "Atskiras miegamasis su langu",
+        "Svetainė su virtuve ir balkonu",
+        "Dušo kambarys",
+        "Baldai ir technika",
+        "Centrinis šildymas, name yra dujos"
+      ],
+      "building": [
+        "Batumio centras, šalia visa infrastruktūra",
+        "Pagal registrą 48 m², iš viso 50 m²"
+      ]
     }
   },
   "sale": {
