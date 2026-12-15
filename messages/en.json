@@ -953,6 +953,28 @@
         "Central Batumi, all amenities nearby",
         "48 m² by registry, 50 m² in total"
       ]
+    },
+    "lortkipanidze-30-66": {
+      "title": "1-bedroom apartment, 66 m², white frame, sea view, GWG Batumi",
+      "address": "Batumi, 30 Grigol Lortkipanidze Street",
+      "facts": [
+        "66 m²",
+        "1 bedroom + living room",
+        "7th floor",
+        "White frame"
+      ],
+      "apartment": [
+        "Bedroom with French windows and a balcony",
+        "Large living room with kitchen and its own balcony",
+        "Two bathrooms",
+        "White frame - renovate to your taste",
+        "Sea view from the balcony",
+        "All utility bills paid"
+      ],
+      "building": [
+        "GWG Batumi, Airport district",
+        "Close to the New Boulevard and the sea"
+      ]
     }
   },
   "sale": {
