@@ -16,6 +16,7 @@ export type Article = {
   description: string;
   date: string;
   category: string;
+  image?: string; // картинка-инфографика: шапка "image: /stati/<slug>.png"
   body: string;
 };
 
@@ -39,7 +40,7 @@ export function parse(slug: string, lang: ArticleLang, raw: string): Article {
   const meta = Object.fromEntries(
     head.split("\n").map((l) => [l.slice(0, l.indexOf(":")).trim(), l.slice(l.indexOf(":") + 1).trim()])
   );
-  return { slug, lang, title: meta.title, description: meta.description, date: meta.date, category: meta.category || "polezno", body: rest.join("\n---\n").trim() };
+  return { slug, lang, title: meta.title, description: meta.description, date: meta.date, category: meta.category || "polezno", image: meta.image || undefined, body: rest.join("\n---\n").trim() };
 }
 
 export type Block =

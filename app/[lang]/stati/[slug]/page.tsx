@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     title: a.title,
     description: a.description,
     alternates: { canonical: `/${lang}/stati/${slug}`, languages },
-    openGraph: { title: a.title, description: a.description, type: "article" },
+    openGraph: { title: a.title, description: a.description, type: "article", ...(a.image ? { images: [a.image] } : {}) },
   };
 }
 
@@ -52,6 +52,7 @@ export default async function ArticlePage({ params }: { params: Params }) {
     mainEntityOfPage: `https://batumi-realty.org/${lang}/stati/${slug}`,
     author: { "@type": "Organization", name: "Batumi Realty", url: "https://batumi-realty.org" },
     publisher: { "@type": "Organization", name: "Batumi Realty" },
+    ...(a.image ? { image: `https://batumi-realty.org${a.image}` } : {}),
   };
 
   return (
@@ -73,6 +74,10 @@ export default async function ArticlePage({ params }: { params: Params }) {
           <p className="text-sm mb-8" style={{ color: "rgba(245,240,232,0.5)" }}>
             {t.updated} {a.date.split("-").reverse().join(".")} · {t.author}
           </p>
+          {a.image && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={a.image} alt={a.title} width={1080} height={1350} className="w-full max-w-md mx-auto rounded-2xl mb-8" />
+          )}
           <ArticleBody body={a.body} />
 
           <div className="mt-12 p-6 rounded-2xl" style={{ background: "rgba(201,169,110,0.08)", border: "1px solid rgba(201,169,110,0.3)" }}>
