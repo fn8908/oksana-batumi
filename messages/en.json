@@ -998,6 +998,28 @@
         "Central heating, gas in the building",
         "New Boulevard and the sea nearby"
       ]
+    },
+    "khalvashi-26": {
+      "title": "2-bedroom apartment, 61 m², renovated and furnished, Fridon Khalvashi Avenue",
+      "address": "Batumi, 26 Fridon Khalvashi Avenue (Airport district)",
+      "facts": [
+        "61 m²",
+        "2 bedrooms + living room",
+        "10th floor",
+        "Renovated, furnished, appliances"
+      ],
+      "apartment": [
+        "Two separate bedrooms",
+        "Kitchen-living room with a balcony",
+        "Marble-look floor tiles, ceilings with LED lighting",
+        "Furniture and appliances stay: fridge, stove, oven, washing machine, TV, air conditioner",
+        "Open view of the city and the mountains"
+      ],
+      "building": [
+        "New building with its own yard and parking",
+        "Gas heating",
+        "Airport district, bus stops and shops nearby"
+      ]
     }
   },
   "sale": {

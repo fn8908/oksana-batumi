@@ -998,6 +998,28 @@
         "Merkezi ısıtma, binada doğalgaz",
         "Yeni Bulvar ve deniz yakında"
       ]
+    },
+    "khalvashi-26": {
+      "title": "2+1 daire, 61 m², tadilatlı ve eşyalı, Fridon Khalvashi Caddesi",
+      "address": "Batum, Fridon Khalvashi Caddesi 26 (Havalimanı bölgesi)",
+      "facts": [
+        "61 m²",
+        "2 yatak odası + salon",
+        "10. kat",
+        "Tadilatlı, eşyalı, beyaz eşyalı"
+      ],
+      "apartment": [
+        "İki ayrı yatak odası",
+        "Balkonlu mutfak-salon",
+        "Mermer görünümlü zemin, aydınlatmalı tavanlar",
+        "Eşya ve beyaz eşya kalıyor: buzdolabı, ocak, fırın, çamaşır makinesi, TV, klima",
+        "Şehir ve dağ manzarası"
+      ],
+      "building": [
+        "Kendi bahçesi ve otoparkı olan yeni bina",
+        "Doğalgazlı ısıtma",
+        "Havalimanı bölgesi, yakında duraklar ve marketler"
+      ]
     }
   },
   "sale": {

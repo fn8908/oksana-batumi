@@ -32,7 +32,8 @@ export interface Listing {
     | "abashidze-65-48"
     | "black-sea-line-30-rent"
     | "lortkipanidze-30-66"
-    | "zgvispiri-1-113";
+    | "zgvispiri-1-113"
+    | "khalvashi-26";
   deal: "sale" | "rent";
   price: string; // пусто - цена по запросу
   oldPrice?: string;
@@ -70,6 +71,7 @@ export const listings: Listing[] = [
   { slug: "abashidze-65-48", deal: "sale", price: "$105\u00a0000", priceNum: 105000, area: 48, photos: 7 },
   { slug: "lortkipanidze-30-66", deal: "sale", price: "$92\u00a0400", priceNum: 92400, area: 66, photos: 10 },
   { slug: "zgvispiri-1-113", deal: "sale", price: "$240\u00a0450", priceNum: 240450, area: 113, videoId: "kM0VtP5uNBU", videoIdEn: "auDfLdLTaDs", photos: 10 },
+  { slug: "khalvashi-26", deal: "sale", price: "$110\u00a0250", priceNum: 110250, area: 61, photos: 7 },
   { slug: "gorgasali-163", deal: "rent", price: "$1\u00a0600", priceNum: 1600, area: 160, videoId: "j9yXwK26SUU", videoIdEn: "1L72nxQIYU0", photos: 8 },
   { slug: "bi-residence-studio", deal: "rent", price: "$400", priceNum: 400, area: 38, videoId: "hbq9hWvEw0Y", photos: 10, kind: "studio" },
   { slug: "ahvlediani-14", deal: "rent", price: "$1\u00a0470", priceNum: 1470, area: 125, videoId: "eheTHXlbld0", videoIdEn: "YwMRtgm0Jv8", photos: 11 },

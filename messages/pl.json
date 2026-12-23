@@ -998,6 +998,28 @@
         "Ogrzewanie centralne, gaz w budynku",
         "Blisko Nowy Bulwar i morze"
       ]
+    },
+    "khalvashi-26": {
+      "title": "Mieszkanie 2+1, 61 m², po remoncie z meblami, aleja Fridona Chalwasziego",
+      "address": "Batumi, aleja Fridona Chalwasziego 26 (dzielnica Lotnisko)",
+      "facts": [
+        "61 m²",
+        "2 sypialnie + salon",
+        "10 piętro",
+        "Remont, meble i sprzęt AGD"
+      ],
+      "apartment": [
+        "Dwie oddzielne sypialnie",
+        "Kuchnia z salonem i wyjściem na balkon",
+        "Płytki marmurowe na podłodze, sufity z podświetleniem",
+        "Zostają meble i sprzęt: lodówka, kuchenka, piekarnik, pralka, telewizor, klimatyzator",
+        "Widok na miasto i góry"
+      ],
+      "building": [
+        "Nowy budynek z własnym dziedzińcem i parkingiem",
+        "Ogrzewanie gazowe",
+        "Dzielnica Lotnisko, w pobliżu przystanki i sklepy"
+      ]
     }
   },
   "sale": {

@@ -998,6 +998,28 @@
         "Centrinis šildymas, name yra dujos",
         "Netoli Naujasis bulvaras ir jūra"
       ]
+    },
+    "khalvashi-26": {
+      "title": "Butas 2+1, 61 m², su remontu ir baldais, Fridono Chalvašio prospektas",
+      "address": "Batumis, Fridono Chalvašio prospektas 26 (Oro uosto rajonas)",
+      "facts": [
+        "61 m²",
+        "2 miegamieji + svetainė",
+        "10 aukštas",
+        "Remontas, baldai ir technika"
+      ],
+      "apartment": [
+        "Du atskiri miegamieji",
+        "Virtuvė-svetainė su balkonu",
+        "Marmurinės plytelės ant grindų, lubos su apšvietimu",
+        "Lieka baldai ir technika: šaldytuvas, viryklė, orkaitė, skalbyklė, televizorius, kondicionierius",
+        "Vaizdas į miestą ir kalnus"
+      ],
+      "building": [
+        "Naujas namas su savo kiemu ir automobilių stovėjimo aikštele",
+        "Dujinis šildymas",
+        "Oro uosto rajonas, netoliese stotelės ir parduotuvės"
+      ]
     }
   },
   "sale": {
