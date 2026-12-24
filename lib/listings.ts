@@ -57,7 +57,7 @@ export const listings: Listing[] = [
   { slug: "lortkipanidze-24", deal: "sale", price: "$49\u00a0000", priceNum: 49000, area: 29, videoId: "RLc0fYAsbzA", videoIdEn: "sWc3S5wV-vU", photos: 9, kind: "studio" },
   { slug: "chavchavadze-93", deal: "sale", price: "$310\u00a0000", priceNum: 310000, area: 180, videoId: "7f0SEomiIVo", videoIdEn: "LTSk_DI3q0o", photos: 10 },
   { slug: "black-sea-line-30", deal: "sale", price: "$64\u00a0100", priceNum: 64100, area: 30, videoId: "5xJk0PKYr_0", videoIdEn: "ieAOBTOe-S4", photos: 12, kind: "studio" },
-  { slug: "black-sea-line-40", deal: "sale", price: "$84\u00a0000", priceNum: 84000, area: 40, videoId: "7WkNCWl6vsw", videoIdEn: "lVwmIG4fu5A", photos: 10 },
+  { slug: "black-sea-line-40", deal: "sale", price: "$84\u00a0000", priceNum: 84000, area: 36.8, videoId: "7WkNCWl6vsw", videoIdEn: "lVwmIG4fu5A", photos: 10 },
   { slug: "orbi-city-33", deal: "sale", price: "$53\u00a0550", priceNum: 53550, area: 33, videoId: "OMH6feM3O44", videoIdEn: "JcCdjFjRi2I", photos: 10, kind: "studio" },
   { slug: "abashidze-60", deal: "sale", price: "$131\u00a0250", priceNum: 131250, area: 71, videoId: "z9MLsNE8cg4", videoIdEn: "4ntEraFjrz4", photos: 12 },
   { slug: "eliava-41a", deal: "sale", price: "$91\u00a0350", priceNum: 91350, area: 60, videoId: "A9o7eAHKcsk", videoIdEn: "r2LPWTHivp0", photos: 11 },
