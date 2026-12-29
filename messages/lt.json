@@ -1044,6 +1044,27 @@
         "Dujinis šildymas",
         "Oro uosto rajonas, netoliese stotelės ir parduotuvės"
       ]
+    },
+    "ande-tower-2-arenda": {
+      "title": "Nuomojamas: butas 2+1, 67 m², Ande Tower 2, Naujasis bulvaras",
+      "address": "Batumis, Zghvis Pira g., Ande Tower 2 - 7 aukštas",
+      "facts": [
+        "67 m²",
+        "2+1, du miegamieji",
+        "7 aukštas iš 16",
+        "Ilgalaikė nuoma"
+      ],
+      "apartment": [
+        "Du atskiri miegamieji ir didelė svetainė su virtuve",
+        "Naujas remontas, nauji baldai ir technika - galima iškart įsikelti",
+        "Valgomojo zona šešiems",
+        "Kondicionieriai ir šildymas",
+        "Balkonas"
+      ],
+      "building": [
+        "Naujas 2024 m. namas, liftai",
+        "Naujasis bulvaras: netoli parkas, paplūdimys, kavinės ir parduotuvės"
+      ]
     }
   },
   "sale": {

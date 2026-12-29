@@ -1044,6 +1044,27 @@
         "Gas heating",
         "Airport district, bus stops and shops nearby"
       ]
+    },
+    "ande-tower-2-arenda": {
+      "title": "For rent: 2-bedroom apartment, 67 m², Ande Tower 2, New Boulevard",
+      "address": "Batumi, Zghvis Pira St., Ande Tower 2 - 7th floor",
+      "facts": [
+        "67 m²",
+        "2 bedrooms + living room",
+        "7th of 16 floors",
+        "Long-term rent"
+      ],
+      "apartment": [
+        "Two separate bedrooms and a large living room with kitchen",
+        "Fresh renovation, new furniture and appliances - ready to move in",
+        "Dining area for six",
+        "Air conditioning and heating",
+        "Balcony"
+      ],
+      "building": [
+        "New building, completed in 2024, elevators",
+        "New Boulevard: park, beach, cafes and shops nearby"
+      ]
     }
   },
   "sale": {

@@ -1044,6 +1044,27 @@
         "Ogrzewanie gazowe",
         "Dzielnica Lotnisko, w pobliżu przystanki i sklepy"
       ]
+    },
+    "ande-tower-2-arenda": {
+      "title": "Do wynajęcia: mieszkanie 2+1, 67 m², Ande Tower 2, Nowy Bulwar",
+      "address": "Batumi, ul. Zghvis Pira, Ande Tower 2 - 7 piętro",
+      "facts": [
+        "67 m²",
+        "2+1, dwie sypialnie",
+        "7 piętro z 16",
+        "Wynajem długoterminowy"
+      ],
+      "apartment": [
+        "Dwie oddzielne sypialnie i duży salon z kuchnią",
+        "Świeży remont, nowe meble i sprzęt - można się od razu wprowadzić",
+        "Strefa jadalna dla sześciu osób",
+        "Klimatyzacja i ogrzewanie",
+        "Balkon"
+      ],
+      "building": [
+        "Nowy budynek z 2024 roku, windy",
+        "Nowy Bulwar: w pobliżu park, plaża, kawiarnie i sklepy"
+      ]
     }
   },
   "sale": {
