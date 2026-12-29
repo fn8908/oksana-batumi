@@ -81,7 +81,7 @@ export const listings: Listing[] = [
   { slug: "gorgiladze-98", deal: "rent", price: "$420", priceNum: 420, area: 30, photos: 13, kind: "studio" },
   { slug: "gorgasali-158-arenda", deal: "rent", price: "$525", priceNum: 525, area: 42, videoId: "FdBozjOI2_I", videoIdEn: "FYZ89hSh-AQ", photos: 6 },
   { slug: "black-sea-line-30-rent", deal: "rent", price: "$315", priceNum: 315, area: 30, photos: 10, kind: "studio" },
-  { slug: "ande-tower-2-arenda", deal: "rent", price: "$945", priceNum: 945, area: 67, photos: 9 },
+  { slug: "ande-tower-2-arenda", deal: "rent", price: "$945", priceNum: 945, area: 67, videoId: "3dAnpJAtN1w", videoIdEn: "A5f1RiyBnug", photos: 9 },
 ];
 
 // EN, TR, HE смотрят английский ролик, остальные - русский (как кнопка ютуба)
